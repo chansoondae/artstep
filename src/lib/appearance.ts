@@ -7,15 +7,20 @@ export const THEMES = [
 export type ThemeId = (typeof THEMES)[number]["id"];
 export type Mode = "auto" | "light" | "dark";
 
+/** 처음 온 사람의 테마 (기본 미리보기 이미지와 같은 색) */
+const DEFAULT_THEME: ThemeId = "marquet";
+
 const KT = "af-theme";
 const KM = "af-mode";
+/** 설정 화면에서 직접 고른 적이 있으면 "1" — 공유 링크의 ?v= 가 덮어쓰지 않게 */
+const KP = "af-picked";
 
 export function getAppearance(): { theme: ThemeId; mode: Mode } {
-  if (typeof window === "undefined") return { theme: "morandi", mode: "auto" };
+  if (typeof window === "undefined") return { theme: DEFAULT_THEME, mode: "auto" };
   const t = localStorage.getItem(KT) as ThemeId | null;
   const m = localStorage.getItem(KM) as Mode | null;
   return {
-    theme: THEMES.some((x) => x.id === t) ? (t as ThemeId) : "morandi",
+    theme: THEMES.some((x) => x.id === t) ? (t as ThemeId) : DEFAULT_THEME,
     mode: m === "light" || m === "dark" ? m : "auto",
   };
 }
@@ -23,6 +28,7 @@ export function getAppearance(): { theme: ThemeId; mode: Mode } {
 export function applyAppearance(theme: ThemeId, mode: Mode) {
   localStorage.setItem(KT, theme);
   localStorage.setItem(KM, mode);
+  localStorage.setItem(KP, "1");
   const dark = mode === "dark" || (mode === "auto" && matchMedia("(prefers-color-scheme: dark)").matches);
   const el = document.documentElement;
   el.dataset.theme = theme;
@@ -32,12 +38,12 @@ export function applyAppearance(theme: ThemeId, mode: Mode) {
   if (meta) meta.setAttribute("content", getComputedStyle(el).getPropertyValue("--paper").trim());
 }
 
-/** <head> 에서 첫 화면 그리기 전에 실행 (깜빡임 방지). 자동 모드는 기기 설정 변경도 따라감 */
+/** <head> 에서 첫 화면 그리기 전에 실행 (깜빡임 방지). 공유 링크 ?v= 는 미리보기 이미지와 같은 테마로 (next.config.ts 의 rewrites 와 같은 값). 자동 모드는 기기 설정 변경도 따라감 */
 export const APPEARANCE_SCRIPT = `(function(){try{
-var q=new URLSearchParams(location.search),t=q.get('theme')||localStorage.getItem('${KT}')||'morandi',m=q.get('mode')||localStorage.getItem('${KM}')||'auto';
-if(${JSON.stringify(THEMES.map((x) => x.id))}.indexOf(t)<0)t='morandi';if(['auto','light','dark'].indexOf(m)<0)m='auto';
+var q=new URLSearchParams(location.search),v=q.get('v')||'',l=localStorage.getItem('${KP}')?'':/^([Mm]orandi|모란디)$/.test(v)?'morandi':/^([Mm]arquet|마르케)$/.test(v)?'marquet-grey':'',t=q.get('theme')||l||localStorage.getItem('${KT}')||'${DEFAULT_THEME}',m=q.get('mode')||localStorage.getItem('${KM}')||'auto';
+if(${JSON.stringify(THEMES.map((x) => x.id))}.indexOf(t)<0)t='${DEFAULT_THEME}';if(['auto','light','dark'].indexOf(m)<0)m='auto';
 localStorage.setItem('${KT}',t);localStorage.setItem('${KM}',m);
 var mq=matchMedia('(prefers-color-scheme: dark)'),el=document.documentElement;
-function set(){var mm=localStorage.getItem('${KM}')||'auto';el.dataset.theme=localStorage.getItem('${KT}')||'morandi';el.dataset.mode=(mm==='dark'||(mm==='auto'&&mq.matches))?'dark':'light';}
+function set(){var mm=localStorage.getItem('${KM}')||'auto';el.dataset.theme=localStorage.getItem('${KT}')||'${DEFAULT_THEME}';el.dataset.mode=(mm==='dark'||(mm==='auto'&&mq.matches))?'dark':'light';}
 set();mq.addEventListener&&mq.addEventListener('change',set);
 }catch(e){}})();`;

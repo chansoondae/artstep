@@ -82,4 +82,4 @@ npm run dev                  # http://localhost:3000
 
 ## 컬러 시스템
 
-`src/app/globals.css` 의 `[data-theme]`: 모란디(기본), 마르케 블루, 마르케 그레이. 각각 밝은 화면과 다크 화면이 있고, 컴포넌트는 `bg-surface`, `text-ink`, `bg-accent` 같은 의미 토큰만 씁니다.
+`src/app/globals.css` 의 `[data-theme]`: 모란디, 마르케 블루(기본), 마르케 그레이. 각각 밝은 화면과 다크 화면이 있고, 컴포넌트는 `bg-surface`, `text-ink`, `bg-accent` 같은 의미 토큰만 씁니다.

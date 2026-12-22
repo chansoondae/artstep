@@ -28,7 +28,6 @@
    (자동 모드는 head 스크립트가 기기 설정을 보고 light/dark 로 정함) */
 
 /* 모란디 — 분필 같은 베이지, 따뜻한 차콜, 먼지 낀 테라코타 */
-:root,
 [data-theme="morandi"] {
   --paper: #ece7df;
   --surface: #f7f4ef;
@@ -53,8 +52,7 @@
   --c4: #8e9aa3;
   color-scheme: light;
 }
-[data-theme="morandi"][data-mode="dark"],
-:root:not([data-theme])[data-mode="dark"] {
+[data-theme="morandi"][data-mode="dark"] {
   --paper: #1e1b19;
   --surface: #292522;
   --ink: #ece6de;
@@ -79,7 +77,8 @@
   color-scheme: dark;
 }
 
-/* 마르케 블루 — 항구와 센강의 진주빛 회색, 청회색 바다 */
+/* 마르케 블루 (기본) — 항구와 센강의 진주빛 회색, 청회색 바다 */
+:root:not([data-theme]),
 [data-theme="marquet"] {
   --paper: #e4e9eb;
   --surface: #f3f6f6;
@@ -104,6 +103,7 @@
   --c4: #a3b5ad;
   color-scheme: light;
 }
+:root:not([data-theme])[data-mode="dark"],
 [data-theme="marquet"][data-mode="dark"] {
   --paper: #121a1f;
   --surface: #1b252b;
