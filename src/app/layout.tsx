@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: { default: SITE_TITLE, template: "%s · 아트프렌즈" },
   description: SITE_DESC,
   applicationName: SITE_NAME,
-  keywords: ["서울 갤러리", "갤러리 투어", "갤러리 인증", "스탬프 투어", "발자국", "전시", "삼청동 갤러리", "한남동 갤러리", "성수 갤러리", "청담 갤러리", "아트프렌즈", "Art Friends"],
+  keywords: ["서울 갤러리", "갤러리 투어", "갤러리 인증", "스탬프 투어", "전시", "삼청동 갤러리", "한남동 갤러리", "성수 갤러리", "청담 갤러리", "아트프렌즈", "Art Friends"],
   alternates: { canonical: "/" },
   openGraph: { type: "website", locale: "ko_KR", siteName: SITE_NAME, title: SITE_TITLE, description: SITE_DESC, url: "/" },
   twitter: { card: "summary_large_image", title: SITE_TITLE, description: SITE_DESC },

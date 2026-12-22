@@ -36,28 +36,6 @@ export function HomeClient({ ticker }: { ticker: ReactNode }) {
         <p className="mt-1 text-center text-xs text-ink-3">● 다녀온 곳 · ○ 아직 안 가 본 곳 — 지역을 한 번 더 누르면 갤러리 목록으로</p>
       </section>
 
-      <section className="mt-4 grid grid-cols-2 gap-2.5">
-        <Link
-          href={`/steps#hive-${area}`}
-          className="flex items-center justify-center gap-2 rounded-2xl bg-accent py-3.5 font-bold text-on-accent shadow-card active:opacity-90"
-        >
-          <Footprints size={20} /> 내 스크래치 맵
-        </Link>
-        <Link
-          href={`/area/${area}`}
-          className="flex items-center justify-center gap-2 rounded-2xl border border-line bg-surface py-3.5 font-bold text-accent active:bg-accent-soft"
-        >
-          <List size={20} /> 갤러리 {n}곳
-        </Link>
-      </section>
-
-      <Link
-        href="/area/etc"
-        className="mt-2.5 block rounded-2xl bg-surface px-4 py-3 text-center text-sm text-ink-2 active:bg-accent-soft"
-      >
-        그 밖의 서울 곳곳 미술관 {galleriesIn("etc").length}곳 보기 ›
-      </Link>
-
       {/* 서울 전체 · 고른 동네 진행 현황 */}
       <section className="mt-4 rounded-3xl bg-feature px-5 py-4 text-white shadow-card">
         <div className="flex flex-wrap items-baseline justify-center gap-x-2.5 text-[13px] font-semibold min-[400px]:text-[15px]">
@@ -86,6 +64,28 @@ export function HomeClient({ ticker }: { ticker: ReactNode }) {
           <div className="h-full rounded-full bg-white transition-[width] duration-700" style={{ width: `${n ? (mine / n) * 100 : 0}%` }} />
         </div>
       </section>
+
+      <section className="mt-4 grid grid-cols-2 gap-2.5">
+        <Link
+          href={`/steps#hive-${area}`}
+          className="flex items-center justify-center gap-2 rounded-2xl bg-accent py-3.5 font-bold text-on-accent shadow-card active:opacity-90"
+        >
+          <Footprints size={20} /> 내 스크래치 맵
+        </Link>
+        <Link
+          href={`/area/${area}`}
+          className="flex items-center justify-center gap-2 rounded-2xl border border-line bg-surface py-3.5 font-bold text-accent active:bg-accent-soft"
+        >
+          <List size={20} /> 갤러리 {n}곳
+        </Link>
+      </section>
+
+      <Link
+        href="/area/etc"
+        className="mt-2.5 block rounded-2xl bg-surface px-4 py-3 text-center text-sm text-ink-2 active:bg-accent-soft"
+      >
+        그 밖의 서울 곳곳 미술관 {galleriesIn("etc").length}곳 보기 ›
+      </Link>
     </main>
   );
 }

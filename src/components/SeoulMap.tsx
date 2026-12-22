@@ -54,12 +54,12 @@ export function SeoulMap({
           <path d="M0 40 L28 6 L44 24 L56 10 L86 40" fill="none" stroke="var(--ink-3)" strokeWidth={1.6} strokeLinejoin="round" />
           
         </g>
-        {/* 남산타워 */}
-        <g transform={`translate(${tower[0]},${tower[1]})`}>
-          <path d="M-22 16 Q0 -4 22 16" fill="none" stroke="var(--ink-3)" strokeWidth={1.6} />
-          <line x1={0} y1={-30} x2={0} y2={6} stroke="var(--ink-3)" strokeWidth={1.6} />
-          <rect x={-6} y={-24} width={12} height={6} rx={3} fill="var(--map-land)" stroke="var(--ink-3)" strokeWidth={1.6} />
-          <line x1={0} y1={-40} x2={0} y2={-30} stroke="var(--ink-3)" strokeWidth={1.2} />
+        {/* 남산타워: 바로 위 인사동·을지로 핀에 닿지 않게 낮게 */}
+        <g transform={`translate(${tower[0]},${tower[1]})`} fill="none" stroke="var(--ink-3)" strokeWidth={1.4} strokeLinecap="round">
+          <path d="M-18 13 Q0 -5 18 13" />
+          <line x1={0} y1={-10} x2={0} y2={4} />
+          <rect x={-4} y={-14} width={8} height={4.5} rx={2} fill="var(--map-land)" />
+          <line x1={0} y1={-21} x2={0} y2={-14} strokeWidth={1.1} />
         </g>
 
         {/* 갤러리 점 */}

@@ -42,11 +42,10 @@ const pins = Object.keys(DEMO).map((s) => {
   return `<g transform="translate(${x + dx},${y - 19 + dy})"><rect width="${w}" height="38" rx="11" fill="${C.surface}" stroke="${C.line}" stroke-width="1.2"/><text x="12" y="20" font-size="15" font-weight="700" fill="${C.ink}">${t}</text><rect x="12" y="27" width="${w - 24}" height="4" rx="2" fill="${C.line}"/><rect x="12" y="27" width="${((w - 24) * k) / n}" height="4" rx="2" fill="${C.accent}"/></g>`;
 }).join("");
 const HEX = "M0-14 12.1-7v14L0 14-12.1 7v-14Z";
-const FOOT = '<ellipse rx="3" ry="4.6"/><ellipse cx=".3" cy="7" rx="2.1" ry="1.9"/>';
-// 벌집 한 줄: 긁힌 칸(발자국)과 빈 칸
+// 벌집 한 줄: 긁힌 칸과 빈 칸
 const hive = [1, 1, 1, 0, 1, 0, 0, 1, 0, 0].map((on, i) => {
   const x = 14 + i * 26, y = 16 + (i % 2) * 0;
-  return `<g transform="translate(${x},${y})"><path d="${HEX}" fill="${on ? C.accent : C.line}" ${on ? "" : `fill-opacity=".7"`}/>${on ? `<g fill="${C.surface}" transform="scale(.9)"><g transform="translate(-3.2 -2) rotate(-12)">${FOOT}</g><g transform="translate(3.6 -4.5) rotate(11)">${FOOT}</g></g>` : ""}</g>`;
+  return `<g transform="translate(${x},${y})"><path d="${HEX}" fill="${on ? C.accent : C.line}" ${on ? "" : `fill-opacity=".7"`}/></g>`;
 }).join("");
 const total = galleries.length;
 const html = `<!doctype html><html lang="ko"><head><meta charset="utf-8">
@@ -66,7 +65,7 @@ h1{margin-top:38px;font-size:60px;line-height:1.18;font-weight:700;letter-spacin
   <rect x="0" y="0" width="470" height="630" fill="${C.paper}"/><rect x="470" y="0" width="150" height="630" fill="url(#fade)"/>
 </svg>
 <div class="l">
-  <div class="brand"><svg width="28" height="31" viewBox="6 3 52 58"><path d="M32 4.5 56 18.25v27.5L32 59.5 8 45.75v-27.5Z" fill="${C.accent}"/><g fill="${C.surface}"><g transform="translate(25 27) rotate(-12)"><ellipse rx="5.2" ry="8"/><ellipse cx="0.5" cy="12.3" rx="3.7" ry="3.3"/></g><g transform="translate(39.5 22.5) rotate(11)"><ellipse rx="5.2" ry="8"/><ellipse cx="0.5" cy="12.3" rx="3.7" ry="3.3"/></g></g></svg>ART FRIENDS</div>
+  <div class="brand">ART FRIENDS</div>
   <h1>전시,<br>어디까지 가 봤니?</h1>
   <p class="sub">2026년에 본 서울 전시를 표시하고<br>갤러리 ${total}곳의 벌집을 채워 보세요</p>
   <svg class="hive" width="280" height="32" viewBox="0 0 280 32">${hive}</svg>
@@ -95,7 +94,7 @@ const shot = await send("Page.captureScreenshot", { format: "png", clip: { x: 0,
 const out = path.join(root, "src/app/opengraph-image.png");
 writeFileSync(out, Buffer.from(shot.data, "base64"));
 copyFileSync(out, path.join(root, "src/app/twitter-image.png"));
-const alt = `서울 갤러리 ${total}곳 지도 위에 동네별로 다녀온 갤러리 수가 표시되고, 발자국이 찍힌 벌집 칸이 그려진 아트프렌즈 발자국 소개 이미지`;
+const alt = `서울 갤러리 ${total}곳 지도 위에 동네별로 다녀온 갤러리 수가 표시된 그림과 "전시, 어디까지 가 봤니?" 문구가 있는 아트프렌즈 소개 이미지`;
 writeFileSync(path.join(root, "src/app/opengraph-image.alt.txt"), alt);
 writeFileSync(path.join(root, "src/app/twitter-image.alt.txt"), alt);
 await fetch(`http://127.0.0.1:9333/json/close/${t.id}`);

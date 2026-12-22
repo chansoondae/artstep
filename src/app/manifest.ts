@@ -1,10 +1,9 @@
 import type { MetadataRoute } from "next";
-import { SITE_NAME } from "@/lib/seo";
 
 /** 홈 화면에 추가했을 때의 이름·색 */
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: SITE_NAME,
+    name: "아트프렌즈 발자국",
     short_name: "발자국",
     description: "전시, 어디까지 가 봤니?",
     lang: "ko",
