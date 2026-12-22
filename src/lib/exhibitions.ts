@@ -59,6 +59,10 @@ export function exhibitionsOf(galleryId: string, today = EXHIBITIONS_CHECKED_ON)
 /** 오늘 실제로 볼 수 있는 전시 */
 export const onViewNow = (galleryId: string, today: string) => exhibitionsOf(galleryId, today).filter((e) => started(e, today));
 
+/** 링크 글: 전시 정보 사이트로 가는 링크를 '공식 페이지'라고 부르지 않기 */
+export const linkLabel = (url: string) =>
+  /newmdtimes\.com|art-map\.co\.kr|culture\.seoul\.go\.kr|seoulartradar\.com/.test(url) ? "전시 정보에서 자세히" : "공식 페이지에서 자세히";
+
 export function fmtRange(e: { start: string | null; end: string }) {
   const f = (s: string) => s.replaceAll("-", ".");
   if (!e.start) return `~ ${f(e.end)}`;

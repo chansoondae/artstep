@@ -173,6 +173,19 @@ def main():
         lst = [x for x in lst if x["end"] >= Y0.isoformat() and (x.get("start") or x["end"]) <= Y1.isoformat()]
         if lst:
             final[gid] = sorted(lst, key=lambda x: x["end"])
+    # 갤러리 이름 → 추가 전시 (아트맵·서울문화포털·ArtRadar·공식 홈페이지 대조, 2026-12-23). 제목이 같은 전시가 이미 있으면 건너뜀
+    # '봤어요'가 제목으로 저장되므로 기존 제목은 바꾸지 않고 더하기만 함
+    by_name = {g["name"]: gid for gid, g in galleries.items()}
+    norm = lambda t: re.sub(r"[\W_]+", "", t).lower()
+    for name, rows in json.load(open(os.path.join(ROOT, "scripts/history_added.json"), encoding="utf-8")).items():
+        gid = by_name.get(name)
+        if not gid:
+            print("⚠ 목록에 없는 갤러리:", name)
+            continue
+        lst = final.setdefault(gid, [])
+        have = {norm(x["title"]) for x in lst}
+        lst += [x for x in rows if norm(x["title"]) not in have]
+        lst.sort(key=lambda x: x["end"])
     json.dump({"year": YEAR, "checkedOn": dt.date.today().isoformat(), "byGallery": final},
               open(os.path.join(ROOT, "src/data/history-2026.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(os.path.join(ROOT, "scripts/out/history-2026-review.txt"), "w", encoding="utf-8").write("\n".join(review))

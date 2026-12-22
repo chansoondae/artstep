@@ -6,7 +6,7 @@ import { Check, ExternalLink, Eye, X } from "lucide-react";
 import { see } from "@/lib/step";
 import { seenKey, useSeen } from "@/lib/visits";
 import { useSeoulToday } from "@/lib/useSeoulToday";
-import { dday, detailOf, exhibitionsOf, EXHIBITIONS_CHECKED_ON, fmtRange, type Exhibition } from "@/lib/exhibitions";
+import { dday, detailOf, exhibitionsOf, EXHIBITIONS_CHECKED_ON, fmtRange, linkLabel, type Exhibition } from "@/lib/exhibitions";
 
 const SHOW_FIRST = 2; // 전시가 많으면 앞의 둘만 펼치고 나머지는 접어 둠
 
@@ -44,7 +44,7 @@ export function CurrentExhibitions({ galleryId }: { galleryId: string }) {
         </button>
       )}
       <p className="mt-2 text-[11px] text-ink-3">
-        각 공간 공식 홈페이지 기준 · {EXHIBITIONS_CHECKED_ON.replaceAll("-", ".")} 확인 · 이미지 © 각 갤러리·작가
+        공식 홈페이지·전시 정보 사이트 기준 · {EXHIBITIONS_CHECKED_ON.replaceAll("-", ".")} 확인 · 이미지 © 각 갤러리·작가
       </p>
 
       {view && (
@@ -138,7 +138,7 @@ function ExhibitionCard({ galleryId, e, today, onOpen }: { galleryId: string; e:
 
         {e.url && (
           <a href={e.url} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-accent">
-            공식 페이지에서 자세히 <ExternalLink size={14} />
+            {linkLabel(e.url)} <ExternalLink size={14} />
           </a>
         )}
       </div>

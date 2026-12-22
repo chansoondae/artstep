@@ -1038,7 +1038,6 @@ CURATED.update({
         ("2026-03-03", "2026-05-09", "Form into Color", "마치 에이버리 March Avery"),
         ("2026-06-09", "2026-08-14", "Cellular Memory", "메리코켑 베르하누 Merikokeb Berhanu"),
         ("2026-09-02", "2026-10-31", "Who Lived Happily Ever After?", "사이먼 후지와라 Simon Fujiwara"),
-        ("2026-11-21", "2027-01-16", "Joy / The structure of feeling / Be with me always, take any form", "라이언 갠더 Ryan Gander"),
     ], "에스더쉬퍼 공식 홈페이지 (서울 전시만)"),
     "g-370185e5": H([  # 페이스갤러리
         ("2025-10-31", "2026-01-10", "김환기·아돌프 고틀립", "김환기, 아돌프 고틀립"),
@@ -1224,7 +1223,6 @@ CURATED.update({
 
 
 # 국립현대미술관 덕수궁: 12월 개막전 추가
-CURATED["g-a39e5243"]["add"].append({"start": "2026-12-17", "end": "2027-05-09", "title": "파리의 이방인들 Étrangers à Paris", "artist": None, "source": "보도 (에스콰이어, 갤러리현대 Stories)"})
 
 # ── 청담·신사·압구정 ──
 CURATED.update({

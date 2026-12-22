@@ -9,7 +9,7 @@ export const SITE_NAME = "아트프렌즈";
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://artstep-ten.vercel.app";
 export const SITE_TITLE = "전시, 어디까지 가 봤니? · 아트프렌즈";
 // 올해 전시 수(홈 화면의 분모)를 50 단위로 내림. 데이터가 크게 늘면 고치고 build-og.mjs 를 다시 실행 (이미지도 이 값을 읽음)
-export const YEAR_SHOWS = 850;
+export const YEAR_SHOWS = 1700;
 export const SITE_DESC = `${HISTORY_YEAR}년 서울 갤러리 ${STATS.galleries}곳에서 열린 전시 ${YEAR_SHOWS}여 개, 어디까지 가 봤나요? 본 전시를 표시하고 내 기록을 모아 보세요. 동네 레벨을 올려 아트루키에서 아트신까지 — 지금 열리는 전시와 운영 시간도 한눈에.`;
 
 // 기본 미리보기 이미지 (scripts/build-og.mjs 로 생성한 src/app/opengraph-image.png)

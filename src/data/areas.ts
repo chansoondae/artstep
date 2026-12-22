@@ -83,7 +83,7 @@ export const AREAS: Area[] = [
   },
   {
     id: "etc", name: "서울 곳곳", nameEn: "Around Seoul", zoom: 11, center: c.etc,
-    tags: ["#시립미술관", "#동네미술관"],
+    tags: ["#동네미술관"],
     intro:
       "서울 곳곳의 미술관입니다. 북서울과 남서울의 시립미술관, 대학 미술관과 동네 문화공간처럼 도심 밖에서도 만날 수 있는 공간들을 모았습니다.",
   },
