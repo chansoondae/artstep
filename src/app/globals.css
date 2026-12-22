@@ -1,26 +1,354 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
+/* Art Friends — 의미 기반 색 토큰. 실제 값은 아래 [data-theme] 에서 */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-paper: var(--paper);
+  --color-bg: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-feature: var(--feature);
+  --color-player: var(--player);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+
+  --shadow-pill: 0 1px 2px rgb(0 0 0 / 0.06), 0 2px 8px rgb(0 0 0 / 0.06);
+  --shadow-card: 0 8px 28px rgb(0 0 0 / 0.12);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ── 테마 ─────────────────────────────────────────
+   <html data-theme="morandi|marquet|marquet-grey" data-mode="light|dark">
+   (자동 모드는 head 스크립트가 기기 설정을 보고 light/dark 로 정함) */
+
+/* 모란디 — 분필 같은 베이지, 따뜻한 차콜, 먼지 낀 테라코타 */
+:root,
+[data-theme="morandi"] {
+  --paper: #ece7df;
+  --surface: #f7f4ef;
+  --ink: #2f2b28;
+  --ink-2: #5f5953;
+  --ink-3: #736b64;
+  --line: #ddd5ca;
+  --accent: #8c5a4b;
+  --on-accent: #ffffff;
+  --accent-soft: #ece0d8;
+  --feature: #3b3633;
+  --player: #3b3633;
+  --map-land: #f7f4ef;
+  --map-stroke: #d2c9bc;
+  --map-water: #d9ddd5;
+  --map-park: #dfdfcf;
+  --ok: #2f7a55;
+  --ok-soft: #e1ede4;
+  --c1: #c4a49a;
+  --c2: #a3a88f;
+  --c3: #c9ab7e;
+  --c4: #8e9aa3;
+  color-scheme: light;
+}
+[data-theme="morandi"][data-mode="dark"],
+:root:not([data-theme])[data-mode="dark"] {
+  --paper: #1e1b19;
+  --surface: #292522;
+  --ink: #ece6de;
+  --ink-2: #c4bbb1;
+  --ink-3: #9a9086;
+  --line: #3a3430;
+  --accent: #d09a87;
+  --on-accent: #1e1b19;
+  --accent-soft: #3a2b26;
+  --feature: #2f2a27;
+  --player: #141210;
+  --map-land: #262220;
+  --map-stroke: #3d3632;
+  --map-water: #2b302c;
+  --map-park: #2b2d25;
+  --ok: #86c9a2;
+  --ok-soft: #1f3127;
+  --c1: #8a6f68;
+  --c2: #6f735f;
+  --c3: #8c7756;
+  --c4: #5f6a72;
+  color-scheme: dark;
 }
 
+/* 마르케 블루 — 항구와 센강의 진주빛 회색, 청회색 바다 */
+[data-theme="marquet"] {
+  --paper: #e4e9eb;
+  --surface: #f3f6f6;
+  --ink: #1f2a30;
+  --ink-2: #4a5a63;
+  --ink-3: #60707a;
+  --line: #cfd9dd;
+  --accent: #3b6a80;
+  --on-accent: #ffffff;
+  --accent-soft: #d9e6eb;
+  --feature: #243843;
+  --player: #243843;
+  --map-land: #f3f6f6;
+  --map-stroke: #c3cfd4;
+  --map-water: #b9cfd9;
+  --map-park: #d6dfda;
+  --ok: #2f7a55;
+  --ok-soft: #dfece5;
+  --c1: #b7c8cf;
+  --c2: #7fa2b3;
+  --c3: #5b8396;
+  --c4: #a3b5ad;
+  color-scheme: light;
+}
+[data-theme="marquet"][data-mode="dark"] {
+  --paper: #121a1f;
+  --surface: #1b252b;
+  --ink: #e4ecef;
+  --ink-2: #b5c3ca;
+  --ink-3: #8a9ea7;
+  --line: #2b3840;
+  --accent: #86b6cb;
+  --on-accent: #0f171c;
+  --accent-soft: #1d3440;
+  --feature: #1f2b32;
+  --player: #0b1216;
+  --map-land: #17222a;
+  --map-stroke: #2d3b43;
+  --map-water: #0e2a37;
+  --map-park: #1a2a27;
+  --ok: #86c9a2;
+  --ok-soft: #1a3026;
+  --c1: #4c6470;
+  --c2: #3f6577;
+  --c3: #2f5263;
+  --c4: #4a5f58;
+  color-scheme: dark;
+}
+
+/* 마르케 그레이 — 비 오는 파리의 은회색, 슬레이트 */
+[data-theme="marquet-grey"] {
+  --paper: #e6e7e3;
+  --surface: #f4f4f1;
+  --ink: #23272a;
+  --ink-2: #50565b;
+  --ink-3: #6a7176;
+  --line: #d3d6d2;
+  --accent: #4d6370;
+  --on-accent: #ffffff;
+  --accent-soft: #dde3e5;
+  --feature: #2c3135;
+  --player: #2c3135;
+  --map-land: #f4f4f1;
+  --map-stroke: #c9cdca;
+  --map-water: #cdd5d6;
+  --map-park: #d9ddd5;
+  --ok: #2f7a55;
+  --ok-soft: #e0ebe3;
+  --c1: #9aa7ac;
+  --c2: #7f8a78;
+  --c3: #b8a27a;
+  --c4: #6d7a80;
+  color-scheme: light;
+}
+[data-theme="marquet-grey"][data-mode="dark"] {
+  --paper: #17181a;
+  --surface: #222426;
+  --ink: #e8e9e8;
+  --ink-2: #bcc0c2;
+  --ink-3: #90959a;
+  --line: #323538;
+  --accent: #a9bcc6;
+  --on-accent: #141618;
+  --accent-soft: #2a3236;
+  --feature: #26292b;
+  --player: #0e0f10;
+  --map-land: #1f2123;
+  --map-stroke: #36393c;
+  --map-water: #252d31;
+  --map-park: #23271f;
+  --ok: #86c9a2;
+  --ok-soft: #1d2e24;
+  --c1: #5b666b;
+  --c2: #59614f;
+  --c3: #7a6c52;
+  --c4: #4f5a60;
+  color-scheme: dark;
+}
+
+:root {
+  --nav-h: 68px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+}
+
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  word-break: keep-all;
+}
+
+/* 앱 컬럼: 모바일은 전체, 데스크톱은 폰 폭으로 가운데 */
+.app-col {
+  width: 100%;
+  max-width: 480px;
+  margin-inline: auto;
+}
+
+input[type="range"].seek {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 9999px;
+  background: linear-gradient(to right, #fff var(--p, 0%), rgb(255 255 255 / 0.3) var(--p, 0%));
+  outline: none;
+}
+input[type="range"].seek::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgb(255 255 255 / 0.25);
+}
+input[type="range"].seek::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border: 0;
+  border-radius: 9999px;
+  background: #fff;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+/* ── 호버 애니메이션 ───────────────────────────── */
+.map-dot {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), fill 0.25s ease, opacity 0.25s ease, stroke 0.25s ease;
+}
+.map-line {
+  transition: stroke 0.25s ease, stroke-width 0.25s ease;
+}
+.map-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: map-pulse 1.6s ease-out infinite;
+}
+@keyframes map-pulse {
+  from { transform: scale(1); opacity: 0.7; }
+  to { transform: scale(3.2); opacity: 0; }
+}
+.map-pill {
+  translate: -50% -50%;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease, background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.map-pill:hover { transform: translateY(-3px) scale(1.06); box-shadow: var(--shadow-card); }
+.map-pill:active { transform: scale(0.97); }
+
+/* 구글 지도 마커 */
+.gm-pin {
+  position: relative;
+  display: block;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  transform-origin: center;
+}
+.gm-pin:hover,
+.gm-pin[data-active="true"] { transform: scale(1.45); }
+/* 핀: 다녀온 곳은 꽉 찬 점, 아직 안 간 곳은 빈 점, 마감 임박은 주황 테두리가 숨 쉬듯 */
+:root { --urgent: #e0603e; --urgent-strong: #b8432a; }
+.gm-pin::after { content: ""; position: absolute; inset: -8px; border-radius: 9999px; } /* 손가락으로 누르기 쉽게 */
+.gm-dot { background: var(--surface); border: 2.5px solid var(--accent); }
+.gm-pin[data-visited="true"] .gm-dot, .gm-dot[data-v="1"] { background: var(--accent); border-color: var(--surface); }
+.gm-pin[data-closing="true"] .gm-dot { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4.5px var(--urgent); }
+.gm-pin[data-closing="true"]::before {
+  content: ""; position: absolute; inset: -7px; border-radius: 9999px; border: 2px solid var(--urgent);
+  animation: gm-urgent 1.8s ease-out infinite; pointer-events: none;
+}
+@keyframes gm-urgent { 0% { opacity: .8; transform: scale(.7); } 100% { opacity: 0; transform: scale(1.5); } }
+.gm-tip {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 8px);
+  translate: -50% 0;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(6px) scale(0.9);
+  transition: opacity 0.2s ease, transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.gm-pin:hover .gm-tip { opacity: 1; transform: translateY(0) scale(calc(1 / 1.45)); }
+
+/* 목록 카드 */
+.lift {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+}
+@media (hover: hover) {
+  .lift:hover { transform: translateY(-2px); box-shadow: var(--shadow-card); }
+  .lift:hover .lift-img { transform: scale(1.08); }
+}
+.lift-img { transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
+
+@media (prefers-reduced-motion: reduce) {
+  .map-dot, .map-line, .map-pill, .gm-pin, .gm-tip, .lift, .lift-img { transition: none; }
+  .map-pulse, .gm-pin::before { animation: none; opacity: 0; }
+}
+
+/* ── 내 발자국: 벌집 ───────────────────────────── */
+.hive { --gap: 5px; --w: calc((100% - (var(--cols) - 0.5) * var(--gap)) / (var(--cols) + 0.5)); }
+.hive-row { display: flex; gap: var(--gap); }
+.hive-row + .hive-row { margin-top: calc(var(--w) * -0.2887 + var(--gap) * 0.87); } /* 윗줄과 1/4 겹침 */
+.hive-row[data-odd="true"] { padding-left: calc(var(--w) / 2 + var(--gap) / 2); }
+.hex {
+  position: relative; display: grid; place-items: center; overflow: hidden;
+  width: var(--w); aspect-ratio: 1 / 1.1547; flex: none;
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  /* 아직 안 긁은 칸: 은박 같은 줄무늬 */
+  background: repeating-linear-gradient(135deg, var(--line) 0 3px, color-mix(in oklab, var(--line) 70%, var(--surface)) 3px 6px);
+  transition: transform .25s cubic-bezier(.34,1.56,.64,1), filter .2s;
+}
+.hex[data-on="true"] { background: var(--accent); }
+.hex[data-on="true"]::after { content: ""; position: absolute; inset: 0; background: color-mix(in oklab, var(--accent) 45%, transparent); }
+.hex > svg { z-index: 1; }
+@media (hover: hover) { .hex:hover { transform: scale(1.12); filter: brightness(1.05); z-index: 2; } }
+.hex:focus-visible { outline: none; filter: drop-shadow(0 0 0 var(--ink)); transform: scale(1.12); }
+
+/* 동네 레벨 배지 */
+.badge-hex {
+  display: grid; place-items: center; align-content: center; width: 58px; aspect-ratio: 1 / 1.1547;
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  background: repeating-linear-gradient(135deg, var(--line) 0 3px, color-mix(in oklab, var(--line) 70%, var(--surface)) 3px 6px);
+  color: var(--ink-3);
+}
+.badge-hex[data-lv="1"] { background: var(--accent-soft); color: var(--accent); }
+.badge-hex[data-lv="2"] { background: color-mix(in oklab, var(--accent) 55%, var(--surface)); color: var(--on-accent); }
+.badge-hex[data-lv="3"] { background: var(--accent); color: var(--on-accent); }
+.badge-hex[data-lv="4"] { background: linear-gradient(135deg, #c9ab7e, var(--accent) 60%, #6e4436); color: #fff; }
+
+/* 대표 얼굴 테두리 (종합 레벨) */
+.face-silver { box-shadow: 0 0 0 2px #cfd3d6, 0 0 0 3px rgb(0 0 0 / 0.08); }
+.face-gold { box-shadow: 0 0 0 3px #c9ab7e, 0 0 0 4px rgb(0 0 0 / 0.1); }
+.face-master { box-shadow: 0 0 0 2px #e6cf9c, 0 0 0 4px var(--accent), 0 0 0 6px #c9ab7e; }
+
+/* 알림 */
+.toast { animation: toast-in .28s cubic-bezier(.22,1,.36,1); }
+@keyframes toast-in { from { opacity: 0; transform: translateY(-10px); } }
+:where(a, button, summary, label):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* 홈 상단 "지금 본 사람들" 띠: 같은 줄 두 벌을 이어 붙여 끝없이 흐르게 */
+@keyframes ticker { to { transform: translateX(-50%); } }
+.ticker-track { animation: ticker 60s linear infinite; }
+.ticker-mask { mask-image: linear-gradient(90deg, transparent, #000 16px, #000 calc(100% - 16px), transparent); }
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track, .toast { animation: none; }
 }

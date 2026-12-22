@@ -1,5 +1,5 @@
 {
-  "name": "odii",
+  "name": "artstep",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,6 +9,8 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@vis.gl/react-google-maps": "^1.10.2",
+    "lucide-react": "^1.95.0",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
