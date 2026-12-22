@@ -2,8 +2,8 @@
 // 실제 데이터(구 경계, 갤러리 좌표)로 HTML 을 그려 헤드리스 Chrome 으로 1200×630 PNG 를 찍습니다.
 //   (Chrome 이 9333 포트로 떠 있어야 함 — crawl-exhibitions.mjs 머리말 참고)
 //   node scripts/build-og.mjs
-// 결과: src/app/opengraph-image.png, src/app/twitter-image.png (+ .alt.txt)
-import { readFileSync, writeFileSync, copyFileSync, mkdtempSync } from "node:fs";
+// 결과: src/app/opengraph-image.png, twitter-image.png (+ .alt.txt), public/og/*.png (아래 OUT)
+import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { tmpdir } from "node:os";
 import path from "node:path";
@@ -16,8 +16,19 @@ const galleries = read("src/data/galleries.json").filter((g) => g.status !== "CL
 const P = { minLng: 126.76, maxLat: 37.705, scale: 2400, k: Math.cos((37.55 * Math.PI) / 180) };
 const proj = ([lat, lng]) => [(lng - P.minLng) * P.k * P.scale, (P.maxLat - lat) * P.scale];
 
-// 모란디 팔레트 (globals.css 와 같은 값)
-const C = { paper: "#ece7df", surface: "#f7f4ef", ink: "#2f2b28", ink2: "#5f5953", ink3: "#79716a", line: "#d2c9bc", water: "#d4dad6", accent: "#8c5a4b" };
+// 테마 색은 globals.css 의 밝은 화면 값을 그대로 읽음
+const css = readFileSync(path.join(root, "src/app/globals.css"), "utf8");
+function palette(theme) {
+  const block = css.match(new RegExp(`\\[data-theme="${theme}"\\] \\{([^}]*)\\}`))[1];
+  const v = (name) => block.match(new RegExp(`--${name}: (#[0-9a-f]+)`))[1];
+  return { paper: v("paper"), surface: v("surface"), ink: v("ink"), ink2: v("ink-2"), ink3: v("ink-3"), line: v("map-stroke"), water: v("map-water"), accent: v("accent") };
+}
+// 기본은 마르케 블루. /?v=morandi → 모란디, /?v=marquet → 마르케 그레이
+const OUT = [
+  { theme: "marquet", files: ["src/app/opengraph-image.png", "src/app/twitter-image.png"] },
+  { theme: "morandi", files: ["public/og/morandi.png"] },
+  { theme: "marquet-grey", files: ["public/og/marquet.png"] },
+];
 const NAME = { samcheong: "삼청·북촌", seochon: "서촌", insadong: "인사동", pyeongchang: "평창·부암", seongbuk: "성북동", hannam: "한남", seongsu: "성수", cheongdam: "청담", gangnam: "강남" };
 // 예시 진행도: 동네 핀에 "n/전체"와 진행 막대 (실제 사용자 기록 아님, 미리보기용 그림)
 const DEMO = { samcheong: 0.55, seochon: 0.3, insadong: 0.2, pyeongchang: 0.4, seongbuk: 0.6, hannam: 0.35, seongsu: 0.15, cheongdam: 0.25, gangnam: 0.1 };
@@ -32,6 +43,11 @@ const dots = galleries.map((g) => { const [x, y] = pt(proj([g.lat, g.lng])); ret
 const been = new Set();
 for (const [id, r] of Object.entries(DEMO)) { const l = galleries.filter((g) => g.area === id); l.slice(0, Math.round(l.length * r)).forEach((g) => been.add(g.id)); }
 const beenDots = galleries.filter((g) => been.has(g.id)).map((g) => { const [x, y] = pt(proj([g.lat, g.lng])); return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.6"/>`; }).join("");
+// 네이버는 5:3 으로 잘라 양옆이 75px 씩 사라짐 → 글자와 동네 이름표는 이 여백 안쪽에만
+const SAFE = 116;
+const total = galleries.length;
+const shows = readFileSync(path.join(root, "src/lib/seo.ts"), "utf8").match(/YEAR_SHOWS = (\d+)/)[1];
+function draw(C) {
 const pins = Object.keys(DEMO).map((s) => {
   const [x, y] = pt(proj(centers[s]));
   const n = count(s), k = Math.round(n * DEMO[s]);
@@ -47,11 +63,7 @@ const hive = [1, 1, 1, 0, 1, 0, 0, 1, 0, 0].map((on, i) => {
   const x = 14 + i * 26, y = 16 + (i % 2) * 0;
   return `<g transform="translate(${x},${y})"><path d="${HEX}" fill="${on ? C.accent : C.line}" ${on ? "" : `fill-opacity=".7"`}/></g>`;
 }).join("");
-// 네이버는 5:3 으로 잘라 양옆이 75px 씩 사라짐 → 글자와 동네 이름표는 이 여백 안쪽에만
-const SAFE = 116;
-const total = galleries.length;
-const shows = readFileSync(path.join(root, "src/lib/seo.ts"), "utf8").match(/YEAR_SHOWS = (\d+)/)[1];
-const html = `<!doctype html><html lang="ko"><head><meta charset="utf-8">
+return `<!doctype html><html lang="ko"><head><meta charset="utf-8">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>*{margin:0;box-sizing:border-box}body{width:1200px;height:630px;background:${C.paper};font-family:"Pretendard Variable",Pretendard,sans-serif;color:${C.ink};overflow:hidden;position:relative;letter-spacing:-0.01em}
 .l{position:absolute;left:${SAFE}px;top:62px;width:460px}.brand{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:700;color:${C.accent};letter-spacing:0.02em}
@@ -76,10 +88,10 @@ h1{margin-top:38px;font-size:60px;line-height:1.18;font-weight:700;letter-spacin
 </div>
 <div class="foot">본 전시 기록 · 동네 레벨 · 지금 열리는 전시</div>
 </body></html>`;
+}
 
 const dir = mkdtempSync(path.join(tmpdir(), "og-"));
 const file = path.join(dir, "og.html");
-writeFileSync(file, html);
 
 const t = await (await fetch("http://127.0.0.1:9333/json/new?about:blank", { method: "PUT" })).json();
 const ws = new WebSocket(t.webSocketDebuggerUrl);
@@ -89,17 +101,18 @@ ws.onmessage = (m) => { const d = JSON.parse(m.data); if (d.id && pend.has(d.id)
 await new Promise((r) => (ws.onopen = r));
 const send = (method, params = {}) => new Promise((r) => { const i = ++id; pend.set(i, r); ws.send(JSON.stringify({ id: i, method, params })); });
 await send("Emulation.setDeviceMetricsOverride", { width: 1200, height: 630, deviceScaleFactor: 1, mobile: false });
+for (const { theme, files } of OUT) {
+writeFileSync(file, draw(palette(theme)));
 await send("Page.navigate", { url: "file://" + file });
 await new Promise((r) => setTimeout(r, 1500));
 await send("Runtime.evaluate", { expression: "document.fonts.ready.then(()=>1)", awaitPromise: true });
 await new Promise((r) => setTimeout(r, 300));
 const shot = await send("Page.captureScreenshot", { format: "png", clip: { x: 0, y: 0, width: 1200, height: 630, scale: 1 } });
-const out = path.join(root, "src/app/opengraph-image.png");
-writeFileSync(out, Buffer.from(shot.data, "base64"));
-copyFileSync(out, path.join(root, "src/app/twitter-image.png"));
+for (const f of files) writeFileSync(path.join(root, f), Buffer.from(shot.data, "base64"));
+console.log(theme, "→", files.join(", "));
+}
 const alt = `서울 갤러리 ${total}곳 지도 위에 동네별로 다녀온 갤러리 수가 표시된 그림과 "전시, 어디까지 가 봤니?" 문구가 있는 아트프렌즈 소개 이미지`;
 writeFileSync(path.join(root, "src/app/opengraph-image.alt.txt"), alt);
 writeFileSync(path.join(root, "src/app/twitter-image.alt.txt"), alt);
 await fetch(`http://127.0.0.1:9333/json/close/${t.id}`);
 ws.close();
-console.log("OG 이미지 →", out);

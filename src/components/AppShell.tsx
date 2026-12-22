@@ -2,7 +2,7 @@
 
 import { StepToast } from "./StepToast";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { useAppPath } from "@/lib/useAppPath";
 import { createContext, useContext, useState } from "react";
 import { Footprints, Home, Map, MapPin, Search } from "lucide-react";
 import type { AreaId } from "@/data/areas";
@@ -26,7 +26,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 }
 
 function Frame({ children }: { children: React.ReactNode }) {
-  const path = usePathname();
+  const path = useAppPath();
   // 관리 화면은 넓게, 내비 없이
   if (path.startsWith("/admin")) return <div className="min-h-dvh bg-paper">{children}</div>;
   return (

@@ -30,6 +30,17 @@ export function pageMeta(title: string, description: string, path: string, image
   };
 }
 
+/** /?v=… 공유용 홈: 문구는 같고 미리보기 이미지 색만 다름 (public/og, scripts/build-og.mjs 가 만듦) */
+export function lookMeta(v: "morandi" | "marquet"): Metadata {
+  const image = { ...DEFAULT_OG, url: `/og/${v}.png` };
+  return {
+    // 검색용 대표 주소는 홈 하나로, og:url 은 색이 유지되도록 v 를 붙인 주소로
+    alternates: { canonical: "/" },
+    openGraph: { type: "website", locale: "ko_KR", siteName: SITE_NAME, title: SITE_TITLE, description: SITE_DESC, url: `/?v=${v}`, images: [image] },
+    twitter: { card: "summary_large_image", title: SITE_TITLE, description: SITE_DESC, images: [image] },
+  };
+}
+
 export function areaMeta(a: Area): Metadata {
   const n = galleriesIn(a.id).length;
   // 인사말("…에 오신 것을 환영합니다.", "…지역입니다.") 다음 문장부터
