@@ -7,6 +7,7 @@ import { Footprints, ChevronLeft, ExternalLink, Globe, Home, MapPin, Navigation,
 import { AREA_BY_ID } from "@/data/areas";
 import { directionsUrl, GALLERY_BY_ID, galleriesIn, mapsSearchUrl, storyOf } from "@/lib/galleries";
 import { GalleryPhoto } from "@/components/GalleryPhoto";
+import { AreaListSheet } from "@/components/AreaListSheet";
 import { GalleryMap } from "@/components/GalleryMap";
 import { OpeningHours } from "@/components/OpeningHours";
 import { setVisit, useVisits } from "@/lib/visits";
@@ -129,7 +130,7 @@ export function GalleryView({ id }: { id: string }) {
           <GalleryMap galleries={[g]} center={[g.lat, g.lng]} zoom={g.approx ? 15 : 17} selectedId={g.id} fit={false} className="h-64" />
         </div>
 
-        <nav className="mt-8 grid grid-cols-2 gap-2 text-sm">
+        <nav className="mt-8 grid grid-cols-[1fr_auto_1fr] gap-2 text-sm">
           {idx > 0 ? (
             <Link href={`/gallery/${siblings[idx - 1].id}`} className="truncate rounded-xl bg-accent-soft px-3 py-3 text-accent">
               ‹ {siblings[idx - 1].name}
@@ -137,6 +138,7 @@ export function GalleryView({ id }: { id: string }) {
           ) : (
             <span />
           )}
+          <AreaListSheet current={g} />
           {idx < siblings.length - 1 && (
             <Link href={`/gallery/${siblings[idx + 1].id}`} className="truncate rounded-xl bg-accent-soft px-3 py-3 text-right text-accent">
               {siblings[idx + 1].name} ›

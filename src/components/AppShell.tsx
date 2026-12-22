@@ -1,6 +1,7 @@
 "use client";
 
 import { StepToast } from "./StepToast";
+import { TipPrompt } from "./TipPrompt";
 import Link from "next/link";
 import { useAppPath } from "@/lib/useAppPath";
 import { createContext, useContext, useState } from "react";
@@ -20,6 +21,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   return (
     <AreaCtx.Provider value={{ area, setArea }}>
       <Frame>{children}</Frame>
+      <TipPrompt />
       <StepToast />
     </AreaCtx.Provider>
   );

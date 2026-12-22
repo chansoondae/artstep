@@ -5,6 +5,7 @@ import { useSyncExternalStore } from "react";
 import { computeProgress, type Progress } from "./progress";
 import { GALLERY_BY_ID } from "./galleries";
 import { getProfile, setProfile } from "./profile";
+import { maybeAskTip } from "./tips";
 import { getSeen, getVisits, removeSeen, removeVisit, restore, seenKey, setSeen, setVisit, snapshot, todaySeoul, type Records } from "./visits";
 
 export type StepToast = { text: string; undo?: () => void };
@@ -30,6 +31,8 @@ function show(text: string, undo?: () => void) {
   emit({ text, undo });
   timer = setTimeout(() => emit(null), undo ? 5000 : 3200);
 }
+
+export const showToast = (text: string) => show(text);
 
 const progressOf = (r: Records) => computeProgress(r.visits, r.seen);
 
@@ -64,8 +67,9 @@ function announce(galleryId: string, before: Progress, after: Progress, lead: st
 }
 
 export function step(id: string) {
-  if (getVisits()[id]) change(() => removeVisit(id), () => `${GALLERY_BY_ID[id].name} 방문 표시를 지웠어요`);
-  else change(() => setVisit(id, todaySeoul()), (b, a) => announce(id, b, a));
+  if (getVisits()[id]) return change(() => removeVisit(id), () => `${GALLERY_BY_ID[id].name} 방문 표시를 지웠어요`);
+  change(() => setVisit(id, todaySeoul()), (b, a) => announce(id, b, a));
+  maybeAskTip(id);
 }
 
 /**
@@ -85,4 +89,5 @@ export function see(galleryId: string, title: string, end: string) {
     },
     (b, a) => announce(galleryId, b, a, [newVisit ? "봤어요 + 갤러리 방문" : "봤어요"]),
   );
+  if (newVisit) maybeAskTip(galleryId);
 }

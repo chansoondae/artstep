@@ -345,10 +345,14 @@ input[type="range"].seek::-moz-range-thumb {
 @keyframes toast-in { from { opacity: 0; transform: translateY(-10px); } }
 :where(a, button, summary, label):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
+/* 버튼 위로 올라오는 목록 */
+.sheet[open] { animation: sheet-in .3s cubic-bezier(.22,1,.36,1); }
+@keyframes sheet-in { from { opacity: 0; transform: translateY(24px); } }
+
 /* 홈 상단 "지금 본 사람들" 띠: 같은 줄 두 벌을 이어 붙여 끝없이 흐르게 */
 @keyframes ticker { to { transform: translateX(-50%); } }
 .ticker-track { animation: ticker 60s linear infinite; }
 .ticker-mask { mask-image: linear-gradient(90deg, transparent, #000 16px, #000 calc(100% - 16px), transparent); }
 @media (prefers-reduced-motion: reduce) {
-  .ticker-track, .toast { animation: none; }
+  .ticker-track, .toast, .sheet[open] { animation: none; }
 }
