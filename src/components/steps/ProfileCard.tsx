@@ -17,8 +17,8 @@ export function ProfileCard({ pr, onPickFace }: { pr: Progress; onPickFace: () =
     setEditing(false);
   };
   const share = async () => {
-    const text = `${nick} · Lv.${pr.level.rank} ${pr.level.name} · ${pr.title}\n서울 갤러리 ${pr.visited}곳, ${pr.score}점 — 아트프렌즈 발자국`;
-    const data = { title: "내 서울 갤러리 발자국", text, url: location.origin };
+    const text = `${nick} · Lv.${pr.level.rank} ${pr.level.name} · ${pr.title}\n서울 갤러리 ${pr.visited}곳, ${pr.score}점 — 아트프렌즈`;
+    const data = { title: "내 전시 기록", text, url: location.origin };
     if (navigator.share) await navigator.share(data).catch(() => {});
     else {
       await navigator.clipboard?.writeText(`${text}\n${location.origin}`);
@@ -73,7 +73,7 @@ export function ProfileCard({ pr, onPickFace }: { pr: Progress; onPickFace: () =
           <p className={`mt-1 truncate font-extrabold leading-none tracking-tight ${pr.level.name.length > 4 ? "text-[26px]" : "text-[32px]"}`}>{pr.level.name}</p>
           <p className="mt-1.5 truncate text-sm text-paper/70">{pr.title}</p>
         </div>
-        <button onClick={share} aria-label="내 발자국 공유" className="grid size-9 shrink-0 place-items-center rounded-full bg-paper/10">
+        <button onClick={share} aria-label="내 전시 기록 공유" className="grid size-9 shrink-0 place-items-center rounded-full bg-paper/10">
           <Share size={17} />
         </button>
       </div>
@@ -92,16 +92,14 @@ export function ProfileCard({ pr, onPickFace }: { pr: Progress; onPickFace: () =
         <div className="mt-3 h-2 overflow-hidden rounded-full bg-paper/15">
           <div className="h-full rounded-full bg-paper transition-[width] duration-700" style={{ width: `${Math.max(2, pr.toNext * 100)}%` }} />
         </div>
-        <p className="mt-2 text-xs text-paper/70">
-          {pr.next ? (
-            <>
+        {pr.next && (
+          <>
+            <p className="mt-2 text-xs text-paper/70">
               Lv.{pr.next.rank} <b className="text-paper">{pr.next.name}</b>까지 {pr.next.min - pr.score}점
-            </>
-          ) : (
-            "최고 레벨이에요. 서울의 갤러리를 가장 많이 걸은 사람 중 하나예요."
-          )}
-        </p>
-        <p className="mt-3 text-sm leading-relaxed text-paper/85">{pr.level.line}</p>
+            </p>
+            <p className="mt-3 text-sm leading-relaxed text-paper/85">{pr.level.line}</p>
+          </>
+        )}
       </div>
     </section>
   );

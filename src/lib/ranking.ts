@@ -1,4 +1,4 @@
-// 2026 랭킹. 본 전시('봤어요')와 다녀온 갤러리(발자국) 두 기록으로 계산하고, 나와 다른 사람이 같은 기준을 씀
+// 2026 랭킹. 본 전시('봤어요')와 다녀온 갤러리 두 기록으로 계산하고, 나와 다른 사람이 같은 기준을 씀
 // 지금은 예시 이용자(demoPeople)와 비교. 서버가 생기면 demoRunners() 자리에 실제 이용자 기록을 넣으면 됨
 import { AREAS, type AreaId } from "@/data/areas";
 import { DEMO_PEOPLE, type DemoPerson } from "@/data/demoPeople";
@@ -77,7 +77,7 @@ function build(people: DemoPerson[], today: string): Runner[] {
       .sort((a, b) => b.s - a.s)
       .slice(0, shows)
       .map((x) => x.k);
-    // 전시는 표시하지 않고 발자국만 남긴 갤러리도 조금씩 (사람마다 0~60%)
+    // 전시는 표시하지 않고 방문만 표시한 갤러리도 조금씩 (사람마다 0~60%)
     const from = new Set(seen.map(galleryOf));
     const extra = GALLERIES.filter((g) => !from.has(g.id))
       .map((g) => ({ id: g.id, s: hash(`${p.nick}/${g.id}`) ** (1 / (areas.includes(g.area) ? 5 : 1)) }))

@@ -67,7 +67,7 @@ export function fmtRange(e: { start: string | null; end: string }) {
   return `${f(e.start)} – ${sy === ey ? f(e.end).slice(5) : f(e.end)}`;
 }
 
-/** 그날 열려 있던 전시 (발자국 점수용) */
+/** 그날 열려 있던 전시 (방문 점수용) */
 export function onViewAt(galleryId: string, date: string): Exhibition[] {
   return (byGallery()[galleryId] ?? []).filter((e) => (!e.start || e.start <= date) && date <= e.end);
 }

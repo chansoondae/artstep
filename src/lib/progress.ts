@@ -1,5 +1,5 @@
-// 발자국으로 계산하는 종합 점수 · 종합 레벨 · 지역 레벨 · 칭호 · 열린 얼굴
-// 저장하지 않고 발자국 기록에서 바로 구합니다 (기록이 곧 근거).
+// 방문 기록으로 계산하는 종합 점수 · 종합 레벨 · 지역 레벨 · 칭호 · 열린 얼굴
+// 저장하지 않고 방문 기록에서 바로 구합니다 (기록이 곧 근거).
 import { AREAS, type Area, type AreaId } from "@/data/areas";
 import { FACES, type Face } from "@/data/faces";
 import { galleriesIn, GALLERY_BY_ID } from "./galleries";
@@ -7,8 +7,8 @@ import type { Seen, Visits } from "./visits";
 
 /** 점수표 — 화면의 '점수 받는 법'에도 그대로 보여 줍니다 */
 export const POINTS = {
-  visit: { pt: 10, label: "갤러리 발자국", how: "갤러리 한 곳에 발자국" },
-  newArea: { pt: 20, label: "새 동네 첫 발자국", how: "처음 가 보는 동네의 첫 발자국" },
+  visit: { pt: 10, label: "갤러리 방문", how: "갤러리 한 곳에 다녀올 때마다" },
+  newArea: { pt: 20, label: "새 동네 첫 방문", how: "처음 가 보는 동네의 첫 갤러리" },
   show: { pt: 10, label: "본 전시", how: "전시마다 눈 표시 — 전시가 바뀌면 또" },
   tour: { pt: 15, label: "투어 데이", how: "하루에 세 곳 이상 다녀오면" },
 } as const;
@@ -16,14 +16,14 @@ export const POINTS = {
 // ── 지역 레벨 ───────────────────────────────
 export const AREA_LEVELS = [
   { lv: 0, name: "아직 0곳", bonus: 0 },
-  { lv: 1, name: "첫 발자국", bonus: 0 },
+  { lv: 1, name: "첫 방문", bonus: 0 },
   { lv: 2, name: "단골", bonus: 30 },
   { lv: 3, name: "동네 고수", bonus: 60 },
   { lv: 4, name: "올클리어", bonus: 150 },
 ] as const;
 
 /**
- * 레벨별로 필요한 갤러리 수 [첫 발자국, 단골, 동네 고수, 올클리어]
+ * 레벨별로 필요한 갤러리 수 [첫 방문, 단골, 동네 고수, 올클리어]
  * 단골: 3곳 또는 1/4 이상 · 동네 고수: 절반 이상 · 올클리어: 전부.
  * 갤러리가 적은 동네(예: 성수 4곳)에서도 순서가 뒤집히지 않게 한 단계씩 벌려 둡니다.
  */
@@ -50,7 +50,7 @@ export const LEVELS = [
   { rank: 7, name: "아트컬렉터", min: 1300, line: "본 전시가 쌓여 나만의 컬렉션이 됐어요." },
   { rank: 8, name: "아트마스터", min: 1800, line: "어느 동네에 뭐가 걸렸는지 먼저 알아요." },
   { rank: 9, name: "아트레전드", min: 2500, line: "갤러리에서 먼저 알아보는 얼굴이 됐어요." },
-  { rank: 10, name: "아트신", min: 3400, line: "서울 아트 신(scene)에 당신이 빠지면 섭섭해요. 이제 다른 사람에게 코스를 짜 줄 차례예요." },
+  { rank: 10, name: "아트신", min: 3400, line: "" },
 ] as const;
 
 export type Progress = ReturnType<typeof computeProgress>;
@@ -91,7 +91,8 @@ export function computeProgress(visits: Visits, seen: Seen = {}) {
 
   // 대표 동네: 레벨이 가장 높고, 같으면 더 많이 다닌 곳
   const home = [...areas].filter((a) => a.n > 0).sort((a, b) => b.lv - a.lv || b.n / b.total - a.n / a.total)[0] ?? null;
-  const title = home ? `${home.area.name} ${home.name}` : "아직 첫 동네를 고르는 중";
+  // 최고 레벨은 동네 칭호나 설명 없이 이 한마디만
+  const title = !next ? "아트신은 아트신" : home ? `${home.area.name} ${home.name}` : "아직 첫 동네를 고르는 중";
 
   const unlocked = (f: Face) =>
     f.unlock.kind === "start" ||

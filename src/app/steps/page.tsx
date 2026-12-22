@@ -27,14 +27,14 @@ export default function Steps() {
 
   return (
     <main className="px-4">
-      <PageHeader title="내 발자국" />
+      <PageHeader title="내 전시 기록" />
       <StepsTabs />
       <YearShows className="mt-3" />
       <ProfileCard pr={pr} onPickFace={toFaces} />
       {pr.visited === 0 && (
         <div className="mt-3 rounded-2xl bg-surface p-4">
           <p className="font-bold">아직 긁은 칸이 없어요</p>
-          <p className="mt-1 text-sm text-ink-2">올해 본 전시부터 찾아서 봤어요를 눌러 보세요. 갤러리 발자국도 함께 찍혀요.</p>
+          <p className="mt-1 text-sm text-ink-2">올해 본 전시부터 찾아서 봤어요를 눌러 보세요. 다녀온 갤러리로도 함께 표시돼요.</p>
           <div className="mt-3 grid grid-cols-2 gap-2 text-center text-sm font-bold">
             <Link href="/all" className="rounded-xl bg-accent py-3 text-on-accent">본 전시 찾기</Link>
             <Link href="/nearby" className="rounded-xl border border-line py-3 text-accent">오늘 코스 보기</Link>
@@ -98,7 +98,7 @@ export default function Steps() {
         </div>
       )}
       <p className="mt-10 text-center text-xs text-ink-3">
-        발자국과 이름표는 이 기기에만 저장돼요.
+        기록과 이름표는 이 기기에만 저장돼요.
       </p>
     </main>
   );

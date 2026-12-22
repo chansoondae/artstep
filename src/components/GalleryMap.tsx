@@ -99,12 +99,12 @@ export function GalleryMap({ galleries, center, zoom = 13, selectedId, user, cla
           <button
             onClick={() => step(active.id)}
             aria-pressed={Boolean(visits[active.id])}
-            aria-label={visits[active.id] ? `${active.name} 발자국 지우기` : `${active.name} 다녀왔어요`}
+            aria-label={visits[active.id] ? `${active.name} 방문 표시 지우기` : `${active.name} 다녀왔어요`}
             className={`flex shrink-0 items-center gap-1 rounded-full px-3 py-2 text-xs font-bold transition-transform active:scale-90 ${
               visits[active.id] ? "bg-accent-soft text-accent ring-1 ring-accent" : "bg-accent text-on-accent"
             }`}
           >
-            <Footprints size={16} /> {visits[active.id] ? "다녀옴" : "발자국"}
+            <Footprints size={16} /> {visits[active.id] ? "다녀옴" : "가 봤어요"}
           </button>
           <a href={mapsSearchUrl(active)} target="_blank" rel="noreferrer" aria-label="Google 지도에서 열기" className="p-1 text-ink-3">
             <ExternalLink size={18} />

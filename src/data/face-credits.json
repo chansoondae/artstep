@@ -17,11 +17,11 @@
   "commonsPage": "https://commons.wikimedia.org/wiki/File:Quentin_Matsys_-_A_Grotesque_old_woman.jpg",
   "note": "〈늙은 여인 (못생긴 공작부인)〉 부분"
  },
- "napoleon": {
+ "madameroulin": {
   "license": "Public domain",
-  "author": "자크루이 다비드",
-  "commonsPage": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg",
-  "note": "〈알프스를 넘는 나폴레옹〉 부분"
+  "author": "빈센트 반 고흐",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_La_Berceuse_(Augustine_Roulin)1.jpeg",
+  "note": "〈라 베르쇠즈 (룰랭 부인)〉 부분 (크뢸러 뮐러 미술관)"
  },
  "ophelia": {
   "license": "Public domain",
@@ -119,17 +119,17 @@
   "commonsPage": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
   "note": "〈모나리자〉 부분"
  },
- "yundu": {
+ "roulin": {
   "license": "Public domain",
-  "author": "윤두서",
-  "commonsPage": "https://commons.wikimedia.org/wiki/File:Yun_Du-seo.jpg",
-  "note": "〈자화상〉 부분 (국보, 해남 녹우당)"
+  "author": "빈센트 반 고흐",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Postman_(Joseph-%C3%89tienne_Roulin)_-_BF37_-_Barnes_Foundation.jpg",
+  "note": "〈우체부 조제프 룰랭〉 부분 (반스 재단)"
  },
- "redhat": {
+ "michelangelo": {
   "license": "Public domain",
-  "author": "요하네스 페르메이르",
-  "commonsPage": "https://commons.wikimedia.org/wiki/File:Vermeer_-_Girl_with_a_Red_Hat.JPG",
-  "note": "〈붉은 모자를 쓴 소녀〉 부분"
+  "author": "미켈란젤로 부오나로티",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Michelangelo,_Giudizio_Universale_31.jpg",
+  "note": "〈최후의 심판〉 부분, 성 바르톨로메오가 든 살가죽 (시스티나 성당)"
  },
  "cavalier": {
   "license": "Public domain",
@@ -143,11 +143,11 @@
   "commonsPage": "https://commons.wikimedia.org/wiki/File:The_Age_of_Innocence_-_Reynolds.jpg",
   "note": "〈순수의 시대〉 부분"
  },
- "ermine": {
+ "ferronniere": {
   "license": "Public domain",
   "author": "레오나르도 다 빈치",
-  "commonsPage": "https://commons.wikimedia.org/wiki/File:Lady_with_an_Ermine_-_Leonardo_da_Vinci_(adjusted_levels).jpg",
-  "note": "〈흰 족제비를 안은 여인〉 부분"
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:La_Belle_Ferroni%C3%A8re_-_Google_Arts.jpg",
+  "note": "〈라 벨 페로니에르〉 부분 (루브르 박물관)"
  },
  "cassatt": {
   "license": "Public domain",
@@ -173,11 +173,11 @@
   "commonsPage": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_-_Self-Portrait_with_Halo_and_Snake.jpg",
   "note": "〈후광이 있는 자화상〉 부분"
  },
- "velata": {
+ "julius": {
   "license": "Public domain",
   "author": "라파엘로 산치오",
-  "commonsPage": "https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio_-_La_Donna_Velata.jpg",
-  "note": "〈베일을 쓴 여인〉 부분 (피렌체 피티 궁전)"
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Pope_Julius_II.jpg",
+  "note": "〈교황 율리우스 2세의 초상〉 부분 (런던 내셔널 갤러리)"
  },
  "weeping": {
   "license": "© Succession Picasso (저작권 보호 중, 2043년까지) — 개인 확인용",
@@ -197,11 +197,11 @@
   "commonsPage": "https://commons.wikimedia.org/wiki/File:Bacchus_by_Caravaggio_1.jpg",
   "note": "〈바쿠스〉 부분 (피렌체 우피치 미술관)"
  },
- "japonaise": {
+ "parasol": {
   "license": "Public domain",
   "author": "클로드 모네",
-  "commonsPage": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_La_Japonaise_(Museum_of_Fine_Arts,_Boston).jpg",
-  "note": "〈라 자포네즈 (일본 옷을 입은 카미유)〉 부분 (보스턴 미술관)"
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg",
+  "note": "〈양산을 쓴 여인 – 모네 부인과 아들〉 부분 (워싱턴 내셔널 갤러리)"
  },
  "lippi": {
   "license": "Public domain",

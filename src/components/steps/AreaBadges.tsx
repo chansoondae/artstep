@@ -24,7 +24,7 @@ export function AreaBadges({ areas }: { areas: AreaProgress[] }) {
         ))}
       </ul>
       <p className="mt-3 text-xs leading-relaxed text-ink-3">
-        첫 발자국 → <b>단골</b>(3곳 또는 4분의 1) → <b>동네 고수</b>(절반) → <b>올클리어</b>(전부). 단골이 되면 그 동네의 작가 얼굴이 열려요.
+        첫 방문 → <b>단골</b>(3곳 또는 4분의 1) → <b>동네 고수</b>(절반) → <b>올클리어</b>(전부). 단골이 되면 그 동네의 작가 얼굴이 열려요.
       </p>
       <Link href="/all" className="sr-only">
         갤러리 목록

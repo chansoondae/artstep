@@ -9,12 +9,12 @@ import { useProfile } from "@/lib/profile";
 import { useProgress } from "@/lib/useProgress";
 import { myFace } from "@/lib/progress";
 
-/** 내 얼굴과 레벨 → 내 발자국 */
+/** 내 얼굴과 레벨 → 내 전시 기록 */
 export function MeLink() {
   const { face, nickname, shape, frame } = useProfile();
   const pr = useProgress();
   return (
-    <Link href="/steps" aria-label={`내 발자국 · ${nickname || "내 이름표"} · Lv.${pr.level.rank}`} className="relative grid size-9 place-items-center">
+    <Link href="/steps" aria-label={`내 전시 기록 · ${nickname || "내 이름표"} · Lv.${pr.level.rank}`} className="relative grid size-9 place-items-center">
       <FaceAvatar face={myFace(pr, face)} rank={pr.level.rank} size={30} shape={shape} frame={frame} />
     </Link>
   );

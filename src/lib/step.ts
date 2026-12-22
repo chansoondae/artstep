@@ -1,6 +1,6 @@
 "use client";
 
-// 발자국 남기기/지우기 + 얻은 점수·레벨업 알림 (목록·상세 어디서든 같은 동작)
+// 방문 표시/지우기 + 얻은 점수·레벨업 알림 (목록·상세 어디서든 같은 동작)
 import { useSyncExternalStore } from "react";
 import { computeProgress, type Progress } from "./progress";
 import { GALLERY_BY_ID } from "./galleries";
@@ -64,12 +64,12 @@ function announce(galleryId: string, before: Progress, after: Progress, lead: st
 }
 
 export function step(id: string) {
-  if (getVisits()[id]) change(() => removeVisit(id), () => `${GALLERY_BY_ID[id].name} 발자국을 지웠어요`);
+  if (getVisits()[id]) change(() => removeVisit(id), () => `${GALLERY_BY_ID[id].name} 방문 표시를 지웠어요`);
   else change(() => setVisit(id, todaySeoul()), (b, a) => announce(id, b, a));
 }
 
 /**
- * 전시를 봤어요 — 그 갤러리 발자국도 함께 남김 (지울 땐 눈 표시만).
+ * 전시를 봤어요 — 그 갤러리 방문도 함께 표시 (지울 땐 눈 표시만).
  * 이미 끝난 전시라면 오늘이 아니라 전시 마지막 날로 적어 둠 (상세에서 날짜를 고칠 수 있음)
  */
 export function see(galleryId: string, title: string, end: string) {
@@ -83,6 +83,6 @@ export function see(galleryId: string, title: string, end: string) {
       if (newVisit) setVisit(galleryId, date);
       setSeen(key, date);
     },
-    (b, a) => announce(galleryId, b, a, [newVisit ? "봤어요 + 발자국" : "봤어요"]),
+    (b, a) => announce(galleryId, b, a, [newVisit ? "봤어요 + 갤러리 방문" : "봤어요"]),
   );
 }

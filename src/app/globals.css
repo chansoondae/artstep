@@ -304,7 +304,7 @@ input[type="range"].seek::-moz-range-thumb {
   .map-pulse, .gm-pin::before { animation: none; opacity: 0; }
 }
 
-/* ── 내 발자국: 벌집 ───────────────────────────── */
+/* ── 내 전시 기록: 벌집 ───────────────────────────── */
 .hive { --gap: 5px; --w: calc((100% - (var(--cols) - 0.5) * var(--gap)) / (var(--cols) + 0.5)); }
 .hive-row { display: flex; gap: var(--gap); }
 .hive-row + .hive-row { margin-top: calc(var(--w) * -0.2887 + var(--gap) * 0.87); } /* 윗줄과 1/4 겹침 */

@@ -27,7 +27,7 @@ export function GalleryView({ id }: { id: string }) {
   const idx = siblings.findIndex((s) => s.id === g.id);
 
   const share = async () => {
-    const data = { title: g.name, text: `${g.name} — 아트프렌즈 발자국`, url: location.href };
+    const data = { title: g.name, text: `${g.name} — 아트프렌즈`, url: location.href };
     if (navigator.share) await navigator.share(data).catch(() => {});
     else {
       await navigator.clipboard?.writeText(location.href);
@@ -63,14 +63,14 @@ export function GalleryView({ id }: { id: string }) {
           <button
             onClick={() => step(g.id)}
             aria-pressed={Boolean(visitedOn)}
-            aria-label={visitedOn ? `${g.name} 발자국 지우기` : `${g.name} 다녀왔어요`}
+            aria-label={visitedOn ? `${g.name} 방문 표시 지우기` : `${g.name} 다녀왔어요`}
             className={`flex h-[76px] items-center gap-2.5 rounded-full px-6 font-bold shadow-card transition-[transform,background-color] active:scale-95 ${
               visitedOn ? "bg-surface text-accent ring-2 ring-accent" : "bg-accent text-on-accent"
             }`}
           >
             <Footprints size={28} strokeWidth={visitedOn ? 2.6 : 2} />
             <span className="flex flex-col items-start leading-tight">
-              <span className="text-[17px]">{visitedOn ? "다녀왔어요" : "발자국 남기기"}</span>
+              <span className="text-[17px]">{visitedOn ? "다녀왔어요" : "가 봤어요"}</span>
               <span className="text-xs font-semibold opacity-75">{visitedOn ? `${visitedOn.replaceAll("-", ".")}` : "여기 다녀왔다면"}</span>
             </span>
           </button>
@@ -148,7 +148,7 @@ export function GalleryView({ id }: { id: string }) {
   );
 }
 
-/** 다녀온 날 고치기 (발자국을 남긴 뒤에만) */
+/** 다녀온 날 고치기 (가 봤어요를 누른 뒤에만) */
 function VisitDate({ id }: { id: string }) {
   const visitedOn = useVisits()[id];
   const today = useSeoulToday();

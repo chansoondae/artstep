@@ -60,7 +60,7 @@ export default function RankPage() {
 
   return (
     <main className="px-4">
-      <PageHeader title="내 발자국" />
+      <PageHeader title="전시 랭킹" />
       <StepsTabs />
 
       <div className="no-scrollbar -mx-4 mt-4 flex gap-2 overflow-x-auto px-4 pb-1">
@@ -120,7 +120,7 @@ export default function RankPage() {
             </div>
           </>
         ) : (
-          <p className="flex-1 text-sm font-semibold">{c.unit === "곳" ? "이 동네 갤러리에 발자국을 남기면 순위에 들어가요" : "올해 본 전시에 ‘봤어요’를 누르면 순위에 들어가요"}</p>
+          <p className="flex-1 text-sm font-semibold">{c.unit === "곳" ? "이 동네 갤러리에 ‘가 봤어요’를 누르면 순위에 들어가요" : "올해 본 전시에 ‘봤어요’를 누르면 순위에 들어가요"}</p>
         )}
         <Link href="/all" className="shrink-0 rounded-full bg-on-accent px-3.5 py-2 text-xs font-bold text-accent">
           {c.unit === "곳" ? "갤러리 찾기" : "본 전시 찾기"}

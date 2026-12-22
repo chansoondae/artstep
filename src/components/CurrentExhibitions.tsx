@@ -89,7 +89,7 @@ function ExhibitionCard({ galleryId, e, today, onOpen }: { galleryId: string; e:
             {e.artist && <p className="mt-0.5 text-sm text-ink-2">{e.artist}</p>}
             {e.venue && <p className="mt-0.5 text-xs text-ink-3">{e.venue}</p>}
           </div>
-          {/* 봤어요: 전시마다 눈 표시 (발자국도 같이) */}
+          {/* 봤어요: 전시마다 눈 표시 (갤러리 방문도 같이) */}
           <button
             onClick={() => see(galleryId, e.title, e.end)}
             disabled={notYet}

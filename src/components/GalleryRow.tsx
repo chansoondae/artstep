@@ -49,17 +49,17 @@ export function GalleryRow({
           </p>
         </div>
       </Link>
-      {/* 방문 인증: 한 번 누르면 발자국, 다시 누르면 지우기 (알림에서 되돌리기) */}
+      {/* 방문 인증: 한 번 누르면 가 봤어요, 다시 누르면 지우기 (알림에서 되돌리기) */}
       <button
         onClick={() => step(g.id)}
         aria-pressed={visited}
-        aria-label={visited ? `${g.name} 발자국 지우기` : `${g.name} 다녀왔어요`}
+        aria-label={visited ? `${g.name} 방문 표시 지우기` : `${g.name} 다녀왔어요`}
         className={`flex min-h-12 w-13 shrink-0 flex-col items-center justify-center gap-1 rounded-xl py-1.5 transition-transform active:scale-90 ${
           visited ? "bg-accent text-on-accent" : "bg-accent-soft text-accent"
         }`}
       >
         <Footprints size={18} strokeWidth={visited ? 2.6 : 2} />
-        <span className="text-[11px] font-bold leading-none">{visited ? "다녀옴" : "발자국"}</span>
+        <span className="text-[11px] font-bold leading-none">{visited ? "다녀옴" : "가 봤어요"}</span>
       </button>
     </li>
   );

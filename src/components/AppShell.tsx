@@ -82,7 +82,7 @@ function BottomNav({ path }: { path: string }) {
             <li key={i} className="flex justify-center">
               <Link
                 href="/steps"
-                aria-label={`내 발자국 · ${GALLERIES.length}곳 중 ${done}곳`}
+                aria-label={`내 전시 기록 · ${GALLERIES.length}곳 중 ${done}곳`}
                 className={`relative -mt-9 grid size-[72px] place-items-center rounded-full border-[5px] border-surface shadow-card transition-transform active:scale-95 ${
                   on ? "bg-ink text-paper" : "bg-accent text-on-accent"
                 }`}

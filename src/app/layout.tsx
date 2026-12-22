@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   openGraph: { type: "website", locale: "ko_KR", siteName: SITE_NAME, title: SITE_TITLE, description: SITE_DESC, url: "/" },
   twitter: { card: "summary_large_image", title: SITE_TITLE, description: SITE_DESC },
-  appleWebApp: { capable: true, title: "아트프렌즈 발자국", statusBarStyle: "default" },
+  appleWebApp: { capable: true, title: SITE_NAME, statusBarStyle: "default" },
   formatDetection: { telephone: false },
 };
 

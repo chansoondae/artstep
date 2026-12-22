@@ -1,6 +1,6 @@
 "use client";
 
-// 내 발자국: 다녀온 갤러리 기록 (이 기기 localStorage 에만 저장)
+// 다녀온 갤러리 기록 (이 기기 localStorage 에만 저장)
 import { createLocalStore } from "./localStore";
 
 export type Visits = Record<string, string>; // galleryId → 다녀온 날짜(YYYY-MM-DD)
@@ -12,10 +12,10 @@ export const getVisits = store.get;
 
 export const todaySeoul = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul" }).format(new Date());
 
-/** 발자국 남기기 · 다녀온 날 고치기 */
+/** 방문 표시 · 다녀온 날 고치기 */
 export const setVisit = (id: string, date: string) => store.set({ ...store.get(), [id]: date });
 
-/** 발자국 지우기 */
+/** 방문 표시 지우기 */
 export const removeVisit = (id: string) => store.set(without(store.get(), id));
 
 function without<T>(o: Record<string, T>, key: string) {

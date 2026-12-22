@@ -8,11 +8,11 @@ const TABS = [
   { href: "/rank", label: "랭킹" },
 ] as const;
 
-/** 내 발자국 안의 두 화면 */
+/** 내 전시 기록 안의 두 화면 */
 export function StepsTabs() {
   const path = usePathname();
   return (
-    <nav aria-label="내 발자국" className="mt-2 grid grid-cols-2 gap-1 rounded-2xl bg-surface p-1">
+    <nav aria-label="내 전시 기록" className="mt-2 grid grid-cols-2 gap-1 rounded-2xl bg-surface p-1">
       {TABS.map((t) => {
         const on = path === t.href;
         return (
