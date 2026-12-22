@@ -47,27 +47,30 @@ const hive = [1, 1, 1, 0, 1, 0, 0, 1, 0, 0].map((on, i) => {
   const x = 14 + i * 26, y = 16 + (i % 2) * 0;
   return `<g transform="translate(${x},${y})"><path d="${HEX}" fill="${on ? C.accent : C.line}" ${on ? "" : `fill-opacity=".7"`}/></g>`;
 }).join("");
+// 네이버는 5:3 으로 잘라 양옆이 75px 씩 사라짐 → 글자와 동네 이름표는 이 여백 안쪽에만
+const SAFE = 116;
 const total = galleries.length;
+const shows = readFileSync(path.join(root, "src/lib/seo.ts"), "utf8").match(/YEAR_SHOWS = (\d+)/)[1];
 const html = `<!doctype html><html lang="ko"><head><meta charset="utf-8">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>*{margin:0;box-sizing:border-box}body{width:1200px;height:630px;background:${C.paper};font-family:"Pretendard Variable",Pretendard,sans-serif;color:${C.ink};overflow:hidden;position:relative;letter-spacing:-0.01em}
-.l{position:absolute;left:64px;top:62px;width:460px}.brand{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:700;color:${C.accent};letter-spacing:0.02em}
+.l{position:absolute;left:${SAFE}px;top:62px;width:460px}.brand{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:700;color:${C.accent};letter-spacing:0.02em}
 h1{margin-top:38px;font-size:60px;line-height:1.18;font-weight:700;letter-spacing:-0.035em}.sub{margin-top:20px;font-size:22px;line-height:1.5;color:${C.ink2}}
 .hive{display:block;margin-top:40px}.lv{margin-top:18px;font-size:20px;font-weight:700;color:${C.ink}}.lv b{color:${C.ink3};font-weight:500;margin:0 4px}
-.foot{position:absolute;left:64px;bottom:44px;font-size:16px;color:${C.ink3};letter-spacing:0.04em}</style></head><body>
+.foot{position:absolute;left:${SAFE}px;bottom:44px;font-size:16px;color:${C.ink3};letter-spacing:0.04em}</style></head><body>
 <svg width="1200" height="630" style="position:absolute;inset:0">
   <g fill="${C.surface}" stroke="${C.line}" stroke-width="1.2" transform="translate(${OX},${OY}) scale(${S})">${gus}</g>
   <path d="${map.river}" fill="none" stroke="${C.water}" stroke-width="${16 / S}" stroke-linecap="round" stroke-linejoin="round" transform="translate(${OX},${OY}) scale(${S})"/>
   <g fill="${C.ink3}" fill-opacity="0.4">${dots}</g>
   <g fill="${C.accent}" stroke="${C.surface}" stroke-width="1.5">${beenDots}</g>
-  ${pins}
   <defs><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="${C.paper}"/><stop offset="1" stop-color="${C.paper}" stop-opacity="0"/></linearGradient></defs>
-  <rect x="0" y="0" width="470" height="630" fill="${C.paper}"/><rect x="470" y="0" width="150" height="630" fill="url(#fade)"/>
+  <rect x="0" y="0" width="510" height="630" fill="${C.paper}"/><rect x="510" y="0" width="140" height="630" fill="url(#fade)"/>
+  ${pins}
 </svg>
 <div class="l">
   <div class="brand">ART FRIENDS</div>
   <h1>전시,<br>어디까지 가 봤니?</h1>
-  <p class="sub">2026년에 본 서울 전시를 표시하고<br>갤러리 ${total}곳의 벌집을 채워 보세요</p>
+  <p class="sub">2026년 서울 갤러리 ${total}곳, 전시 ${shows}여 개<br>그중 몇 개나 보셨나요?</p>
   <svg class="hive" width="280" height="32" viewBox="0 0 280 32">${hive}</svg>
   <p class="lv">아트루키 <b>›</b> 아트버디 <b>›</b> 아트홀릭 <b>›</b> 아트신</p>
 </div>
