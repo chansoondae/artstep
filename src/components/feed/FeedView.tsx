@@ -22,7 +22,7 @@ type Mode = "me" | "new" | "three" | "many";
 
 /** 이 브라우저의 체크 기록을 모두 지우고 처음부터. 이름표와 테마는 그대로 */
 function resetMine(done: () => void) {
-  if (!confirm("이 브라우저에 저장된 다녀온 갤러리, 본 전시, 가고 싶어요(저장한 맛집 포함), 숨기기, 맛집 기록을 모두 지울까요? 되돌릴 수 없어요.")) return;
+  if (!confirm("이 브라우저에 저장된 다녀온 갤러리, 본 전시, 저장(맛집 피드와 지도에서 저장한 곳 포함), 숨기기, 맛집 기록을 모두 지울까요? 되돌릴 수 없어요.")) return;
   restore({ visits: {}, seen: {} });
   setFeedPrefs(NO_PREFS);
   clearSavedFood();
@@ -107,7 +107,7 @@ function MyFeed(props: ListProps & { id: string }) {
   const visits = useVisits();
   const seen = useSeen();
   const prefs = useFeedPrefs();
-  const savedFood = useSavedFood(); // 맛집의 "가고 싶어요"는 /food·지도의 저장과 같은 것
+  const savedFood = useSavedFood(); // 맛집 저장은 /food·지도의 저장과 같은 곳에 둠
   const want: FeedRecords["want"] = { ...prefs.want, ...Object.fromEntries(Object.keys(savedFood).map((id) => [id, true as const])) };
   const actions: FeedActions = {
     visit: (id) => step(id, false),
@@ -218,7 +218,7 @@ function FeedList({ id, records, actions, passes, model, ticker, counts }: ListP
       <FeedProfile pr={pr} fresh={fresh} rank={counts && pr.visited ? counts.filter((n) => n > pr.visited).length + 1 : null} onShuffle={shuffle}>
         {ticker}
       </FeedProfile>
-      <ol ref={list} className="mt-3 space-y-3.5">
+      <ol ref={list} className="mt-4 space-y-5">
         {state.items.map((item, i) => (
           <li key={item.key} data-i={i}>
             <FeedCard item={item} records={records} actions={actions} today={state.today} first={i < 2} />

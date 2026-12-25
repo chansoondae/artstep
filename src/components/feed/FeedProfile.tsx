@@ -103,7 +103,7 @@ export function FeedProfile({ pr, fresh, rank, onShuffle, children }: Props) {
               <b key={pr.visited} className="feed-pop mr-0.5 font-extrabold tracking-tight tabular-nums text-[var(--count)]" style={{ fontSize: mix("46px", "18px") }}>{pr.visited}</b>
               <span className="mr-1 text-[var(--count)]">개</span>갤러리
               <span className="relative">
-                <span className="max-[374px]:hidden" style={{ opacity: OUT }}>를 방문했어요</span>
+                <span className="max-[374px]:invisible" style={{ opacity: OUT }}>를 방문했어요</span>
                 <span className="absolute left-0 top-0 pl-1" style={{ opacity: IN }} aria-hidden>· 전시 <b className="text-[var(--count)]">{pr.shows}개</b></span>
               </span>
             </span>

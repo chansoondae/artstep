@@ -139,6 +139,6 @@ node scripts/eval-feed.mjs 기록.csv    # 실제 기록: 익명 번호, 갤러�
 | --- | --- |
 | `src/lib/feed/model.ts` | 유사도, 비중, 점수 |
 | `src/lib/feed/compose.ts` | 카드 섞기, 다시 노출, 추천 이유, 봤을 만한 전시 |
-| `src/lib/feed/prefs.ts` | 가고 싶어요, 숨기기, 지나간 기록 |
+| `src/lib/feed/prefs.ts` | 저장, 숨기기, 지나간 기록 |
 | `src/lib/feed/demo.ts` | 지어낸 이용자 (실제 기록이 생기면 삭제) |
 | `src/components/feed/` | 화면 |

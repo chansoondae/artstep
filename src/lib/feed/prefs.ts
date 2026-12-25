@@ -1,6 +1,6 @@
 "use client";
 
-// 가고 싶어요 · 관심 없어요 · 다녀온 맛집 (이 기기 localStorage 에만 저장)
+// 저장(want) · 관심 없어요 · 다녀온 맛집 (이 기기 localStorage 에만 저장)
 import { createLocalStore } from "@/lib/localStore";
 import type { FeedRecords } from "./compose";
 

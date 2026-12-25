@@ -68,7 +68,7 @@ export function Avatar({ r, className }: { r: FoodReview; className: string }) {
 }
 
 /** 옆으로 넘기는 사진. 손가락으로 밀거나, 마우스로는 양옆 화살표 */
-export function Photos({ post, first, aspect = "aspect-[4/5]" }: { post: FoodPost; first: boolean; aspect?: string }) {
+export function Photos({ post, first, ratio = 4 / 5, counter = true }: { post: FoodPost; first: boolean; /** 가로/세로 */ ratio?: number; counter?: boolean }) {
   const track = useRef<HTMLDivElement>(null);
   const [at, setAt] = useState(0);
   // 손을 대면 나머지 사진도 미리 불러와 넘길 때 비어 보이지 않게
@@ -84,7 +84,8 @@ export function Photos({ post, first, aspect = "aspect-[4/5]" }: { post: FoodPos
           setTouched(true);
           setAt(Math.round(e.currentTarget.scrollLeft / e.currentTarget.clientWidth));
         }}
-        className={`no-scrollbar flex ${aspect} snap-x snap-mandatory overflow-x-auto overscroll-x-contain bg-line`}
+        style={{ aspectRatio: ratio }}
+        className="no-scrollbar flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain bg-line"
       >
         {post.photos.map(([src, w, h], i) => (
           <img
@@ -101,7 +102,7 @@ export function Photos({ post, first, aspect = "aspect-[4/5]" }: { post: FoodPos
       </div>
       {n > 1 && (
         <>
-          <span className="absolute right-3 top-3 rounded-full bg-black/60 px-2.5 py-1 text-xs font-semibold tabular-nums text-white">{at + 1}/{n}</span>
+          {counter && <span className="absolute right-3 top-3 rounded-full bg-black/60 px-2.5 py-1 text-xs font-semibold tabular-nums text-white">{at + 1}/{n}</span>}
           {at > 0 && <Arrow side="left" onClick={() => go(at - 1)} />}
           {at < n - 1 && <Arrow side="right" onClick={() => go(at + 1)} />}
           <div className="absolute inset-x-0 bottom-3 flex justify-center gap-1.5" aria-hidden>

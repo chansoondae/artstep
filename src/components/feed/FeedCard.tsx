@@ -2,15 +2,22 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Bookmark, Check, ChevronRight, Coffee, Eye, EyeOff, Footprints, Utensils, type LucideIcon } from "lucide-react";
+import { useState, type ReactNode } from "react";
+import { Bookmark, Check, ChevronRight, Coffee, Ellipsis, Eye, EyeOff, Footprints, Utensils, type LucideIcon } from "lucide-react";
 import { GalleryPhoto } from "@/components/GalleryPhoto";
 import { Avatar, Photos } from "@/components/food/FoodPostCard";
+import { FaceAvatar } from "@/components/steps/FaceAvatar";
 import { AREA_BY_ID, type AreaId } from "@/data/areas";
+import ratios from "@/data/exhibition-ratios.json";
 import { closingLabel, fmtRange, onViewNow } from "@/lib/exhibitions";
 import { areaProgress, likelySeen, type FeedItem, type FeedRecords, type SeenShow, type Why } from "@/lib/feed/compose";
+import { peopleCount, sampleComments, SOCIAL_IS_SAMPLE } from "@/lib/feed/social";
 import { FOOD_BY_ID, ZONE_NAME } from "@/lib/food";
 import { GALLERY_BY_ID } from "@/lib/galleries";
 import { seenKey } from "@/lib/visits";
+
+/** 전시 이미지의 가로/세로 (scripts/exhibition-ratios.mjs) */
+const RATIO: Record<string, number | undefined> = ratios;
 
 export type FeedActions = {
   visit: (galleryId: string) => void;
@@ -36,28 +43,86 @@ const Hidden = ({ title, onUndo }: { title: string; onUndo: () => void }) => (
   </div>
 );
 
-/** 갤러리·전시·맛집 카드가 함께 쓰는 아래쪽 버튼 줄 */
-function Buttons({ title, label, Icon, done, wanted, onDone, onWant, onHide }: { title: string; label: string; Icon: LucideIcon; done: boolean; wanted: boolean; onDone: () => void; onWant: () => void; onHide: () => void }) {
+/** 아주 좁은 화면에서는 제목 자리를 위해 아이콘을 뺌 */
+const PILL = "flex h-11 items-center justify-center gap-1 rounded-full px-3 text-sm max-[359px]:[&>svg]:hidden font-bold tabular-nums transition active:scale-95";
+/** 기록은 누른 순서대로 쌓임 */
+const nthOf = (records: object, key: string) => Object.keys(records).indexOf(key) + 1;
+const clamp = (r: number, min: number, max: number) => Math.min(max, Math.max(min, r));
+
+const Sample = () => <span className="ml-1 rounded-full border border-line px-1.5 text-[11px] text-ink-3">예시</span>;
+
+type PostProps = {
+  href: string;
+  title: string;
+  /** 제목 아래 한 줄: 장소와 지금 볼 이유 */
+  sub: string;
+  /** 사진. 화면 폭을 꽉 채움 */
+  media: ReactNode;
+  badge?: ReactNode;
+  caption?: ReactNode;
+  /** 맨 아래 작은 줄: 사람 수, 추천 이유 */
+  meta: ReactNode;
+  /** 무엇을 인증하는지 (읽어 주는 말) */
+  label: string;
+  /** 인증했다면 내 기록에서 몇 번째인지 */
+  nth: number;
+  Icon: LucideIcon;
+  done: boolean;
+  wanted: boolean;
+  onDone: () => void;
+  onWant: () => void;
+  onHide: () => void;
+  children?: ReactNode;
+};
+
+/**
+ * 갤러리·전시·맛집 게시물의 공통 틀. 사진이 주인공이고 글은 세 줄까지.
+ * 인증과 저장은 같은 모양으로 나란히 두되 가장 자주 누를 '인증'에만 색을 주고, 숨기기는 ⋯ 안에
+ */
+function Post({ href, title, sub, media, badge, caption, meta, label, nth, Icon, done, wanted, onDone, onWant, onHide, children }: PostProps) {
+  const [menu, setMenu] = useState(false);
   return (
-    <div className="flex gap-1 p-4 pt-3.5">
-      <button
-        onClick={onDone}
-        aria-pressed={done}
-        className={`flex min-h-13 flex-1 items-center justify-center gap-1.5 rounded-2xl text-base font-bold transition active:scale-[0.97] ${done ? "feed-pop bg-accent text-on-accent" : "bg-accent-soft text-accent"}`}
-      >
-        {done ? <Check size={20} strokeWidth={3} /> : <Icon size={20} />} {label}
-      </button>
-      <button
-        onClick={onWant}
-        aria-pressed={wanted}
-        className={`flex min-h-13 w-16 shrink-0 flex-col items-center justify-center gap-0.5 rounded-2xl text-[11px] font-semibold active:bg-accent-soft ${wanted ? "text-accent" : "text-ink-2"}`}
-      >
-        <Bookmark size={20} fill={wanted ? "currentColor" : "none"} /> 가고 싶어요
-      </button>
-      <button onClick={onHide} aria-label={`${title} 관심 없어요`} className="flex min-h-13 w-14 shrink-0 flex-col items-center justify-center gap-0.5 rounded-2xl text-[11px] font-semibold text-ink-3 active:bg-accent-soft">
-        <EyeOff size={20} /> 숨기기
-      </button>
-    </div>
+    <article className="-mx-4">
+      <div className="relative bg-line">
+        {media}
+        {badge && <span className="pointer-events-none absolute left-3 top-3">{badge}</span>}
+      </div>
+      <div className="flex items-start gap-2.5 px-4 pt-3">
+        <Link href={href} className="min-w-0 flex-1">
+          <h2 className="line-clamp-2 break-keep text-[17px] font-bold leading-snug">{title}</h2>
+          <p className="mt-0.5 truncate text-sm text-ink-2">{sub}</p>
+        </Link>
+        <div className="flex shrink-0 gap-1.5">
+          <button
+            onClick={onDone}
+            aria-pressed={done}
+            aria-label={`${title} ${label} 인증`}
+            className={`${PILL} ${done ? "feed-pop bg-accent text-on-accent" : "bg-accent-soft text-accent"}`}
+          >
+            {done ? <><Check size={16} strokeWidth={3} /> {nth}번째</> : <><Icon size={16} /> 인증</>}
+          </button>
+          <button onClick={onWant} aria-pressed={wanted} aria-label={`${title} 저장`} className={`${PILL} bg-surface ${wanted ? "feed-pop text-accent" : "text-ink-2"}`}>
+            <Bookmark size={16} fill={wanted ? "currentColor" : "none"} /> 저장
+          </button>
+        </div>
+      </div>
+      {caption}
+      <div className="relative flex items-center pl-4 pr-1.5 text-[13px] text-ink-3">
+        <p className="min-w-0 flex-1 truncate">{meta}</p>
+        <button onClick={() => setMenu(!menu)} aria-expanded={menu} aria-label={`${title} 더 보기`} className="grid h-10 w-11 shrink-0 place-items-center rounded-full active:bg-accent-soft">
+          <Ellipsis size={20} />
+        </button>
+        {menu && (
+          <>
+            <button aria-label="메뉴 닫기" onClick={() => setMenu(false)} className="fixed inset-0 z-10 cursor-default" />
+            <button onClick={onHide} className="feed-open absolute bottom-10 right-3 z-20 flex min-h-12 items-center gap-2 rounded-2xl border border-line bg-surface px-4 text-sm font-semibold text-ink shadow-card">
+              <EyeOff size={18} /> 관심 없어요
+            </button>
+          </>
+        )}
+      </div>
+      {children}
+    </article>
   );
 }
 
@@ -66,34 +131,30 @@ function FoodCard({ item, records, actions, first }: Props & { item: Extract<Fee
   if (!f) return null;
   if (records.hidden[f.id]) return <Hidden title={f.name} onUndo={() => actions.hide(f.id)} />;
   const cafe = f.kind === "cafe";
-  const [r, ...others] = f.reviews;
+  const [r] = f.reviews;
+  const [, w, h] = f.photos[0];
   return (
-    <article className="overflow-hidden rounded-3xl bg-surface shadow-pill">
-      <div className="relative">
-        <Photos post={f} first={first} aspect="aspect-[16/10]" />
-        <span className="pointer-events-none absolute left-3 top-3 rounded-full bg-black/60 px-2.5 py-1 text-xs font-bold text-white">{cafe ? "카페" : "맛집"}</span>
-      </div>
-      <Link href={`/food#${f.id}`} className="block px-4 pt-3.5">
-        <p className="break-keep text-[13px] font-semibold text-accent">{item.reason}</p>
-        <h2 className="mt-1 line-clamp-2 break-keep text-lg font-bold leading-snug">{f.name}</h2>
-        <p className="mt-1 truncate text-sm text-ink-2">{f.type} · {ZONE_NAME[f.zone]}</p>
-        <p className="mt-1.5 line-clamp-2 break-keep text-sm leading-relaxed">{f.pitch}</p>
-        <p className="mt-2 flex items-center gap-1.5 text-[13px] text-ink-3">
-          <Avatar r={r} className="size-5" />
-          <span className="truncate">{r.by}님{others.length > 0 && ` 외 ${others.length}명`}이 다녀왔어요</span>
+    <Post
+      href={`/food#${f.id}`}
+      title={f.name}
+      sub={`${f.type} · ${ZONE_NAME[f.zone]}`}
+      media={<Photos post={f} first={first} ratio={clamp(w / h, 0.8, 4 / 3)} counter={false} />}
+      caption={
+        <p className="mt-2 flex gap-2 px-4 text-sm leading-relaxed">
+          <Avatar r={r} className="mt-px size-5" />
+          <span className="line-clamp-2 break-keep"><b>{r.by}</b> {f.pitch}</span>
         </p>
-      </Link>
-      <Buttons
-        title={f.name}
-        label="다녀왔어요"
-        Icon={cafe ? Coffee : Utensils}
-        done={Boolean(records.ate[f.id])}
-        wanted={Boolean(records.want[f.id])}
-        onDone={() => actions.eat(f.id)}
-        onWant={() => actions.want(f.id)}
-        onHide={() => actions.hide(f.id)}
-      />
-    </article>
+      }
+      meta={item.reason}
+      label="다녀왔어요"
+      nth={nthOf(records.ate, f.id)}
+      Icon={cafe ? Coffee : Utensils}
+      done={Boolean(records.ate[f.id])}
+      wanted={Boolean(records.want[f.id])}
+      onDone={() => actions.eat(f.id)}
+      onWant={() => actions.want(f.id)}
+      onHide={() => actions.hide(f.id)}
+    />
   );
 }
 
@@ -101,51 +162,58 @@ function PlaceCard({ item, records, actions, today, first }: Props & { item: Ext
   const g = GALLERY_BY_ID[item.gid];
   const show = item.kind === "show" ? item.show : null;
   const title = show ? show.title : g.name;
-  const area = AREA_BY_ID[g.area];
-  const place = g.area === "etc" ? (g.gu ?? g.neighborhood) : area.name;
-
+  const place = g.area === "etc" ? (g.gu ?? g.neighborhood) : AREA_BY_ID[g.area].name;
   if (records.hidden[item.uid]) return <Hidden title={title} onUndo={() => actions.hide(item.uid)} />;
 
   const done = show ? Boolean(records.seen[seenKey(g.id, show.title)]) : Boolean(records.visits[g.id]);
-  const wanted = Boolean(records.want[item.uid]);
   const left = show ? Math.round((Date.parse(show.end) - Date.parse(today)) / 864e5) : null;
-  const now = show ? [] : onViewNow(g.id, today);
+  const now = show ? undefined : onViewNow(g.id, today)[0];
+  const n = (peopleCount(item) + Number(done)).toLocaleString("ko-KR");
 
   return (
-    <article className="overflow-hidden rounded-3xl bg-surface shadow-pill">
-      <Link href={`/gallery/${g.id}`} className="block">
-        <div className="relative aspect-[16/10] overflow-hidden bg-line">
+    <Post
+      href={`/gallery/${g.id}`}
+      title={title}
+      sub={show ? `${g.name} · ${Number(show.end.slice(5, 7))}.${Number(show.end.slice(8))}까지` : now ? `${place} · 지금 ${now.title}` : place}
+      media={
+        <Link href={`/gallery/${g.id}`} tabIndex={-1} aria-hidden className="relative block overflow-hidden" style={{ aspectRatio: show?.image ? clamp(RATIO[show.image] ?? 4 / 3, 0.8, 1.6) : 4 / 3 }}>
           {show?.image ? (
-            <Image src={show.image} alt={`${show.title} 전시 이미지`} fill priority={first} sizes="(max-width: 480px) 100vw, 480px" className="object-cover" />
+            <Image src={show.image} alt="" fill loading={first ? "eager" : "lazy"} sizes="(max-width: 480px) 100vw, 480px" className="object-cover" />
           ) : (
             <GalleryPhoto g={g} w={1000} className="size-full object-cover" />
           )}
-          <span className="absolute left-3 top-3 flex gap-1.5 text-xs font-bold">
-            <span className="rounded-full bg-black/60 px-2.5 py-1 text-white">{show ? "전시" : "갤러리·미술관"}</span>
-            {left !== null && left <= 7 && <span className="rounded-full bg-[var(--urgent-strong)] px-2.5 py-1 text-white">{closingLabel(left)}</span>}
-          </span>
-        </div>
-        <div className="px-4 pt-3.5">
-          <p className="break-keep text-[13px] font-semibold text-accent">{item.reason}</p>
-          <h2 className="mt-1 line-clamp-2 break-keep text-lg font-bold leading-snug">{title}</h2>
-          <p className="mt-1 truncate text-sm text-ink-2">{show ? `${g.name} · ${place}` : place}</p>
-          {show && <p className="mt-0.5 truncate text-[13px] text-ink-3">{[fmtRange(show), show.artist].filter(Boolean).join(" · ")}</p>}
-          {now.length > 0 && <p className="mt-0.5 truncate text-[13px] text-ink-3">지금 전시: {now[0].title}{now.length > 1 && ` 외 ${now.length - 1}개`}</p>}
-        </div>
-      </Link>
-      <Buttons
-        title={title}
-        label={show ? "전시 봤어요" : "다녀왔어요"}
-        Icon={show ? Eye : Footprints}
-        done={done}
-        wanted={wanted}
-        onDone={() => (show ? actions.see(g.id, show) : actions.visit(g.id))}
-        onWant={() => actions.want(item.uid)}
-        onHide={() => actions.hide(item.uid)}
-      />
+        </Link>
+      }
+      badge={left !== null && left <= 7 && <span className="rounded-full bg-[var(--urgent-strong)] px-2.5 py-1 text-xs font-bold text-white">{closingLabel(left)}</span>}
+      caption={
+        <ul className="mt-2 space-y-1 px-4 text-sm">
+          {sampleComments(item).map(({ by, text }) => (
+            <li key={by.nick} className="flex items-center gap-2">
+              <FaceAvatar face={by.face} size={20} shape={by.shape} />
+              <span className="min-w-0 truncate"><b>{by.nick}</b> {text}</span>
+              {SOCIAL_IS_SAMPLE && <span className="-ml-1 shrink-0"><Sample /></span>}
+            </li>
+          ))}
+        </ul>
+      }
+      meta={
+        <>
+          <b className="tabular-nums text-ink-2">{n}명</b>이 {show ? "봤어요" : "다녀왔어요"}
+          {SOCIAL_IS_SAMPLE && <Sample />} · {item.reason}
+        </>
+      }
+      label={show ? "봤어요" : "다녀왔어요"}
+      nth={show ? nthOf(records.seen, seenKey(g.id, show.title)) : nthOf(records.visits, g.id)}
+      Icon={show ? Eye : Footprints}
+      done={done}
+      wanted={Boolean(records.want[item.uid])}
+      onDone={() => (show ? actions.see(g.id, show) : actions.visit(g.id))}
+      onWant={() => actions.want(item.uid)}
+      onHide={() => actions.hide(item.uid)}
+    >
       {/* 다녀왔다고 누르면 그 자리에서 본 전시까지 */}
       {!show && done && <Follow gid={g.id} records={records} actions={actions} today={today} />}
-    </article>
+    </Post>
   );
 }
 
@@ -155,7 +223,7 @@ function Follow({ gid, ...rest }: Pick<Props, "records" | "actions" | "today"> &
   const area = GALLERY_BY_ID[gid].area;
   const { name, n } = areaProgress(area, records.visits);
   return (
-    <div className="feed-open border-t border-line px-4 pb-3 pt-3.5">
+    <div className="feed-open mx-4 mt-1 rounded-2xl bg-surface px-4 pb-2 pt-3.5">
       <p className="text-sm font-bold">
         {shows.length ? "여기서 본 전시도 있나요?" : "체크했어요"} {area !== "etc" && <span className="font-semibold text-accent">{name} {n}곳째</span>}
       </p>
