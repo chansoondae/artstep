@@ -25,6 +25,7 @@ npm run dev                  # http://localhost:3000
 | `/all` | 갤러리·동네·전시·작가 검색 + 필터 |
 | `/steps` | 점수, 동네 레벨, 스크래치 맵, 이름표와 얼굴 |
 | `/rank` | 2026 전시 랭킹 4종목. 지금은 예시 이용자(`src/data/demoPeople.ts`)와 비교 |
+| `/feed` | 추천 피드 시험판 (예시 이용자 기록). 설계: [docs/feed-recommendation.md](docs/feed-recommendation.md) |
 | `/settings` | 화면 모드, 테마, 관리 화면 링크 |
 | `/admin` | 갤러리·전시 데이터 현황 (읽기 전용, 로그인 없음) |
 

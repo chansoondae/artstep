@@ -86,6 +86,15 @@ export function HomeClient({ ticker }: { ticker: ReactNode }) {
       >
         그 밖의 서울 곳곳 미술관 {galleriesIn("etc").length}곳 보기 ›
       </Link>
+
+      {/* 개발 중인 화면: 배포된 사이트에는 나오지 않음 */}
+      {process.env.NODE_ENV !== "production" && (
+        <nav aria-label="개발 중" className="mt-2.5 grid grid-cols-2 gap-2.5 text-center text-sm font-semibold text-accent">
+          <a href="https://claude.ai/artifact/8mbcU2Y2ph4f4ZoU8E3s6V" target="_blank" rel="noreferrer" className="col-span-2 rounded-2xl border border-dashed border-ink-3 py-3 active:bg-accent-soft">추천 피드 기획서</a>
+          <Link href="/feed" className="rounded-2xl border border-dashed border-ink-3 py-3 active:bg-accent-soft">추천 피드 시험판</Link>
+          <Link href="/docs/feed" className="rounded-2xl border border-dashed border-ink-3 py-3 active:bg-accent-soft">피드 설계 문서</Link>
+        </nav>
+      )}
     </main>
   );
 }

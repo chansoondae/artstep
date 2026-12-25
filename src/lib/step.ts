@@ -66,17 +66,18 @@ function announce(galleryId: string, before: Progress, after: Progress, lead: st
   return msgs.join(" · ");
 }
 
-export function step(id: string) {
+/** askTip: 맛집·카페 팝업을 띄울지 (피드는 카드로 물어보므로 끔) */
+export function step(id: string, askTip = true) {
   if (getVisits()[id]) return change(() => removeVisit(id), () => `${GALLERY_BY_ID[id].name} 방문 표시를 지웠어요`);
   change(() => setVisit(id, todaySeoul()), (b, a) => announce(id, b, a));
-  maybeAskTip(id);
+  if (askTip) maybeAskTip(id);
 }
 
 /**
  * 전시를 봤어요 — 그 갤러리 방문도 함께 표시 (지울 땐 눈 표시만).
  * 이미 끝난 전시라면 오늘이 아니라 전시 마지막 날로 적어 둠 (상세에서 날짜를 고칠 수 있음)
  */
-export function see(galleryId: string, title: string, end: string) {
+export function see(galleryId: string, title: string, end: string, askTip = true) {
   const key = seenKey(galleryId, title);
   if (getSeen()[key]) return change(() => removeSeen(key), () => `〈${title}〉 눈 표시를 지웠어요`);
   const today = todaySeoul();
@@ -89,5 +90,5 @@ export function see(galleryId: string, title: string, end: string) {
     },
     (b, a) => announce(galleryId, b, a, [newVisit ? "봤어요 + 갤러리 방문" : "봤어요"]),
   );
-  if (newVisit) maybeAskTip(galleryId);
+  if (newVisit && askTip) maybeAskTip(galleryId);
 }
