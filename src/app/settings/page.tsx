@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Check, ChevronRight, LayoutDashboard, Monitor, Moon, Sun } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
+import { FeedOptions } from "@/components/feed/FeedOptions";
 import { applyAppearance, getAppearance, THEMES, type Mode, type ThemeId } from "@/lib/appearance";
 
 const MODES: { id: Mode; label: string; icon: typeof Sun }[] = [
@@ -96,6 +97,8 @@ export default function Settings() {
         </ul>
         <p className="mt-2 text-xs text-ink-3">왼쪽은 밝은 화면, 오른쪽은 다크 화면 색이에요.</p>
       </section>
+
+      {process.env.NODE_ENV !== "production" && <FeedOptions />}
 
       <Link href="/admin" className="mt-8 flex items-center gap-3 rounded-2xl bg-surface px-4 py-3.5 active:bg-accent-soft">
         <LayoutDashboard size={18} className="shrink-0 text-accent" />

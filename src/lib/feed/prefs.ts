@@ -26,3 +26,16 @@ export function memoryPasses(): Passes {
 /** 맛집 기록(ate)이 생기기 전에 저장된 값에도 빈 칸을 채워 줌 */
 export const useFeedPrefs = (): FeedPrefs => ({ ...NO_PREFS, ...store.use() });
 export const setFeedPrefs = (p: Partial<FeedPrefs>) => store.set({ ...store.get(), ...p });
+
+/** 홈 피드를 누구의 기록으로 볼지 (설정 화면에서 고름). round 는 초기화할 때마다 올려 피드를 새로 만듦 */
+export type FeedMode = "me" | "new" | "three" | "many";
+type FeedView = { mode: FeedMode; round: number };
+const DEV = process.env.NODE_ENV !== "production";
+const viewStore = createLocalStore<FeedView>("af-feed-view", { mode: "many", round: 0 });
+const LIVE: FeedView = { mode: "me", round: 0 };
+export const setFeedView = viewStore.set;
+/** 개발 서버는 예시 16곳이 먼저. 배포된 사이트는 누른 기록이 저장되도록 늘 본인 기록 */
+export const useFeedView = (): FeedView => {
+  const view = viewStore.use();
+  return DEV ? view : LIVE;
+};
