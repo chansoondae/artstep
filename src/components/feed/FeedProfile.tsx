@@ -12,6 +12,8 @@ import { myFace, type Progress } from "@/lib/progress";
 type Props = { pr: Progress; /** 이번에 체크한 수 */ fresh: number; /** 갤러리왕 순위 (예시 이용자만) */ rank: number | null; onShuffle: () => void; children?: ReactNode };
 
 const CARD = "172px";
+/** 맨 위에 늘 있는 배경색 띠의 두께 */
+const STRIP = 6;
 const SAFE = "env(safe-area-inset-top, 0px)";
 const BAR = `(58px + ${SAFE})`;
 /** 펼친 값에서 접힌 값으로. --p 는 접힌 정도 (0→1) */
@@ -39,7 +41,7 @@ export function FeedProfile({ pr, fresh, rank, onShuffle, children }: Props) {
       id = 0;
       if (!top.current || !card.current || !bar.current) return;
       const range = parseFloat(CARD) - bar.current.offsetHeight;
-      const p = Math.min(1, Math.max(0, -top.current.getBoundingClientRect().top / range));
+      const p = Math.min(1, Math.max(0, (STRIP - top.current.getBoundingClientRect().top) / range));
       card.current.style.setProperty("--p", p.toFixed(4));
       setShut(p > 0.8);
     };
@@ -55,7 +57,7 @@ export function FeedProfile({ pr, fresh, rank, onShuffle, children }: Props) {
   }, []);
 
   const nick = nickname || DEFAULT_NICK;
-  const textRight = mix("124px", "102px");
+  const textRight = mix("110px", "102px");
 
   return (
     <>
@@ -72,8 +74,11 @@ export function FeedProfile({ pr, fresh, rank, onShuffle, children }: Props) {
         </span>
       </div>
 
+      {/* 최신 iOS 사파리는 맨 위에 붙은 요소의 색으로 상태 표시줄을 칠하고, 내려온 뒤에도 그 색을 남겨 둠.
+          카드 대신 늘 배경색인 이 띠를 집게 해서 색이 바뀌지 않게 */}
+      <div aria-hidden className="fixed inset-x-0 top-0 z-[31] bg-paper" style={{ height: STRIP }} />
       <div ref={top} />
-      <div className="pointer-events-none sticky top-0 z-30 -mx-4" style={{ height: CARD }}>
+      <div className="pointer-events-none sticky z-30 -mx-4" style={{ height: CARD, top: STRIP }}>
         <div ref={bar} className="invisible absolute" style={{ height: `calc${BAR}` }} />
         <div
           ref={card}
