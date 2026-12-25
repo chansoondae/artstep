@@ -267,6 +267,9 @@ input[type="range"].seek::-moz-range-thumb {
 .gm-pin[data-active="true"] { transform: scale(1.45); }
 /* 핀: 다녀온 곳은 꽉 찬 점, 아직 안 간 곳은 빈 점, 마감 임박은 주황 테두리가 숨 쉬듯 */
 :root { --urgent: #e0603e; --urgent-strong: #b8432a; }
+/* accent 바탕 위에서 눈에 띄는 숫자. 다크는 accent 가 밝아 짙은 색으로 */
+:root { --count: #ffe27a; }
+[data-mode="dark"] { --count: #7a1c08; }
 .gm-pin::after { content: ""; position: absolute; inset: -8px; border-radius: 9999px; } /* 손가락으로 누르기 쉽게 */
 .gm-dot { background: var(--surface); border: 2.5px solid var(--accent); }
 .gm-pin[data-visited="true"] .gm-dot, .gm-dot[data-v="1"] { background: var(--accent); border-color: var(--surface); }

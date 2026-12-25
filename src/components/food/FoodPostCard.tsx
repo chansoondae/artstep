@@ -63,12 +63,12 @@ export function FoodPostCard({ post: p, saved, first }: { post: FoodPost; saved:
   );
 }
 
-function Avatar({ r, className }: { r: FoodReview; className: string }) {
+export function Avatar({ r, className }: { r: FoodReview; className: string }) {
   return <img src={r.avatar} alt="" loading="lazy" className={`shrink-0 rounded-full border border-line object-cover ${className}`} />;
 }
 
 /** 옆으로 넘기는 사진. 손가락으로 밀거나, 마우스로는 양옆 화살표 */
-function Photos({ post, first }: { post: FoodPost; first: boolean }) {
+export function Photos({ post, first, aspect = "aspect-[4/5]" }: { post: FoodPost; first: boolean; aspect?: string }) {
   const track = useRef<HTMLDivElement>(null);
   const [at, setAt] = useState(0);
   // 손을 대면 나머지 사진도 미리 불러와 넘길 때 비어 보이지 않게
@@ -84,7 +84,7 @@ function Photos({ post, first }: { post: FoodPost; first: boolean }) {
           setTouched(true);
           setAt(Math.round(e.currentTarget.scrollLeft / e.currentTarget.clientWidth));
         }}
-        className="no-scrollbar flex aspect-[4/5] snap-x snap-mandatory overflow-x-auto overscroll-x-contain bg-line"
+        className={`no-scrollbar flex ${aspect} snap-x snap-mandatory overflow-x-auto overscroll-x-contain bg-line`}
       >
         {post.photos.map(([src, w, h], i) => (
           <img

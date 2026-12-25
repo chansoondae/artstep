@@ -9,6 +9,7 @@ import { CourseCard } from "@/components/CourseCard";
 import { GalleryRow } from "@/components/GalleryRow";
 import { GalleryMap } from "@/components/GalleryMap";
 import { PageHeader } from "@/components/PageHeader";
+import { SeoulOverview } from "@/components/SeoulOverview";
 
 type Origin = { lat: number; lng: number; name: string; area?: AreaId };
 const FAR_KM = 5; // 이보다 멀면 걸어서 갈 곳이 없으니 동네를 고르게 안내
@@ -92,6 +93,8 @@ export default function Nearby() {
           </ul>
         </>
       )}
+
+      <SeoulOverview />
     </main>
   );
 }

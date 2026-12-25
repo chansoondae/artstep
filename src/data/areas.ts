@@ -22,10 +22,10 @@ const c = centers as Record<AreaId, [number, number]>;
 // 지역 소개 원고 (TTS로 읽힘). 공모전 제출 전 문구 검수 권장.
 export const AREAS: Area[] = [
   {
-    id: "samcheong", name: "삼청·북촌", nameEn: "Samcheong · Bukchon", label: [600, 290], zoom: 15, center: c.samcheong,
+    id: "samcheong", name: "삼청", nameEn: "Samcheong", label: [600, 290], zoom: 15, center: c.samcheong,
     tags: ["#경복궁", "#한옥", "#화랑1번지"],
     intro:
-      "삼청·북촌에 오신 것을 환영합니다. 경복궁과 창덕궁 사이, 한옥 지붕이 이어지는 이 동네는 서울에서 갤러리가 가장 촘촘하게 모여 있는 곳입니다. 삼청로를 따라 걸으면 오랜 역사를 가진 화랑과 국립현대미술관 서울관, 그리고 새로 문을 연 해외 갤러리까지 한 걸음 간격으로 만날 수 있습니다. 골목 안쪽 북촌의 작은 전시 공간들도 놓치지 마세요.",
+      "삼청에 오신 것을 환영합니다. 경복궁과 창덕궁 사이, 한옥 지붕이 이어지는 이 동네는 서울에서 갤러리가 가장 촘촘하게 모여 있는 곳입니다. 삼청로를 따라 걸으면 오랜 역사를 가진 화랑과 국립현대미술관 서울관, 그리고 새로 문을 연 해외 갤러리까지 한 걸음 간격으로 만날 수 있습니다. 골목 안쪽 북촌의 작은 전시 공간들도 놓치지 마세요.",
   },
   {
     id: "seochon", name: "서촌·광화문", nameEn: "Seochon · Gwanghwamun", label: [250, 280], zoom: 15, center: c.seochon,
@@ -52,10 +52,10 @@ export const AREAS: Area[] = [
       "성북동입니다. 한양도성 성곽 아래 자리한 이 동네는 예부터 문인과 예술가들이 머물던 곳으로, 간송미술관과 최순우옛집 같은 공간이 그 이야기를 전합니다. 구립 미술관과 새로운 갤러리도 함께 둘러볼 수 있습니다.",
   },
   {
-    id: "hannam", name: "한남·용산", nameEn: "Hannam · Yongsan", label: [330, 430], zoom: 14, center: c.hannam,
+    id: "hannam", name: "한남", nameEn: "Hannam", label: [330, 430], zoom: 14, center: c.hannam,
     tags: ["#리움", "#글로벌갤러리", "#이태원"],
     intro:
-      "한남·용산 지역입니다. 리움미술관을 중심으로 한남동과 이태원 일대에는 세계적인 갤러리의 서울 공간과 젊은 갤러리들이 빠르게 늘어나 지금 서울에서 가장 주목받는 아트 디스트릭트가 되었습니다. 용산 쪽으로는 아모레퍼시픽미술관과 국립중앙박물관도 함께 만날 수 있습니다.",
+      "한남 지역입니다. 리움미술관을 중심으로 한남동과 이태원 일대에는 세계적인 갤러리의 서울 공간과 젊은 갤러리들이 빠르게 늘어나 지금 서울에서 가장 주목받는 아트 디스트릭트가 되었습니다. 용산 쪽으로는 아모레퍼시픽미술관과 국립중앙박물관도 함께 만날 수 있습니다.",
   },
   {
     id: "seongsu", name: "성수", nameEn: "Seongsu", label: [700, 350], zoom: 15, center: c.seongsu,
@@ -64,16 +64,16 @@ export const AREAS: Area[] = [
       "성수입니다. 공장과 창고가 모여 있던 이 동네는 이제 서울숲을 끼고 카페와 쇼룸, 갤러리가 어우러진 창작의 거리로 바뀌었습니다. 규모는 작지만 감각적인 전시 공간들을 찾아보세요.",
   },
   {
-    id: "cheongdam", name: "청담·신사", nameEn: "Cheongdam · Sinsa", label: [655, 425], zoom: 15, center: c.cheongdam,
+    id: "cheongdam", name: "청담", nameEn: "Cheongdam", label: [655, 425], zoom: 15, center: c.cheongdam,
     tags: ["#도산대로", "#브랜드미술관", "#경매"],
     intro:
-      "청담·신사 지역입니다. 도산대로와 청담동 골목에는 상업 갤러리와 해외 갤러리, 그리고 명품 브랜드가 운영하는 전시 공간이 모여 있습니다. 미술 경매사의 프리뷰 전시도 이 일대에서 자주 열리니 일정을 확인해 보세요.",
+      "청담 지역입니다. 도산대로와 청담동 골목에는 상업 갤러리와 해외 갤러리, 그리고 명품 브랜드가 운영하는 전시 공간이 모여 있습니다. 미술 경매사의 프리뷰 전시도 이 일대에서 자주 열리니 일정을 확인해 보세요.",
   },
   {
-    id: "gangnam", name: "강남·서초", nameEn: "Gangnam · Seocho", label: [470, 545], zoom: 14, center: c.gangnam,
+    id: "gangnam", name: "강남", nameEn: "Gangnam", label: [470, 545], zoom: 14, center: c.gangnam,
     tags: ["#예술의전당", "#기업미술관", "#테헤란로"],
     intro:
-      "강남·서초 지역입니다. 예술의전당 한가람미술관과 테헤란로의 기업 미술관, 그리고 오피스 빌딩 사이의 작은 갤러리까지, 일상 속에서 미술을 만나는 공간들이 흩어져 있습니다.",
+      "강남 지역입니다. 예술의전당 한가람미술관과 테헤란로의 기업 미술관, 그리고 오피스 빌딩 사이의 작은 갤러리까지, 일상 속에서 미술을 만나는 공간들이 흩어져 있습니다.",
   },
   {
     id: "songpa", name: "송파·잠실", nameEn: "Songpa · Jamsil", label: [725, 520], zoom: 14, center: c.songpa,

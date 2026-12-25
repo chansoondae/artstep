@@ -1,9 +1,13 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import Link from "next/link";
+import { FlaskConical, X } from "lucide-react";
 import { compose, likelySeen, PAGE, type FeedItem, type FeedRecords } from "@/lib/feed/compose";
 import { hash, type Model } from "@/lib/feed/model";
-import { clearMyPasses, memoryPasses, myPasses, setFeedPrefs, useFeedPrefs, type Passes } from "@/lib/feed/prefs";
+import { clearSavedFood, toggleSavedFood, useSavedFood } from "@/lib/foodSaved";
+import { FOOD_BY_ID } from "@/lib/food";
+import { NO_PREFS, clearMyPasses, memoryPasses, myPasses, setFeedPrefs, useFeedPrefs, type Passes } from "@/lib/feed/prefs";
 import { EXHIBITIONS_CHECKED_ON, todayISO } from "@/lib/exhibitions";
 import { see, step } from "@/lib/step";
 import { computeProgress } from "@/lib/progress";
@@ -13,62 +17,83 @@ import { FeedCard, type FeedActions } from "./FeedCard";
 import { FeedProfile } from "./FeedProfile";
 
 type Personas = { three: string[]; many: string[] };
+const DEV = process.env.NODE_ENV !== "production";
 type Mode = "me" | "new" | "three" | "many";
 
 /** 이 브라우저의 체크 기록을 모두 지우고 처음부터. 이름표와 테마는 그대로 */
 function resetMine(done: () => void) {
-  if (!confirm("이 브라우저에 저장된 다녀온 갤러리, 본 전시, 가고 싶어요, 숨기기, 맛집 답을 모두 지울까요? 되돌릴 수 없어요.")) return;
+  if (!confirm("이 브라우저에 저장된 다녀온 갤러리, 본 전시, 가고 싶어요(저장한 맛집 포함), 숨기기, 맛집 기록을 모두 지울까요? 되돌릴 수 없어요.")) return;
   restore({ visits: {}, seen: {} });
-  setFeedPrefs({ want: {}, hidden: {}, tips: {} });
+  setFeedPrefs(NO_PREFS);
+  clearSavedFood();
   clearMyPasses();
   done();
 }
 
 /** counts: 예시 이용자마다 다녀온 갤러리 수 (순위용). ticker: 서버에서 만든 '지금 본 사람들' 띠 */
 export function FeedView({ model, personas, counts, ticker }: { model: Model; personas: Personas; counts: number[]; ticker: ReactNode }) {
-  const [mode, setMode] = useKept<Mode>("feed-mode", "many"); // 예시 화면이 먼저
+  // 개발 서버는 예시 16곳이 먼저. 배포된 사이트는 누른 기록이 저장되도록 늘 본인 기록
+  const [mode, setMode] = useKept<Mode>("feed-mode", DEV ? "many" : "me");
   const [round, setRound] = useKept("feed-round", 0); // 초기화할 때마다 내 피드를 새로
-  const [debug, setDebug] = useKept("feed-debug", false);
+  const [open, setOpen] = useState(false);
   const modes: [Mode, string][] = [["many", `예시 ${personas.many.length}곳`], ["three", `예시 ${personas.three.length}곳`], ["new", "처음 온 사람"], ["me", "내 기록"]];
+  // 개발 서버에서만 보이는 시험 메뉴. 화면을 가리지 않게 오른쪽 아래 작은 버튼으로. 누르면 위로 펼쳐짐
   const tools = (
-    <section aria-label="체험 도구" className="mt-3 rounded-2xl border border-dashed border-ink-3 p-3">
-      <div className="flex flex-wrap gap-1.5">
-        {modes.map(([id, label]) => (
-          <button
-            key={id}
-            onClick={() => setMode(id)}
-            aria-pressed={mode === id}
-            className={`rounded-full px-3 py-1.5 text-[13px] ${mode === id ? "bg-ink font-bold text-paper" : "bg-surface text-ink-2"}`}
-          >
-            {label}
-          </button>
-        ))}
-      </div>
-      <div className="mt-2.5 flex items-center justify-between gap-3">
-        <p className="break-keep text-xs text-ink-3">{mode === "me" ? "이 브라우저에 저장된 내 기록이에요" : "지어낸 예시 기록이에요"}</p>
-        <label className="flex shrink-0 items-center gap-1.5 text-xs font-semibold text-ink-2">
-          <input type="checkbox" checked={debug} onChange={(e) => setDebug(e.target.checked)} className="size-4 accent-[var(--accent)]" />
-          점수 보기
-        </label>
-      </div>
-      {mode === "me" && (
-        <button onClick={() => resetMine(() => setRound(round + 1))} className="mt-2 w-full rounded-xl bg-surface py-2.5 text-[13px] font-semibold text-ink-2 active:bg-accent-soft">
-          내 기록 초기화
+    <div className="pointer-events-none fixed inset-x-0 z-30" style={{ bottom: "calc(var(--nav-h) + var(--safe-b) + 12px)" }}>
+      <div className="app-col flex flex-col items-end gap-2 px-3">
+        {open && (
+          <section id="feed-tools" aria-label="체험 도구" className="feed-open pointer-events-auto w-52 rounded-2xl border border-line bg-surface p-2 shadow-card">
+            {modes.map(([id, label]) => (
+              <button
+                key={id}
+                onClick={() => {
+                  setMode(id);
+                  setOpen(false);
+                  window.scrollTo({ top: 0 });
+                }}
+                aria-pressed={mode === id}
+                className={`block min-h-11 w-full rounded-xl px-3 text-left text-sm ${mode === id ? "bg-accent-soft font-bold text-accent" : "text-ink-2"}`}
+              >
+                {label}
+              </button>
+            ))}
+            {mode === "me" && (
+              <button onClick={() => resetMine(() => setRound(round + 1))} className="block min-h-11 w-full rounded-xl px-3 text-left text-sm text-ink-2">
+                내 기록 초기화
+              </button>
+            )}
+            <nav aria-label="개발 중" className="mt-1 border-t border-line pt-1 text-sm text-ink-2">
+              <Link href="/food" className="flex min-h-11 items-center px-3">맛집·카페 피드</Link>
+              <Link href="/docs/feed" className="flex min-h-11 items-center px-3">피드 설계 문서</Link>
+              <a href="https://claude.ai/artifact/8mbcU2Y2ph4f4ZoU8E3s6V" target="_blank" rel="noreferrer" className="flex min-h-11 items-center px-3">추천 피드 기획서</a>
+            </nav>
+            <p className="mt-1 border-t border-line px-3 pb-1 pt-2 text-xs text-ink-3">{mode === "me" ? "이 브라우저에 저장된 기록이에요" : "지어낸 예시 기록이에요"}</p>
+          </section>
+        )}
+        <button
+          onClick={() => setOpen(!open)}
+          aria-expanded={open}
+          aria-controls="feed-tools"
+          aria-label={`체험 도구 · ${modes.find(([id]) => id === mode)![1]}`}
+          className="pointer-events-auto grid size-11 place-items-center rounded-full border border-line bg-surface text-ink-2 shadow-card"
+        >
+          {open ? <X size={20} /> : <FlaskConical size={20} />}
         </button>
-      )}
-    </section>
+      </div>
+    </div>
   );
-  const list = { model, debug, tools: <>{ticker}{tools}</>, counts: mode === "me" ? null : counts };
+  const list = { model, ticker, counts: mode === "me" ? null : counts };
 
   return (
     <main className="px-4">
-      <h1 className="sr-only">여기도 가 봤나요?</h1>
+      <h1 className="sr-only">전시, 어디까지 가 봤니?</h1>
       {mode === "me" ? <MyFeed key={round} id={`me-${round}`} {...list} /> : <PersonaFeed key={mode} id={mode} start={mode === "new" ? [] : personas[mode]} {...list} />}
+      {DEV && tools}
     </main>
   );
 }
 
-type ListProps = { model: Model; debug: boolean; tools: ReactNode; counts: number[] | null };
+type ListProps = { model: Model; ticker: ReactNode; counts: number[] | null };
 
 const toggled = <T,>(o: Record<string, T>, key: string, value: T) => {
   const next = { ...o };
@@ -82,14 +107,16 @@ function MyFeed(props: ListProps & { id: string }) {
   const visits = useVisits();
   const seen = useSeen();
   const prefs = useFeedPrefs();
+  const savedFood = useSavedFood(); // 맛집의 "가고 싶어요"는 /food·지도의 저장과 같은 것
+  const want: FeedRecords["want"] = { ...prefs.want, ...Object.fromEntries(Object.keys(savedFood).map((id) => [id, true as const])) };
   const actions: FeedActions = {
     visit: (id) => step(id, false),
     see: (id, e) => see(id, e.title, e.end, false),
-    want: (key) => setFeedPrefs({ want: toggled(prefs.want, key, true) }),
+    want: (key) => (FOOD_BY_ID[key] ? toggleSavedFood(key) : setFeedPrefs({ want: toggled(prefs.want, key, true) })),
     hide: (key) => setFeedPrefs({ hidden: toggled(prefs.hidden, key, true) }),
-    tip: (area, text) => setFeedPrefs({ tips: { ...prefs.tips, [area]: text } }),
+    eat: (id) => setFeedPrefs({ ate: toggled(prefs.ate, id, true) }),
   };
-  return <FeedList passes={myPasses} records={{ visits, seen, ...prefs }} actions={actions} {...props} />;
+  return <FeedList passes={myPasses} records={{ visits, seen, ...prefs, want }} actions={actions} {...props} />;
 }
 
 /** 체험용 프로필이 본 전시: 다녀온 갤러리마다 봤을 만한 전시 셋 중 절반쯤을 임의로 */
@@ -103,14 +130,14 @@ const demoSeen = (visited: string[]) =>
 
 /** 체험용 프로필: 메모리에만 두어 실제 기록은 건드리지 않음 */
 function PersonaFeed({ id, start, ...props }: ListProps & { id: string; start: string[] }) {
-  const [r, set] = useKept<FeedRecords>(`feed-records-${id}`, { visits: Object.fromEntries(start.map((g) => [g, "예시"])), seen: demoSeen(start), want: {}, hidden: {}, tips: {} });
+  const [r, set] = useKept<FeedRecords>(`feed-records-${id}`, { visits: Object.fromEntries(start.map((g) => [g, "예시"])), seen: demoSeen(start), ...NO_PREFS });
   const [passes] = useState(memoryPasses);
   const actions: FeedActions = {
     visit: (g) => set({ ...r, visits: toggled(r.visits, g, "예시") }),
     see: (g, e) => set({ ...r, visits: { ...r.visits, [g]: "예시" }, seen: toggled(r.seen, seenKey(g, e.title), "예시") }),
     want: (key) => set({ ...r, want: toggled(r.want, key, true) }),
     hide: (key) => set({ ...r, hidden: toggled(r.hidden, key, true) }),
-    tip: (area, text) => set({ ...r, tips: { ...r.tips, [area]: text } }),
+    eat: (id) => set({ ...r, ate: toggled(r.ate, id, true) }),
   };
   return <FeedList id={id} passes={passes} records={r} actions={actions} {...props} />;
 }
@@ -118,13 +145,13 @@ function PersonaFeed({ id, start, ...props }: ListProps & { id: string; start: s
 type State = { items: FeedItem[]; sig: string; seed: number; today: string; end: boolean; /** 피드를 열 때의 기록 수 */ start: number };
 const EMPTY: State = { items: [], sig: "", seed: 0, today: "", end: false, start: 0 };
 
-function FeedList({ id, records, actions, passes, model, debug, tools, counts }: ListProps & { id: string; passes: Passes; records: FeedRecords; actions: FeedActions }) {
+function FeedList({ id, records, actions, passes, model, ticker, counts }: ListProps & { id: string; passes: Passes; records: FeedRecords; actions: FeedActions }) {
   const [state, setState] = useKept<State>(`feed-items-${id}`, EMPTY);
   const [boxes] = useState(() => new Map<number, number>()); // 지금 화면에 보이는 카드 → 보이기 시작한 때
   const bottom = useRef(-1); // 화면 맨 아래에 보이는 카드
   const list = useRef<HTMLOListElement>(null);
   const more = useRef<HTMLDivElement>(null);
-  const sig = [records.visits, records.seen, records.want, records.hidden, records.tips].map((o) => Object.keys(o).join()).join("/");
+  const sig = [records.visits, records.seen, records.want, records.hidden, records.ate].map((o) => Object.keys(o).join()).join("/");
 
   const checks = Object.keys(records.visits).length + Object.keys(records.seen).length;
 
@@ -189,12 +216,12 @@ function FeedList({ id, records, actions, passes, model, debug, tools, counts }:
   return (
     <>
       <FeedProfile pr={pr} fresh={fresh} rank={counts && pr.visited ? counts.filter((n) => n > pr.visited).length + 1 : null} onShuffle={shuffle}>
-        {tools}
+        {ticker}
       </FeedProfile>
       <ol ref={list} className="mt-3 space-y-3.5">
         {state.items.map((item, i) => (
           <li key={item.key} data-i={i}>
-            <FeedCard item={item} records={records} actions={actions} today={state.today} debug={debug} first={i < 2} />
+            <FeedCard item={item} records={records} actions={actions} today={state.today} first={i < 2} />
           </li>
         ))}
       </ol>

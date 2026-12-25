@@ -7,7 +7,7 @@ import { useStepToast } from "@/lib/step";
 
 export function StepToast() {
   const t = useStepToast();
-  const feed = useAppPath().startsWith("/feed"); // 피드는 맨 위 요약을 가리지 않게 그 아래에
+  const feed = useAppPath() === "/"; // 홈 피드는 맨 위 요약을 가리지 않게 그 아래에
   return (
     <div role="status" className={`pointer-events-none fixed inset-x-0 z-[60] flex justify-center px-4 ${feed ? "top-[calc(env(safe-area-inset-top)+64px)]" : "top-[max(env(safe-area-inset-top),16px)]"}`}>
       {t && (

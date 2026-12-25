@@ -16,8 +16,7 @@ export default function FeedDoc() {
   return (
     <main className="mx-auto max-w-3xl px-5 pb-20 pt-5">
       <nav className="flex gap-4 text-sm font-semibold text-accent">
-        <Link href="/">‹ 홈</Link>
-        <Link href="/feed">추천 피드 열기</Link>
+        <Link href="/">‹ 홈 (추천 피드)</Link>
       </nav>
       <article className="doc mt-4" dangerouslySetInnerHTML={{ __html: html.replaceAll("<table>", '<div class="doc-table"><table>').replaceAll("</table>", "</table></div>") }} />
       <section className="doc">

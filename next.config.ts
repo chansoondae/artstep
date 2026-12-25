@@ -13,6 +13,10 @@ const nextConfig: NextConfig = {
       fallback: [],
     };
   },
+  // 추천 피드가 홈이 되기 전의 주소
+  async redirects() {
+    return [{ source: "/feed", destination: "/", permanent: false }];
+  },
   turbopack: {
     rules: {
       "*.css": {

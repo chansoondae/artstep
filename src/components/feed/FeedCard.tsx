@@ -2,14 +2,14 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
-import { Bookmark, Check, ChevronRight, Coffee, Eye, EyeOff, Footprints } from "lucide-react";
+import { Bookmark, Check, ChevronRight, Coffee, Eye, EyeOff, Footprints, Utensils, type LucideIcon } from "lucide-react";
 import { GalleryPhoto } from "@/components/GalleryPhoto";
+import { Avatar, Photos } from "@/components/food/FoodPostCard";
 import { AREA_BY_ID, type AreaId } from "@/data/areas";
 import { closingLabel, fmtRange, onViewNow } from "@/lib/exhibitions";
 import { areaProgress, likelySeen, type FeedItem, type FeedRecords, type SeenShow, type Why } from "@/lib/feed/compose";
+import { FOOD_BY_ID, ZONE_NAME } from "@/lib/food";
 import { GALLERY_BY_ID } from "@/lib/galleries";
-import { TIP_MAX } from "@/lib/tips";
 import { seenKey } from "@/lib/visits";
 
 export type FeedActions = {
@@ -17,38 +17,99 @@ export type FeedActions = {
   see: (galleryId: string, e: { title: string; end: string }) => void;
   want: (key: string) => void;
   hide: (key: string) => void;
-  /** 빈 문자열이면 넘기기 */
-  tip: (area: AreaId, text: string) => void;
+  /** 맛집·카페에 다녀왔어요 */
+  eat: (foodId: string) => void;
 };
-type Props = { item: FeedItem; records: FeedRecords; actions: FeedActions; today: string; debug: boolean; first: boolean };
+type Props = { item: FeedItem; records: FeedRecords; actions: FeedActions; today: string; first: boolean };
 
 export function FeedCard(p: Props) {
-  if (p.item.kind === "tip") return <TipCard area={p.item.area} records={p.records} actions={p.actions} />;
   if (p.item.kind === "area") return <AreaCard area={p.item.area} records={p.records} />;
   if (p.item.kind === "recap") return <RecapCard item={p.item} records={p.records} actions={p.actions} today={p.today} />;
+  if (p.item.kind === "food") return <FoodCard {...p} item={p.item} />;
   return <PlaceCard {...p} item={p.item} />;
 }
 
-function PlaceCard({ item, records, actions, today, debug, first }: Props & { item: Extract<FeedItem, { uid: string }> }) {
+const Hidden = ({ title, onUndo }: { title: string; onUndo: () => void }) => (
+  <div className="flex items-center justify-between gap-3 rounded-2xl bg-surface px-4 py-3 text-sm text-ink-3">
+    <span className="truncate">{title} 추천을 숨겼어요</span>
+    <button onClick={onUndo} className="shrink-0 py-1 font-semibold text-accent">되돌리기</button>
+  </div>
+);
+
+/** 갤러리·전시·맛집 카드가 함께 쓰는 아래쪽 버튼 줄 */
+function Buttons({ title, label, Icon, done, wanted, onDone, onWant, onHide }: { title: string; label: string; Icon: LucideIcon; done: boolean; wanted: boolean; onDone: () => void; onWant: () => void; onHide: () => void }) {
+  return (
+    <div className="flex gap-1 p-4 pt-3.5">
+      <button
+        onClick={onDone}
+        aria-pressed={done}
+        className={`flex min-h-13 flex-1 items-center justify-center gap-1.5 rounded-2xl text-base font-bold transition active:scale-[0.97] ${done ? "feed-pop bg-accent text-on-accent" : "bg-accent-soft text-accent"}`}
+      >
+        {done ? <Check size={20} strokeWidth={3} /> : <Icon size={20} />} {label}
+      </button>
+      <button
+        onClick={onWant}
+        aria-pressed={wanted}
+        className={`flex min-h-13 w-16 shrink-0 flex-col items-center justify-center gap-0.5 rounded-2xl text-[11px] font-semibold active:bg-accent-soft ${wanted ? "text-accent" : "text-ink-2"}`}
+      >
+        <Bookmark size={20} fill={wanted ? "currentColor" : "none"} /> 가고 싶어요
+      </button>
+      <button onClick={onHide} aria-label={`${title} 관심 없어요`} className="flex min-h-13 w-14 shrink-0 flex-col items-center justify-center gap-0.5 rounded-2xl text-[11px] font-semibold text-ink-3 active:bg-accent-soft">
+        <EyeOff size={20} /> 숨기기
+      </button>
+    </div>
+  );
+}
+
+function FoodCard({ item, records, actions, first }: Props & { item: Extract<FeedItem, { kind: "food" }> }) {
+  const f = FOOD_BY_ID[item.uid];
+  if (!f) return null;
+  if (records.hidden[f.id]) return <Hidden title={f.name} onUndo={() => actions.hide(f.id)} />;
+  const cafe = f.kind === "cafe";
+  const [r, ...others] = f.reviews;
+  return (
+    <article className="overflow-hidden rounded-3xl bg-surface shadow-pill">
+      <div className="relative">
+        <Photos post={f} first={first} aspect="aspect-[16/10]" />
+        <span className="pointer-events-none absolute left-3 top-3 rounded-full bg-black/60 px-2.5 py-1 text-xs font-bold text-white">{cafe ? "카페" : "맛집"}</span>
+      </div>
+      <Link href={`/food#${f.id}`} className="block px-4 pt-3.5">
+        <p className="break-keep text-[13px] font-semibold text-accent">{item.reason}</p>
+        <h2 className="mt-1 line-clamp-2 break-keep text-lg font-bold leading-snug">{f.name}</h2>
+        <p className="mt-1 truncate text-sm text-ink-2">{f.type} · {ZONE_NAME[f.zone]}</p>
+        <p className="mt-1.5 line-clamp-2 break-keep text-sm leading-relaxed">{f.pitch}</p>
+        <p className="mt-2 flex items-center gap-1.5 text-[13px] text-ink-3">
+          <Avatar r={r} className="size-5" />
+          <span className="truncate">{r.by}님{others.length > 0 && ` 외 ${others.length}명`}이 다녀왔어요</span>
+        </p>
+      </Link>
+      <Buttons
+        title={f.name}
+        label="다녀왔어요"
+        Icon={cafe ? Coffee : Utensils}
+        done={Boolean(records.ate[f.id])}
+        wanted={Boolean(records.want[f.id])}
+        onDone={() => actions.eat(f.id)}
+        onWant={() => actions.want(f.id)}
+        onHide={() => actions.hide(f.id)}
+      />
+    </article>
+  );
+}
+
+function PlaceCard({ item, records, actions, today, first }: Props & { item: Extract<FeedItem, { why: Why }> }) {
   const g = GALLERY_BY_ID[item.gid];
   const show = item.kind === "show" ? item.show : null;
   const title = show ? show.title : g.name;
   const area = AREA_BY_ID[g.area];
   const place = g.area === "etc" ? (g.gu ?? g.neighborhood) : area.name;
 
-  if (records.hidden[item.uid])
-    return (
-      <div className="flex items-center justify-between gap-3 rounded-2xl bg-surface px-4 py-3 text-sm text-ink-3">
-        <span className="truncate">{title} 추천을 숨겼어요</span>
-        <button onClick={() => actions.hide(item.uid)} className="shrink-0 py-1 font-semibold text-accent">되돌리기</button>
-      </div>
-    );
+  if (records.hidden[item.uid]) return <Hidden title={title} onUndo={() => actions.hide(item.uid)} />;
 
   const done = show ? Boolean(records.seen[seenKey(g.id, show.title)]) : Boolean(records.visits[g.id]);
   const wanted = Boolean(records.want[item.uid]);
   const left = show ? Math.round((Date.parse(show.end) - Date.parse(today)) / 864e5) : null;
   const now = show ? [] : onViewNow(g.id, today);
-  const Icon = show ? Eye : Footprints;
 
   return (
     <article className="overflow-hidden rounded-3xl bg-surface shadow-pill">
@@ -72,26 +133,16 @@ function PlaceCard({ item, records, actions, today, debug, first }: Props & { it
           {now.length > 0 && <p className="mt-0.5 truncate text-[13px] text-ink-3">지금 전시: {now[0].title}{now.length > 1 && ` 외 ${now.length - 1}개`}</p>}
         </div>
       </Link>
-      {debug && <Score why={item.why} />}
-      <div className="flex gap-1 p-4 pt-3.5">
-        <button
-          onClick={() => (show ? actions.see(g.id, show) : actions.visit(g.id))}
-          aria-pressed={done}
-          className={`flex min-h-13 flex-1 items-center justify-center gap-1.5 rounded-2xl text-base font-bold transition active:scale-[0.97] ${done ? "feed-pop bg-accent text-on-accent" : "bg-accent-soft text-accent"}`}
-        >
-          {done ? <Check size={20} strokeWidth={3} /> : <Icon size={20} />} {show ? "전시 봤어요" : "다녀왔어요"}
-        </button>
-        <button
-          onClick={() => actions.want(item.uid)}
-          aria-pressed={wanted}
-          className={`flex min-h-13 w-16 shrink-0 flex-col items-center justify-center gap-0.5 rounded-2xl text-[11px] font-semibold active:bg-accent-soft ${wanted ? "text-accent" : "text-ink-2"}`}
-        >
-          <Bookmark size={20} fill={wanted ? "currentColor" : "none"} /> 가고 싶어요
-        </button>
-        <button onClick={() => actions.hide(item.uid)} aria-label={`${title} 관심 없어요`} className="flex min-h-13 w-14 shrink-0 flex-col items-center justify-center gap-0.5 rounded-2xl text-[11px] font-semibold text-ink-3 active:bg-accent-soft">
-          <EyeOff size={20} /> 숨기기
-        </button>
-      </div>
+      <Buttons
+        title={title}
+        label={show ? "전시 봤어요" : "다녀왔어요"}
+        Icon={show ? Eye : Footprints}
+        done={done}
+        wanted={wanted}
+        onDone={() => (show ? actions.see(g.id, show) : actions.visit(g.id))}
+        onWant={() => actions.want(item.uid)}
+        onHide={() => actions.hide(item.uid)}
+      />
       {/* 다녀왔다고 누르면 그 자리에서 본 전시까지 */}
       {!show && done && <Follow gid={g.id} records={records} actions={actions} today={today} />}
     </article>
@@ -150,62 +201,6 @@ function ShowList({ gid, shows, records, actions, today }: Pick<Props, "records"
         );
       })}
     </ul>
-  );
-}
-
-const PARTS = [["taste", "비슷한 사람"], ["near", "거리"], ["show", "전시"], ["pop", "인기"]] as const;
-
-/** 점수 보기: 요소 점수 × 비중 */
-function Score({ why }: { why: Why }) {
-  return (
-    <dl className="mx-4 mt-3 grid grid-cols-[auto_1fr_auto] items-center gap-x-3 gap-y-1 rounded-xl bg-paper p-3 text-xs tabular-nums text-ink-2">
-      {PARTS.map(([k, label]) => (
-        <div key={k} className="contents">
-          <dt>{label}</dt>
-          <dd className="h-1.5 overflow-hidden rounded-full bg-line"><div className="h-full rounded-full bg-accent" style={{ width: `${why.parts[k] * 100}%` }} /></dd>
-          <dd className="text-right">{why.parts[k].toFixed(2)} × {Math.round(why.weights[k] * 100)}%</dd>
-        </div>
-      ))}
-      <dt className="font-bold text-ink">합계</dt>
-      <dd className="col-span-2 text-right font-bold text-ink">{why.total.toFixed(2)}</dd>
-    </dl>
-  );
-}
-
-function TipCard({ area, records, actions }: { area: AreaId; records: FeedRecords; actions: FeedActions }) {
-  const [text, setText] = useState("");
-  const { name, n } = areaProgress(area, records.visits);
-  const saved = records.tips[area];
-  if (saved !== undefined)
-    return (
-      <div className="rounded-2xl bg-surface px-4 py-3 text-sm text-ink-2">
-        {saved ? <><b className="text-ink">{name}에서 남긴 추천</b><br />{saved}</> : `${name} 맛집·카페는 다음에 물어볼게요`}
-      </div>
-    );
-  return (
-    <form
-      onSubmit={(e) => {
-        e.preventDefault();
-        if (text.trim()) actions.tip(area, text.trim());
-      }}
-      className="rounded-3xl bg-accent-soft p-5"
-    >
-      <p className="flex items-center gap-1.5 text-[13px] font-semibold text-accent"><Coffee size={16} /> {name} {n}곳을 다녀오셨네요</p>
-      <h2 id={`tip-${area}`} className="mt-1.5 break-keep text-lg font-bold leading-snug">전시 보고 어디서 쉬었어요?</h2>
-      <textarea
-        value={text}
-        onChange={(e) => setText(e.target.value)}
-        maxLength={TIP_MAX}
-        rows={2}
-        aria-labelledby={`tip-${area}`}
-        placeholder="좋았던 맛집이나 카페, 추천 메뉴"
-        className="mt-3 block w-full resize-none rounded-2xl border border-line bg-surface p-3.5 text-base outline-none placeholder:text-ink-3 focus:border-accent"
-      />
-      <div className="mt-2.5 flex gap-2">
-        <button type="submit" disabled={!text.trim()} className="min-h-12 flex-1 rounded-2xl bg-accent font-bold text-on-accent disabled:opacity-40">추천 남기기</button>
-        <button type="button" onClick={() => actions.tip(area, "")} className="min-h-12 px-4 text-sm font-semibold text-ink-2">다음에</button>
-      </div>
-    </form>
   );
 }
 

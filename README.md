@@ -17,15 +17,14 @@ npm run dev                  # http://localhost:3000
 
 | 경로 | 내용 |
 | --- | --- |
-| `/` | 서울 일러스트 지도 + 동네 선택, 동네별 진행률 |
+| `/` | 추천 피드: 갤러리, 전시, 맛집·카페. 설계: [docs/feed-recommendation.md](docs/feed-recommendation.md) |
 | `/area/[id]` | 동네 소개, 걷기 코스, 갤러리 목록/지도 |
 | `/gallery/[id]` | 방문 표시(가 봤어요), 현재/지난 전시('봤어요'), 운영시간, 길찾기 |
-| `/nearby` | 내 위치나 고른 동네에서 출발하는 코스 + 가까운 갤러리 20곳 |
+| `/nearby` | 내 위치나 고른 동네에서 출발하는 코스 + 가까운 갤러리 20곳, 서울 일러스트 지도 |
 | `/map` | 전체 갤러리 구글 지도 (다녀옴 / 아직 / 마감 임박) |
 | `/all` | 갤러리·동네·전시·작가 검색 + 필터 |
 | `/steps` | 점수, 동네 레벨, 스크래치 맵, 이름표와 얼굴 |
 | `/rank` | 2026 전시 랭킹 4종목. 지금은 예시 이용자(`src/data/demoPeople.ts`)와 비교 |
-| `/feed` | 추천 피드 시험판 (예시 이용자 기록). 설계: [docs/feed-recommendation.md](docs/feed-recommendation.md) |
 | `/settings` | 화면 모드, 테마, 관리 화면 링크 |
 | `/admin` | 갤러리·전시 데이터 현황 (읽기 전용, 로그인 없음) |
 

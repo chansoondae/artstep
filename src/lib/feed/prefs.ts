@@ -1,11 +1,12 @@
 "use client";
 
-// 가고 싶어요 · 관심 없어요 · 맛집 답 (이 기기 localStorage 에만 저장)
+// 가고 싶어요 · 관심 없어요 · 다녀온 맛집 (이 기기 localStorage 에만 저장)
 import { createLocalStore } from "@/lib/localStore";
 import type { FeedRecords } from "./compose";
 
-export type FeedPrefs = Pick<FeedRecords, "want" | "hidden" | "tips">;
-const store = createLocalStore<FeedPrefs>("af-feed", { want: {}, hidden: {}, tips: {} });
+export type FeedPrefs = Pick<FeedRecords, "want" | "hidden" | "ate">;
+export const NO_PREFS: FeedPrefs = { want: {}, hidden: {}, ate: {} };
+const store = createLocalStore<FeedPrefs>("af-feed", NO_PREFS);
 
 // 누르지 않고 지나간 횟수. 2주가 지나면 잊음 (화면을 다시 그릴 필요가 없어 use 는 쓰지 않음)
 const FORGET = 14 * 864e5;
@@ -22,5 +23,6 @@ export function memoryPasses(): Passes {
   return { get: () => m, add: (uid) => void (m[uid] = (m[uid] ?? 0) + 1) };
 }
 
-export const useFeedPrefs = store.use;
+/** 맛집 기록(ate)이 생기기 전에 저장된 값에도 빈 칸을 채워 줌 */
+export const useFeedPrefs = (): FeedPrefs => ({ ...NO_PREFS, ...store.use() });
 export const setFeedPrefs = (p: Partial<FeedPrefs>) => store.set({ ...store.get(), ...p });

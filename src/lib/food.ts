@@ -29,6 +29,8 @@ export const FOOD_SPOTS: FoodSpot[] = FOOD.flatMap((p) => {
   return at?.lat && at.lng && !at.check ? [{ ...p, lat: at.lat, lng: at.lng }] : [];
 });
 
+export const FOOD_BY_ID: Record<string, FoodPost | undefined> = Object.fromEntries(FOOD.map((p) => [p.id, p]));
+
 /** 앱의 동네 구분으로: 여의도·마곡은 '서울 곳곳' */
 export const foodArea = (p: FoodPost): AreaId => (p.zone === "yeouido" || p.zone === "magok" ? "etc" : p.zone);
 
