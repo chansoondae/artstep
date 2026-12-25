@@ -1,4 +1,5 @@
 import raw from "@/data/food.json";
+import places from "@/data/food-places.json";
 import { AREAS, type AreaId } from "@/data/areas";
 
 export type FoodZone = AreaId | "yeouido" | "magok";
@@ -19,6 +20,17 @@ export type FoodPost = {
 };
 
 export const FOOD = raw as unknown as FoodPost[];
+
+export type FoodSpot = FoodPost & { lat: number; lng: number };
+type Place = { lat?: number; lng?: number; check?: string };
+/** 좌표를 찾은 가게만 (scripts/geocode-food.mjs). check 가 적힌 곳은 다른 가게일 수 있어 뺌 */
+export const FOOD_SPOTS: FoodSpot[] = FOOD.flatMap((p) => {
+  const at = (places as Record<string, Place | undefined>)[p.id];
+  return at?.lat && at.lng && !at.check ? [{ ...p, lat: at.lat, lng: at.lng }] : [];
+});
+
+/** 앱의 동네 구분으로: 여의도·마곡은 '서울 곳곳' */
+export const foodArea = (p: FoodPost): AreaId => (p.zone === "yeouido" || p.zone === "magok" ? "etc" : p.zone);
 
 /** 가게가 있는 동네만. 미술관이 있는 여의도·마곡은 앱의 동네 구분에 없어 따로 둠 */
 export const FOOD_ZONES = [

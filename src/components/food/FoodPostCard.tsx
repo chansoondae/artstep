@@ -11,7 +11,7 @@ const fmtDate = (d: string) => `${Number(d.slice(5, 7))}월 ${Number(d.slice(8))
 export function FoodPostCard({ post: p, saved, first }: { post: FoodPost; saved: boolean; first: boolean }) {
   const [author, ...others] = p.reviews;
   return (
-    <article className="border-b border-line bg-surface pb-4">
+    <article id={p.id} className="border-b border-line bg-surface pb-4">
       <header className="flex items-center gap-2.5 px-4 py-2.5">
         <Avatar r={author} className="size-10" />
         <div className="min-w-0 flex-1">

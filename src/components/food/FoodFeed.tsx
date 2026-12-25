@@ -30,6 +30,23 @@ export function FoodFeed() {
   const posts = FOOD.filter((p) => (zone === "all" || p.zone === zone) && (kind === "all" || p.kind === kind) && (!onlySaved || saved[p.id]));
   const more = count < posts.length;
 
+  // 지도에서 넘어온 경우(/food#가게): 조건을 풀고 그 게시물까지 펼친 뒤 이동
+  useEffect(() => {
+    const id = location.hash.slice(1);
+    const i = FOOD.findIndex((p) => p.id === id);
+    if (i < 0) return;
+    const go = requestAnimationFrame(() => {
+      setZone("all");
+      setKind("all");
+      setOnlySaved(false);
+      setCount(Math.max(PAGE, i + 3));
+      requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
+    });
+    return () => cancelAnimationFrame(go);
+    // 들어왔을 때 한 번만
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   // 끝이 가까워지면 이어서 불러옴
   useEffect(() => {
     if (!more || !end.current) return;

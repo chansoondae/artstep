@@ -3,20 +3,27 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { APIProvider, Map, useMap } from "@vis.gl/react-google-maps";
-import { ExternalLink, Footprints, X } from "lucide-react";
+import { Bookmark, Coffee, ExternalLink, Footprints, Utensils, X } from "lucide-react";
 import type { Gallery } from "@/lib/galleries";
 import { mapsSearchUrl } from "@/lib/galleries";
 import { useVisits } from "@/lib/visits";
 import { closingIn, closingLabel } from "@/lib/exhibitions";
 import { useSeoulToday } from "@/lib/useSeoulToday";
 import { step } from "@/lib/step";
+import { foodMapUrl, type FoodSpot } from "@/lib/food";
+import { toggleSavedFood, useSavedFood } from "@/lib/foodSaved";
 import { HtmlMarker } from "./map/HtmlMarker";
 import { ThemedStyle } from "./map/ThemedStyle";
 
 const KEY = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY;
 
+type Pos = { lat: number; lng: number };
 type Props = {
   galleries: Gallery[];
+  /** 맛집·카페 (지도 화면에서만) */
+  foods?: FoodSpot[];
+  /** 처음에 맞출 범위. 없으면 galleries */
+  bounds?: Pos[];
   center?: [number, number];
   zoom?: number;
   selectedId?: string;
@@ -25,13 +32,19 @@ type Props = {
   fit?: boolean;
 };
 
-export function GalleryMap({ galleries, center, zoom = 13, selectedId, user, className = "h-80", fit = true }: Props) {
+export function GalleryMap({ galleries, foods, bounds, center, zoom = 13, selectedId, user, className = "h-80", fit = true }: Props) {
   const [active, setActive] = useState<Gallery | null>(
     selectedId ? (galleries.find((g) => g.id === selectedId) ?? null) : null,
   );
+  const [food, setFood] = useState<FoodSpot | null>(null);
   const visits = useVisits();
   const today = useSeoulToday();
   const [hoverId, setHoverId] = useState<string | null>(null);
+
+  // 목록에서 빠지면(필터) 카드도 닫음
+  const openFood = food && foods?.some((f) => f.id === food.id) ? food : null;
+  const openGallery = active && !openFood && (!foods || galleries.some((g) => g.id === active.id)) ? active : null;
+  const points = bounds ?? galleries;
 
   if (!KEY) return <NoKey className={className} />;
 
@@ -49,15 +62,18 @@ export function GalleryMap({ galleries, center, zoom = 13, selectedId, user, cla
           className="h-full w-full"
         >
           <ThemedStyle />
-          {fit && galleries.length > 1 && <FitBounds galleries={galleries} user={user} />}
+          {fit && points.length > 1 && <FitBounds points={points} user={user} />}
           {galleries.map((g) => {
-            const on = active?.id === g.id || selectedId === g.id;
+            const on = openGallery?.id === g.id || selectedId === g.id;
             const left = closingIn(g.id, today);
             return (
               <HtmlMarker
                 key={g.id}
                 position={{ lat: g.lat, lng: g.lng }}
-                onClick={() => setActive(g)}
+                onClick={() => {
+                  setActive(g);
+                  setFood(null);
+                }}
                 onMouseEnter={() => setHoverId(g.id)}
                 onMouseLeave={() => setHoverId((h) => (h === g.id ? null : h))}
                 zIndex={hoverId === g.id ? 30 : on ? 10 : left !== null ? 4 : visits[g.id] ? 3 : 1}
@@ -74,6 +90,23 @@ export function GalleryMap({ galleries, center, zoom = 13, selectedId, user, cla
               </HtmlMarker>
             );
           })}
+          {foods?.map((f) => (
+            <HtmlMarker
+              key={f.id}
+              position={f}
+              onClick={() => setFood(f)}
+              onMouseEnter={() => setHoverId(f.id)}
+              onMouseLeave={() => setHoverId((h) => (h === f.id ? null : h))}
+              zIndex={hoverId === f.id ? 30 : openFood?.id === f.id ? 10 : 2}
+            >
+              <span className="gm-pin" data-active={openFood?.id === f.id}>
+                <FoodMark kind={f.kind} on={openFood?.id === f.id} />
+                <span className="gm-tip rounded-lg bg-player px-2.5 py-1 text-xs font-semibold text-white shadow-card">
+                  {f.name} <span className="opacity-70">· {f.type}</span>
+                </span>
+              </span>
+            </HtmlMarker>
+          ))}
           {user && (
             <HtmlMarker position={user} zIndex={20}>
               <span className="block size-4 rounded-full border-[3px] border-surface bg-ink shadow-[0_0_0_6px_rgb(0_0_0/0.12)]" />
@@ -89,24 +122,25 @@ export function GalleryMap({ galleries, center, zoom = 13, selectedId, user, cla
         <span className="flex items-center gap-1"><span className="block size-2.5 rounded-full border-2 border-[var(--urgent)]" /> 마감 임박</span>
       </div>
 
-      {active && (
+      {openFood && <FoodCard f={openFood} onClose={() => setFood(null)} />}
+      {openGallery && (
         <div className="absolute inset-x-2 bottom-2 flex items-center gap-2 rounded-xl bg-surface p-3 shadow-card">
-          <Link href={`/gallery/${active.id}`} className="min-w-0 flex-1">
-            <p className="truncate font-bold">{active.name}</p>
-            <p className="truncate text-xs text-ink-3">{active.address}</p>
+          <Link href={`/gallery/${openGallery.id}`} className="min-w-0 flex-1">
+            <p className="truncate font-bold">{openGallery.name}</p>
+            <p className="truncate text-xs text-ink-3">{openGallery.address}</p>
           </Link>
           {/* 방문 인증 */}
           <button
-            onClick={() => step(active.id)}
-            aria-pressed={Boolean(visits[active.id])}
-            aria-label={visits[active.id] ? `${active.name} 방문 표시 지우기` : `${active.name} 다녀왔어요`}
+            onClick={() => step(openGallery.id)}
+            aria-pressed={Boolean(visits[openGallery.id])}
+            aria-label={visits[openGallery.id] ? `${openGallery.name} 방문 표시 지우기` : `${openGallery.name} 다녀왔어요`}
             className={`flex shrink-0 items-center gap-1 rounded-full px-3 py-2 text-xs font-bold transition-transform active:scale-90 ${
-              visits[active.id] ? "bg-accent-soft text-accent ring-1 ring-accent" : "bg-accent text-on-accent"
+              visits[openGallery.id] ? "bg-accent-soft text-accent ring-1 ring-accent" : "bg-accent text-on-accent"
             }`}
           >
-            <Footprints size={16} /> {visits[active.id] ? "다녀옴" : "가 봤어요"}
+            <Footprints size={16} /> {visits[openGallery.id] ? "다녀옴" : "가 봤어요"}
           </button>
-          <a href={mapsSearchUrl(active)} target="_blank" rel="noreferrer" aria-label="Google 지도에서 열기" className="p-1 text-ink-3">
+          <a href={mapsSearchUrl(openGallery)} target="_blank" rel="noreferrer" aria-label="Google 지도에서 열기" className="p-1 text-ink-3">
             <ExternalLink size={18} />
           </a>
           <button onClick={() => setActive(null)} aria-label="닫기" className="p-1 text-ink-3">
@@ -123,15 +157,51 @@ export function GalleryMap({ galleries, center, zoom = 13, selectedId, user, cla
   );
 }
 
-function FitBounds({ galleries, user }: { galleries: Gallery[]; user?: { lat: number; lng: number } | null }) {
+/** 갤러리의 동그란 점과 구분되게 네모난 핀 */
+export function FoodMark({ kind, on = false }: { kind: FoodSpot["kind"]; on?: boolean }) {
+  const Icon = kind === "cafe" ? Coffee : Utensils;
+  return (
+    <span className={`grid place-items-center rounded-md border border-white text-white shadow-md ${kind === "cafe" ? "bg-[#6b4a2f]" : "bg-[#9a3b4f]"} ${on ? "size-7" : "size-5"}`}>
+      <Icon size={on ? 16 : 12} strokeWidth={2.4} />
+    </span>
+  );
+}
+
+function FoodCard({ f, onClose }: { f: FoodSpot; onClose: () => void }) {
+  const saved = Boolean(useSavedFood()[f.id]);
+  return (
+    <div className="absolute inset-x-2 bottom-2 flex items-center gap-1 rounded-xl bg-surface p-2.5 shadow-card">
+      <Link href={`/food#${f.id}`} className="flex min-w-0 flex-1 items-center gap-3">
+        {/* eslint-disable-next-line @next/next/no-img-element -- 이미 알맞은 크기로 줄여 둔 사진 */}
+        <img key={f.id} src={f.photos[0][0]} alt="" className="size-16 shrink-0 rounded-lg bg-line object-cover" />
+        <span className="min-w-0">
+          <span className="block truncate font-bold">{f.name}</span>
+          <span className="block truncate text-xs text-ink-3">{f.type} · {f.address}</span>
+          <span className="mt-0.5 line-clamp-2 break-keep text-xs leading-snug text-ink-2">{f.pitch}</span>
+        </span>
+      </Link>
+      <button onClick={() => toggleSavedFood(f.id)} aria-pressed={saved} aria-label={`${f.name} 저장`} className={`grid size-9 shrink-0 place-items-center ${saved ? "text-accent" : "text-ink-3"}`}>
+        <Bookmark size={20} fill={saved ? "currentColor" : "none"} />
+      </button>
+      <a href={foodMapUrl(f)} target="_blank" rel="noreferrer" aria-label={`${f.name} 네이버 지도에서 열기`} className="grid size-9 shrink-0 place-items-center text-ink-3">
+        <ExternalLink size={18} />
+      </a>
+      <button onClick={onClose} aria-label="닫기" className="grid size-9 shrink-0 place-items-center text-ink-3">
+        <X size={18} />
+      </button>
+    </div>
+  );
+}
+
+function FitBounds({ points, user }: { points: Pos[]; user?: Pos | null }) {
   const map = useMap();
   useEffect(() => {
     if (!map || typeof google === "undefined") return;
     const b = new google.maps.LatLngBounds();
-    galleries.forEach((g) => b.extend({ lat: g.lat, lng: g.lng }));
+    points.forEach((p) => b.extend({ lat: p.lat, lng: p.lng }));
     if (user) b.extend(user);
     map.fitBounds(b, 40);
-  }, [map, galleries, user]);
+  }, [map, points, user]);
   return null;
 }
 
