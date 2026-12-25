@@ -44,3 +44,8 @@ scripts/out/
 # python
 /.venv/
 __pycache__/
+
+# 맛집·카페 원본 (회원 정보가 든 엑셀과 큰 사진. 저장소에 올리지 않음)
+scripts/raw/seoul_cafe_restaurant_nearbymuseum/
+scripts/food_review.json
+public/food-edit/.params.json

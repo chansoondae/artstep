@@ -1,0 +1,8119 @@
+[
+ {
+  "id": "f-7e5685d5",
+  "kind": "food",
+  "name": "오우치",
+  "type": "양고기",
+  "zone": "gangnam",
+  "address": "서초구 효령로 266 태원빌딩 1층",
+  "pitch": "양고기 안 좋아하던 분도 편견이 깨졌대요! 노른자 올려 먹는 테마고밥은 꼭 같이 주문하세요 ❤️",
+  "photos": [
+   [
+    "/food-edit/122790_04.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/122790_06.webp",
+    900,
+    1189
+   ],
+   [
+    "/food-edit/122790_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/122790_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "가브링",
+    "avatar": "/food/p-4d8e36a4.webp",
+    "text": "좋아하지 않던 양고기를 또 먹고싶게 만든 오우치의 양고기 였답니다 😀",
+    "date": "2026-12-23",
+    "url": "https://cafe.naver.com/amateurmagician/122790"
+   }
+  ]
+ },
+ {
+  "id": "f-224abe40",
+  "kind": "food",
+  "name": "우하나 종각역점",
+  "type": "한우 오마카세",
+  "zone": "insadong",
+  "address": "종로구 종로 33 타워1 2층 203호",
+  "pitch": "한우랑 해산물이 골고루 나오는 한식 오마카세예요. 드라이아이스 연출까지 보는 재미가 있어요!",
+  "photos": [
+   [
+    "/food-edit/122742_08.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/122742_03.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/122742_10.webp",
+    900,
+    675
+   ],
+   [
+    "/food/122742_14.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "나달리",
+    "avatar": "/food/p-e7347521.webp",
+    "text": "육류랑 해산물 골고루 나와서 좋아요 … 이런 연출을 실물로 볼줄이야...",
+    "date": "2026-12-23",
+    "url": "https://cafe.naver.com/amateurmagician/122742"
+   }
+  ]
+ },
+ {
+  "id": "f-12bcc442",
+  "kind": "food",
+  "name": "콩두50",
+  "type": "한식 코스",
+  "zone": "yeouido",
+  "address": "영등포구 여의대로 24 FKI타워 50층",
+  "pitch": "여의도 50층 뷰가 정말 멋져요. 부드러운 장갈비가 시그니처라 기념일이나 상견례에 추천!",
+  "photos": [
+   [
+    "/food/113707_08.webp",
+    900,
+    416
+   ],
+   [
+    "/food-edit/113707_06.webp",
+    900,
+    990
+   ],
+   [
+    "/food-edit/113707_09.webp",
+    900,
+    961
+   ],
+   [
+    "/food-edit/113707_12.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/122751_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "worldart",
+    "avatar": "/food/p-82211b20.webp",
+    "text": "시그니처 메뉴인 숯불갈비를 먹었는데 플레이팅과 맛은 정성을 들였더라구요~",
+    "date": "2026-12-23",
+    "url": "https://cafe.naver.com/amateurmagician/122751"
+   },
+   {
+    "by": "조은아이",
+    "avatar": "/food/p-93f9c985.webp",
+    "text": "시그니처 메뉴인 장갈비는 정말 부드럽고 맛있어요.",
+    "date": "2026-10-15",
+    "url": "https://cafe.naver.com/amateurmagician/113707"
+   }
+  ]
+ },
+ {
+  "id": "f-535f180b",
+  "kind": "cafe",
+  "name": "PAUL 광화문",
+  "type": "브런치·베이커리",
+  "zone": "seochon",
+  "address": "광화문 D타워 3층",
+  "pitch": "커피가 사발만 하게 나와요 ☕ 잠봉수란 크루아상으로 브런치 어때요? 점심시간 전에 가는 게 편해요.",
+  "photos": [
+   [
+    "/food/122739_13.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/122739_20.webp",
+    900,
+    675
+   ],
+   [
+    "/food/122739_18.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/122739_15.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "건빵",
+    "avatar": "/food/p-4d75d5db.webp",
+    "text": "4명이서 고루 먹어볼수 있는 브런치 모임으로 한번 가볼만하다고 생각됐어요.",
+    "date": "2026-12-23",
+    "url": "https://cafe.naver.com/amateurmagician/122739"
+   }
+  ]
+ },
+ {
+  "id": "f-d720c4b4",
+  "kind": "food",
+  "name": "장지녕간장게장 한남동본점",
+  "type": "간장게장",
+  "zone": "hannam",
+  "address": "용산구 독서당로 46 한남아이파크 지하1층",
+  "pitch": "짜지도 비리지도 않은 진짜 밥도둑이에요 🦀 셀프바에서 전복죽이랑 미역국도 마음껏!",
+  "photos": [
+   [
+    "/food/122647_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/122647_14.webp",
+    900,
+    634
+   ],
+   [
+    "/food-edit/122647_08.webp",
+    900,
+    785
+   ],
+   [
+    "/food/122647_02.webp",
+    900,
+    891
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "토이와",
+    "avatar": "/food/p-57915224.webp",
+    "text": "결론부터 짠맛,비린맛 없고 살도 부드럽고 … 챙겨주시는 센스 좋아요.",
+    "date": "2026-12-22",
+    "url": "https://cafe.naver.com/amateurmagician/122647"
+   }
+  ]
+ },
+ {
+  "id": "f-d12eb9a7",
+  "kind": "food",
+  "name": "팀호완 삼성점",
+  "type": "딤섬",
+  "zone": "gangnam",
+  "address": "강남구 봉은사로86길 30 1층",
+  "pitch": "딤섬, 탕수육, 볶음밥 모두 최고였대요. 점심엔 금방 차니까 12시 전에 도착하세요!",
+  "photos": [
+   [
+    "/food/122529_02.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/122529_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/122529_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/122529_04.webp",
+    900,
+    628
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "단비",
+    "avatar": "/food/p-32f3dee4.webp",
+    "text": "오이 넘 맛있었고요, 딤섬, 탕숙육, 볶음밥 모두모두 최고였어요 ^^ … 사진 보니 또 먹고싶네요^^",
+    "date": "2026-12-21",
+    "url": "https://cafe.naver.com/amateurmagician/122529"
+   }
+  ]
+ },
+ {
+  "id": "f-6cc3c162",
+  "kind": "food",
+  "name": "원조정할머니기름떡볶이",
+  "type": "기름떡볶이",
+  "zone": "seochon",
+  "address": "종로구 자하문로15길 18",
+  "pitch": "통인시장 명물! 얇고 야들야들한 밀떡에 단맛 없이 짭짤해서 자꾸 손이 가요.",
+  "photos": [
+   [
+    "/food/122482_08.webp",
+    466,
+    621
+   ],
+   [
+    "/food/122482_07.webp",
+    466,
+    621
+   ],
+   [
+    "/food-edit/122482_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/122482_03.webp",
+    466,
+    621
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "파랑새홍",
+    "avatar": "/food/p-28ebb6a6.webp",
+    "text": "이것도 진짜 별미에요. 혼자 각각 1인분씩도 충분히 먹겠습니다.",
+    "date": "2026-12-20",
+    "url": "https://cafe.naver.com/amateurmagician/122482"
+   }
+  ]
+ },
+ {
+  "id": "f-fcaf9c0b",
+  "kind": "food",
+  "name": "란주칼면",
+  "type": "도삭면",
+  "zone": "insadong",
+  "address": "중구 소공로 64 1층 란주칼면",
+  "pitch": "재료 안 아끼는 푸짐한 도삭면집이에요. 줄은 긴데 회전이 빨라요. 추운 날은 단단히 입고 가세요!",
+  "photos": [
+   [
+    "/food-edit/122477_07.webp",
+    640,
+    640
+   ],
+   [
+    "/food-edit/113116_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/122477_05.webp",
+    640,
+    640
+   ],
+   [
+    "/food/122477_06.webp",
+    640,
+    640
+   ],
+   [
+    "/food/113116_02.webp",
+    900,
+    1097
+   ],
+   [
+    "/food/113116_04.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/113116_01.webp",
+    900,
+    1179
+   ],
+   [
+    "/food/122477_02.webp",
+    640,
+    360
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "카로",
+    "avatar": "/food/p-7895d99c.webp",
+    "text": "나눠 먹은 위의 세 메뉴 다 맛있었어요. … 이집 도삭면은 길고 도톰하며 조금 질긴 듯 쫄깃해요.",
+    "date": "2026-12-20",
+    "url": "https://cafe.naver.com/amateurmagician/122477"
+   },
+   {
+    "by": "신나게",
+    "avatar": "/food/p-8eb41727.webp",
+    "text": "명동 도삭면 맛집",
+    "date": "2026-10-11",
+    "url": "https://cafe.naver.com/amateurmagician/113116"
+   }
+  ]
+ },
+ {
+  "id": "f-bb51499c",
+  "kind": "food",
+  "name": "고코 본점",
+  "type": "주먹밥",
+  "zone": "seochon",
+  "address": "종로구 사직로8길 34 1층 144호",
+  "pitch": "혼밥하기 좋은 주먹밥집이에요 🍙 오래 다닌 단골이 거의 다 맛있다고 인정! 콩나물국도 살짝 맵싸해요.",
+  "photos": [
+   [
+    "/food-edit/122106_83.webp",
+    800,
+    1067
+   ],
+   [
+    "/food-edit/122106_82.webp",
+    800,
+    600
+   ],
+   [
+    "/food/122106_81.webp",
+    800,
+    600
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "아테나",
+    "avatar": "/food/p-5afd9946.webp",
+    "text": "주먹밥(오니기리) 🍙맛집입니다. 혼밥하기도 좋고 친구와 가볍게 먹으려고 할때 가도 괜찮아요.",
+    "date": "2026-12-17",
+    "url": "https://cafe.naver.com/amateurmagician/122106"
+   }
+  ]
+ },
+ {
+  "id": "f-265a9fe3",
+  "kind": "food",
+  "name": "페어링룸",
+  "type": "퓨전 양식",
+  "zone": "cheongdam",
+  "address": "강남구 도산대로81길 14 1층",
+  "pitch": "음식이 하나하나 다 맛있고 커피 리필도 돼요. 간판이 잘 안 보이니 입구 잘 찾아보세요!",
+  "photos": [
+   [
+    "/food-edit/121857_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/121857_08.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/121857_07.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/121857_09.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "단비",
+    "avatar": "/food/p-32f3dee4.webp",
+    "text": "음식이 하나하나 다 맛있고 직원들이 친절해서 좋았어요. … 친한 사람들과 수다떨기 좋은 장소로 추천입니다.",
+    "date": "2026-12-15",
+    "url": "https://cafe.naver.com/amateurmagician/121857"
+   }
+  ]
+ },
+ {
+  "id": "f-854f7bd8",
+  "kind": "food",
+  "name": "만목",
+  "type": "장어구이",
+  "zone": "gangnam",
+  "address": "강남구 선릉로82길 9 1층",
+  "pitch": "오동통한 장어를 소금이랑 양념으로 골고루! 장어 좋아하는 분 모시고 가기 좋아요.",
+  "photos": [
+   [
+    "/food-edit/121825_07.webp",
+    900,
+    480
+   ],
+   [
+    "/food-edit/121825_06.webp",
+    900,
+    675
+   ],
+   [
+    "/food/121825_04.webp",
+    900,
+    650
+   ],
+   [
+    "/food-edit/121825_01.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "이플해",
+    "avatar": "/food/p-4bd5b8da.webp",
+    "text": "오동통하게 아주 맛있었어요.",
+    "date": "2026-12-15",
+    "url": "https://cafe.naver.com/amateurmagician/121825"
+   }
+  ]
+ },
+ {
+  "id": "f-29552c2e",
+  "kind": "food",
+  "name": "피에프창 코엑스몰점",
+  "type": "미국식 중식",
+  "zone": "gangnam",
+  "address": "강남구 영동대로 513 코엑스몰 지하1층",
+  "pitch": "볶은 닭고기를 양상추에 싸 먹는 치킨 레터스랩이 원픽이에요. 양상추는 리필도 돼요!",
+  "photos": [
+   [
+    "/food-edit/121677_07.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/121677_09.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/121677_05.webp",
+    900,
+    675
+   ],
+   [
+    "/food/121677_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "푸나무",
+    "avatar": "/food/p-c6794c08.webp",
+    "text": "이국적이면서도 세련된 분위기였고 음식도 다 맛났어요.",
+    "date": "2026-12-14",
+    "url": "https://cafe.naver.com/amateurmagician/121677"
+   }
+  ]
+ },
+ {
+  "id": "f-d11c02ca",
+  "kind": "cafe",
+  "name": "피트",
+  "type": "케이크",
+  "zone": "seochon",
+  "address": "종로구 사직로8길 24 상가 108호",
+  "pitch": "스웨덴 프린세스 케이크를 서촌에서 먹을 수 있어요 👑 생일엔 홀케이크 주문도 가능해요!",
+  "photos": [
+   [
+    "/food/121663_03.webp",
+    900,
+    1125
+   ],
+   [
+    "/food/121663_09.webp",
+    900,
+    506
+   ],
+   [
+    "/food/121663_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "라면",
+    "avatar": "/food/p-6377d6bc.webp",
+    "text": "스웨덴에서 먹었던 맛이랑은 살짝 다르지만 케이크는 케이크대로 맛있어요!",
+    "date": "2026-12-14",
+    "url": "https://cafe.naver.com/amateurmagician/121663"
+   }
+  ]
+ },
+ {
+  "id": "f-7c3c713e",
+  "kind": "food",
+  "name": "나오리장작구이 서초점",
+  "type": "오리·차돌구이",
+  "zone": "gangnam",
+  "address": "서초구 남부순환로 2385 2층",
+  "pitch": "예당 건너편에서 배 두드리며 나오는 집이에요. 셀프바에 라면, 아이스크림까지! 혼밥은 안 돼요.",
+  "photos": [
+   [
+    "/food-edit/121635_09.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/121635_14.webp",
+    466,
+    621
+   ],
+   [
+    "/food/121635_08.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/121635_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "파랑새홍",
+    "avatar": "/food/p-28ebb6a6.webp",
+    "text": "부추 무침이 정말 맛있었어요. … 여긴 나중에 또 와야겠어요.",
+    "date": "2026-12-14",
+    "url": "https://cafe.naver.com/amateurmagician/121635"
+   }
+  ]
+ },
+ {
+  "id": "f-f4ff9d3c",
+  "kind": "food",
+  "name": "솔솥 시청역점",
+  "type": "솥밥",
+  "zone": "seochon",
+  "address": "시청역, 진주회관 옆 건물",
+  "pitch": "스테이크솥밥이랑 도미관자솥밥이 인기예요. 전복솥밥은 담백해요! 일행이 다 와야 들어갈 수 있어요.",
+  "photos": [
+   [
+    "/food-edit/121741_01.webp",
+    900,
+    946
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "좋은날들",
+    "avatar": "/food/p-7d8bb6a0.webp",
+    "text": "전복솥밥은 깔끔하니 담백해서 좋았어요. 스테이크솥밥도 푸짐해보이고 맛있다고 하네요.",
+    "date": "2026-12-14",
+    "url": "https://cafe.naver.com/amateurmagician/121741"
+   }
+  ]
+ },
+ {
+  "id": "f-5489c50a",
+  "kind": "food",
+  "name": "세검정돈까스",
+  "type": "돈가스",
+  "zone": "pyeongchang",
+  "address": "서울미술관 건너편 2층",
+  "pitch": "석파정에서 횡단보도만 건너면 돼요! 옛날식 두툼한 돈가스에 그림이랑 책도 있어서 쉬어가기 좋아요.",
+  "photos": [
+   [
+    "/food/121475_01.webp",
+    900,
+    416
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "jindalrae",
+    "avatar": "/food/p-290e6591.webp",
+    "text": "벽면에 몇 점의 그림도 걸려있고 도서도 많이 비치되어 있어서 석파정 관람전후 담소 나누기 좋은 곳이네요.",
+    "date": "2026-12-12",
+    "url": "https://cafe.naver.com/amateurmagician/121475"
+   }
+  ]
+ },
+ {
+  "id": "f-bb973d52",
+  "kind": "food",
+  "name": "마노디셰프 삼성점",
+  "type": "이탈리안",
+  "zone": "gangnam",
+  "address": "강남구 테헤란로87길 21 동성빌딩 B1층",
+  "pitch": "화덕피자 도우가 특히 맛있대요 🍕 매장이 넓고 룸도 있어서 모임 장소로 좋아요!",
+  "photos": [
+   [
+    "/food-edit/121258_09.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/121258_08.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/121258_11.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/121258_01.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "가브링",
+    "avatar": "/food/p-4d8e36a4.webp",
+    "text": "너무 많이 시킨거 아니냐고 하더니만 그릇을 깨끗이 비웠지요~ … 피자는 화덕 피자로 도우가 특히 맛있었어요",
+    "date": "2026-12-10",
+    "url": "https://cafe.naver.com/amateurmagician/121258"
+   }
+  ]
+ },
+ {
+  "id": "f-f45f42e3",
+  "kind": "food",
+  "name": "정돈 프리미엄",
+  "type": "돈카츠",
+  "zone": "yeouido",
+  "address": "더현대 서울 6층",
+  "pitch": "돈카츠도 바삭촉촉한데 새우튀김이 놀랍도록 맛있대요. 더현대에서 전시 보고 바로 가세요!",
+  "photos": [
+   [
+    "/food-edit/121224_02.webp",
+    900,
+    675
+   ],
+   [
+    "/food/121224_03.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/121224_04.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "별시",
+    "avatar": "/food/p-b6e70abc.webp",
+    "text": "다 맛있지만, 특히 새우 튀김이 놀랍도록 맛있어요. … 겉은 바삭하고 속은 촉촉한 돈카츠의 매력을 제대로 느낄 수 있었던 한 끼!",
+    "date": "2026-12-10",
+    "url": "https://cafe.naver.com/amateurmagician/121224"
+   }
+  ]
+ },
+ {
+  "id": "f-3ca5dbd6",
+  "kind": "food",
+  "name": "사마르칸트시티",
+  "type": "우즈베키스탄 음식",
+  "zone": "insadong",
+  "address": "중구 을지로42길 16 성산빌딩 2층",
+  "pitch": "이국적인 분위기 제대로예요. 처음이면 새콤한 당근김치랑 잔치국수 느낌의 국시부터 도전해보세요!",
+  "photos": [
+   [
+    "/food/121181_19.webp",
+    900,
+    629
+   ],
+   [
+    "/food/121181_18.webp",
+    900,
+    586
+   ],
+   [
+    "/food/121181_13.webp",
+    900,
+    758
+   ],
+   [
+    "/food-edit/121181_01.webp",
+    900,
+    507
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "민 아트럽",
+    "avatar": "/food/p-20d41970.webp",
+    "text": "소금·큐민 간이 은근히 배어 있어 소스 없이도 양고기 특유의 냄새도 그다지 느껴지지 않아 맛있게 먹었어요",
+    "date": "2026-12-09",
+    "url": "https://cafe.naver.com/amateurmagician/121181"
+   }
+  ]
+ },
+ {
+  "id": "f-d51917c9",
+  "kind": "food",
+  "name": "호라파",
+  "type": "태국 음식",
+  "zone": "seochon",
+  "address": "종로구 자하문로 37-1 2층",
+  "pitch": "미쉐린 빕 구르망 받은 서촌 태국집이에요. 공간이 작아서 예약 필수! 가지튀김도 추천해요.",
+  "photos": [
+   [
+    "/food/101991_02.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/101991_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/101991_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/121010_21.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/121010_22.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/121010_18.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/121010_11.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "토이와",
+    "avatar": "/food/p-57915224.webp",
+    "text": "여럿이 다양하게 주문해서 맛 보며 맥주 필수로 어울리는 메뉴 좋아요.^^",
+    "date": "2026-12-08",
+    "url": "https://cafe.naver.com/amateurmagician/121010"
+   },
+   {
+    "by": "뮤제타",
+    "avatar": "/food/p-44152e75.webp",
+    "text": "태국 요리집입니다. 젊고 잘생긴 쉐프들이 음식도 잘 해요.",
+    "date": "2026-08-03",
+    "url": "https://cafe.naver.com/amateurmagician/101991"
+   }
+  ]
+ },
+ {
+  "id": "f-bfc0062e",
+  "kind": "cafe",
+  "name": "런던베이글뮤지엄 잠실",
+  "type": "베이글",
+  "zone": "songpa",
+  "address": "롯데월드몰",
+  "pitch": "운 좋으면 웨이팅 없이 쏙! 베이글에 머쉬룸 수프 조합 추천해요 🥯",
+  "photos": [
+   [
+    "/food-edit/119771_08.webp",
+    900,
+    675
+   ],
+   [
+    "/food/119771_11.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "berry",
+    "avatar": "/food/p-5076e333.webp",
+    "text": "크리스마스 느낌 물씬 느끼면서 그리웠던 머쉬룸슾을 먹고 행복함을 느껴봅니다",
+    "date": "2026-11-28",
+    "url": "https://cafe.naver.com/amateurmagician/119771"
+   }
+  ]
+ },
+ {
+  "id": "f-4be8f67b",
+  "kind": "food",
+  "name": "가양칼국수버섯매운탕",
+  "type": "버섯칼국수",
+  "zone": "yeouido",
+  "address": "영등포구 국제금융로 86 여의도롯데캐슬아이비 상가 지하1층 135호",
+  "pitch": "메뉴가 딱 하나인데 2012년부터 블루리본 받은 집이에요. 칼바람 뚫고 걸어갈 만하대요!",
+  "photos": [
+   [
+    "/food-edit/119327_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/119327_04.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/119327_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "둔탱이",
+    "avatar": "/food/p-fd0d0daa.webp",
+    "text": "360도 고무줄바지를 입고간 저를 칭찬 안할 수 없었어요. … 나중에 여의도 가면 또 가야겠다는 생각이 드네요.",
+    "date": "2026-11-24",
+    "url": "https://cafe.naver.com/amateurmagician/119327"
+   }
+  ]
+ },
+ {
+  "id": "f-b201a148",
+  "kind": "food",
+  "name": "수작나베 석촌호수직영점",
+  "type": "밀푀유나베",
+  "zone": "songpa",
+  "address": "송파구 석촌호수로 234 1층",
+  "pitch": "쌀쌀한 날엔 뜨끈한 나베죠! 우동에 죽까지 다 해서 2인 3만 2천 원이라 가성비도 좋아요.",
+  "photos": [
+   [
+    "/food-edit/119248_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/119248_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/119248_07.webp",
+    466,
+    621
+   ],
+   [
+    "/food-edit/119248_08.webp",
+    466,
+    621
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "파랑새홍",
+    "avatar": "/food/p-28ebb6a6.webp",
+    "text": "추워질 즈음 석촌호수, 잠실 가시면 수작나베에서 스키야키나 나베 추천합니다!",
+    "date": "2026-11-24",
+    "url": "https://cafe.naver.com/amateurmagician/119248"
+   }
+  ]
+ },
+ {
+  "id": "f-c2459afe",
+  "kind": "food",
+  "name": "무무돈까스",
+  "type": "돈가스",
+  "zone": "seochon",
+  "address": "종로구 새문안로 92 오피시아빌딩 지하1층",
+  "pitch": "혼자 가도 마음 편한 광화문 돈가스집이에요. 양이 많으니 느끼할까 걱정되면 카레돈까스로!",
+  "photos": [
+   [
+    "/food/119025_09.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/119025_10.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/119025_12.webp",
+    466,
+    621
+   ],
+   [
+    "/food/119025_01.webp",
+    466,
+    621
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "파랑새홍",
+    "avatar": "/food/p-28ebb6a6.webp",
+    "text": "돈까스도 아주 바삭하고 부드럽습니다. … 밖은 추위가 매서웠는데 친절함에 따수웠던 돈까스 집입니다.",
+    "date": "2026-11-22",
+    "url": "https://cafe.naver.com/amateurmagician/119025"
+   }
+  ]
+ },
+ {
+  "id": "f-5097b6c4",
+  "kind": "food",
+  "name": "그릴도하 한남점",
+  "type": "중동·그릴",
+  "zone": "hannam",
+  "address": "용산구 이태원로55가길 35 1층 입구",
+  "pitch": "리움에서 걸어서 4분! 색색의 후무스에 빵 찍어 먹고 숯불 양갈비까지 드셔보세요.",
+  "photos": [
+   [
+    "/food-edit/118797_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/118797_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/118797_02.webp",
+    900,
+    403
+   ],
+   [
+    "/food-edit/118797_05.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "제씨킴",
+    "avatar": "/food/p-d248e4cb.webp",
+    "text": "샥슈카 (부드러운 계란과 토마토 조합이 아주 좋습니다. )",
+    "date": "2026-11-20",
+    "url": "https://cafe.naver.com/amateurmagician/118797"
+   }
+  ]
+ },
+ {
+  "id": "f-bd47f332",
+  "kind": "cafe",
+  "name": "고디바 광화문점",
+  "type": "초콜릿 음료",
+  "zone": "seochon",
+  "address": "종로구 세종대로 159",
+  "pitch": "진한 다크 데카당스 한 잔이면 기분전환 끝 🍫 가격은 조금 있지만 가끔은 괜찮잖아요!",
+  "photos": [
+   [
+    "/food/118520_02.webp",
+    720,
+    960
+   ],
+   [
+    "/food-edit/118520_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "별떨어진당",
+    "avatar": "/food/p-d587014f.webp",
+    "text": "조금 가격 있지만 광화문 오시면, 기분전환겸 한잔은 마셔도 괜찮을 것 같아요. 요긴 추천 드립니다~~ ㅎㅎ",
+    "date": "2026-11-18",
+    "url": "https://cafe.naver.com/amateurmagician/118520"
+   }
+  ]
+ },
+ {
+  "id": "f-bc578fd1",
+  "kind": "food",
+  "name": "덕후선생 광화문디타워점",
+  "type": "중식 코스",
+  "zone": "seochon",
+  "address": "종로구 종로3길 17 D타워 4층",
+  "pitch": "점심시간에 사람이 엄청 몰리니 예약하고 가세요. 가격대는 있지만 코스로 잘 먹었다는 후기예요.",
+  "photos": [
+   [
+    "/food/118518_04.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/118518_01.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/118518_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/118518_02.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "별떨어진당",
+    "avatar": "/food/p-d587014f.webp",
+    "text": "비싼 느낌이 있었지만, 잘 먹었습니다! ㅎㅎ",
+    "date": "2026-11-18",
+    "url": "https://cafe.naver.com/amateurmagician/118518"
+   }
+  ]
+ },
+ {
+  "id": "f-2b658f9e",
+  "kind": "food",
+  "name": "청담해정",
+  "type": "국밥·해장국",
+  "zone": "cheongdam",
+  "address": "강남구 압구정로79길 20 1층, 2층",
+  "pitch": "청담 갤러리 투어엔 든든한 양곰탕! 간이 안 돼서 나오니까 소금, 후추로 취향껏 맞춰 드세요.",
+  "photos": [
+   [
+    "/food/117830_04.webp",
+    900,
+    1948
+   ],
+   [
+    "/food-edit/117830_05.webp",
+    900,
+    1948
+   ],
+   [
+    "/food-edit/92071_05.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/92071_09.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/117830_01.webp",
+    900,
+    1948
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "들어간 양도 야들야들하고 고기도 좋았어요.",
+    "date": "2026-11-13",
+    "url": "https://cafe.naver.com/amateurmagician/117830"
+   },
+   {
+    "by": "단비",
+    "avatar": "/food/p-32f3dee4.webp",
+    "text": "양곰탕이 제일 맛있다고 의견 일치!",
+    "date": "2026-05-10",
+    "url": "https://cafe.naver.com/amateurmagician/92071"
+   }
+  ]
+ },
+ {
+  "id": "f-ce9786b6",
+  "kind": "food",
+  "name": "난포 잠실",
+  "type": "퓨전 한식",
+  "zone": "songpa",
+  "address": "롯데월드몰 6층",
+  "pitch": "둘이 가면 메뉴 세 개는 기본이에요! 양이 많지 않아요. 아삭한 초석잠 장아찌도 별미래요.",
+  "photos": [
+   [
+    "/food/117841_03.webp",
+    900,
+    675
+   ],
+   [
+    "/food/117841_04.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/117841_05.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/117841_02.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "berry",
+    "avatar": "/food/p-5076e333.webp",
+    "text": "양이 많지 않아서 세개는 꼭 먹어야 합니다 … 건강하고 맛있는 맛 역시 난포에요",
+    "date": "2026-11-13",
+    "url": "https://cafe.naver.com/amateurmagician/117841"
+   }
+  ]
+ },
+ {
+  "id": "f-159a5a5a",
+  "kind": "cafe",
+  "name": "영천시장 꽈배기",
+  "type": "꽈배기",
+  "zone": "seochon",
+  "address": "영천시장",
+  "pitch": "네 개를 순삭했다는 욕망의 꽈배기예요 🥨 시장 구경하다 하나씩 들고 걸어보세요!",
+  "photos": [
+   [
+    "/food-edit/117748_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/117748_02.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "더블린",
+    "avatar": "/food/p-a435a0e2.webp",
+    "text": "더 먹고 싶게 만드는 이 단순한,욕망의 꽈배기. … 살 빼야하는데..",
+    "date": "2026-11-13",
+    "url": "https://cafe.naver.com/amateurmagician/117748"
+   }
+  ]
+ },
+ {
+  "id": "f-cf0fcc33",
+  "kind": "food",
+  "name": "고우가 광화문점",
+  "type": "한우 코스",
+  "zone": "seochon",
+  "address": "중구 세종대로 136 광화문역 SFC몰 지하2층 205호 고우가 광화문점",
+  "pitch": "모든 손님이 룸에서 식사해서 조용해요. 덕수궁이나 광화문 전시 보고 걸어가기도 좋아요!",
+  "photos": [
+   [
+    "/food-edit/117367_11.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/117367_08.webp",
+    900,
+    675
+   ],
+   [
+    "/food/117367_06.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/117367_10.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "미니",
+    "avatar": "/food/p-c75ace8a.webp",
+    "text": "채끝살도 육질이 부드럽고 고소해서 맛있어요 … 유자 샤베트로 입가심해주면 깔끔하게 식사가 마무리됩니다",
+    "date": "2026-11-10",
+    "url": "https://cafe.naver.com/amateurmagician/117367"
+   }
+  ]
+ },
+ {
+  "id": "f-6c9bdfdc",
+  "kind": "food",
+  "name": "환치",
+  "type": "조지아 음식",
+  "zone": "insadong",
+  "address": "중구 을지로44길 31",
+  "pitch": "계란 톡 터뜨려 먹는 치즈빵 하차푸리에 육즙 가득 만두까지! DDP 보고 조지아로 떠나보세요.",
+  "photos": [
+   [
+    "/food/117390_01.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/117390_07.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/117390_06.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/117390_05.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "롤리팝",
+    "avatar": "/food/p-b3b2c0c3.webp",
+    "text": "육즙이 있으니 거꾸로 잡아서 드세요 … 환치는 샤슬릭을 접시에 담고 또띠아로 덮어서 나와요",
+    "date": "2026-11-10",
+    "url": "https://cafe.naver.com/amateurmagician/117390"
+   }
+  ]
+ },
+ {
+  "id": "f-ea1643df",
+  "kind": "food",
+  "name": "치폴라로쏘 삼성본점",
+  "type": "이탈리안",
+  "zone": "gangnam",
+  "address": "강남구 영동대로114길 5 이브자리 B1층",
+  "pitch": "16명까지 들어가는 큰 방이 있어서 모임에 좋아요. 4인 런치세트면 스테이크까지 골고루 나와요!",
+  "photos": [
+   [
+    "/food-edit/117136_12.webp",
+    900,
+    675
+   ],
+   [
+    "/food/117136_06.webp",
+    900,
+    675
+   ],
+   [
+    "/food/117136_08.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/117136_09.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "단비",
+    "avatar": "/food/p-32f3dee4.webp",
+    "text": "오래된 이탈리안 식당이라 크게 기대 안 했는데 음식이 하나하나 다 맛있더라고요. … 특히 모임하기 좋은것 같아요.",
+    "date": "2026-11-08",
+    "url": "https://cafe.naver.com/amateurmagician/117136"
+   }
+  ]
+ },
+ {
+  "id": "f-e6e89c73",
+  "kind": "food",
+  "name": "땀땀 고메이494 한남점",
+  "type": "베트남 쌀국수",
+  "zone": "hannam",
+  "address": "용산구 한남대로 91 나인원한남 지하2층 고메이 494",
+  "pitch": "한남동 갤러리 돌다가 뜨끈한 국물 생각날 때 가보세요. 얼큰한 우삼겹 쌀국수 추천!",
+  "photos": [
+   [
+    "/food/116968_02.webp",
+    900,
+    1373
+   ],
+   [
+    "/food/116968_01.webp",
+    900,
+    416
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "국물이 엄청 은근한 맛이 있고 양도 정말 푸짐합니다.",
+    "date": "2026-11-07",
+    "url": "https://cafe.naver.com/amateurmagician/116968"
+   }
+  ]
+ },
+ {
+  "id": "f-c0e9f793",
+  "kind": "food",
+  "name": "봉이밥 삼청동점",
+  "type": "비빔밥",
+  "zone": "samcheong",
+  "address": "종로구 삼청로 100-1 봉이밥 삼청동점",
+  "pitch": "나물이 정갈한 찰보리비빔밥집이에요. 부드러운 코다리구이도 같이 시켜보세요! 1시 반에도 붐벼요.",
+  "photos": [
+   [
+    "/food/111597_09.webp",
+    900,
+    1148
+   ],
+   [
+    "/food-edit/111597_07.webp",
+    900,
+    612
+   ],
+   [
+    "/food-edit/116897_01.webp",
+    900,
+    1948
+   ],
+   [
+    "/food/116897_03.webp",
+    900,
+    1948
+   ],
+   [
+    "/food/116897_04.webp",
+    900,
+    1948
+   ],
+   [
+    "/food-edit/111597_06.webp",
+    900,
+    384
+   ],
+   [
+    "/food-edit/111597_08.webp",
+    900,
+    810
+   ],
+   [
+    "/food/116897_02.webp",
+    900,
+    1948
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "참기름과 고추장은 따로 마련되어 있어서 양껏 넣으면 되는데 참기름이 정말 고소했어요. 향이 확 진하게 올라오는 느낌?",
+    "date": "2026-11-06",
+    "url": "https://cafe.naver.com/amateurmagician/116897"
+   },
+   {
+    "by": "미리암",
+    "avatar": "/food/p-f066f08a.webp",
+    "text": "코다리구이 부드럽고 간이 딱 좋아서 정말 맛있어요. … 나물도 정갈하니 맛있어서 한그릇 뚝딱 비웠어요.",
+    "date": "2026-10-01",
+    "url": "https://cafe.naver.com/amateurmagician/111597"
+   }
+  ]
+ },
+ {
+  "id": "f-8b1b8848",
+  "kind": "food",
+  "name": "포카치아쿠치나",
+  "type": "포카치아 샌드위치",
+  "zone": "gangnam",
+  "address": "서초구 반포대로21길 51 1층",
+  "pitch": "무설탕 포카치아 샌드위치가 7,500원부터! 오전에 거의 다 팔리니 일찍 가세요 🥪",
+  "photos": [
+   [
+    "/food/116851_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/116851_05.webp",
+    900,
+    984
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "반루비",
+    "avatar": "/food/p-d7b81946.webp",
+    "text": "날씨 좋은 날에는 테이크아웃해서 피크닉하기에도 좋을 것 같아요! 건강한 맛집 발견해서 기분이 좋았습니다.😆",
+    "date": "2026-11-06",
+    "url": "https://cafe.naver.com/amateurmagician/116851"
+   }
+  ]
+ },
+ {
+  "id": "f-14517504",
+  "kind": "food",
+  "name": "디라이프스타일키친 광화문점",
+  "type": "양식",
+  "zone": "seochon",
+  "address": "중구 세종대로 136 서울파이낸스센터 지하1층 101호",
+  "pitch": "분위기 좋은 광화문 양식집이에요. 새우살 스테이크랑 파스타가 정말 맛있대요!",
+  "photos": [
+   [
+    "/food-edit/116757_20.webp",
+    488,
+    640
+   ],
+   [
+    "/food-edit/116757_17.webp",
+    512,
+    512
+   ],
+   [
+    "/food-edit/116757_14.webp",
+    900,
+    816
+   ],
+   [
+    "/food-edit/116757_02.webp",
+    900,
+    924
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "에이미",
+    "avatar": "/food/p-b38d705f.webp",
+    "text": "분위기며 맛이며 모두 만족 스러웠던 광화문 맛집 디라이프스타일키친 연말모임 또는 데이트 장소로 추천 드려요!!",
+    "date": "2026-11-05",
+    "url": "https://cafe.naver.com/amateurmagician/116757"
+   }
+  ]
+ },
+ {
+  "id": "f-bf39def8",
+  "kind": "food",
+  "name": "부촌육회 본점",
+  "type": "육회",
+  "zone": "insadong",
+  "address": "종로구 종로 200-12 1층 부촌육회",
+  "pitch": "육회비빔밥에 소고기뭇국까지 완벽! 본점 줄이 길면 별관으로 가보세요, 덜 기다려요.",
+  "photos": [
+   [
+    "/food/116669_01.webp",
+    900,
+    564
+   ],
+   [
+    "/food-edit/116669_02.webp",
+    900,
+    1188
+   ],
+   [
+    "/food/116669_04.webp",
+    900,
+    1124
+   ],
+   [
+    "/food-edit/116669_03.webp",
+    900,
+    1140
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "민 아트럽",
+    "avatar": "/food/p-20d41970.webp",
+    "text": "대기줄 긴 본점 피해 별관으로 왔더니 오래 기다리지 않고 좋네요",
+    "date": "2026-11-05",
+    "url": "https://cafe.naver.com/amateurmagician/116669"
+   }
+  ]
+ },
+ {
+  "id": "f-0f3c984d",
+  "kind": "food",
+  "name": "스미카츠 압구정 본점",
+  "type": "돈카츠",
+  "zone": "cheongdam",
+  "address": "강남구 선릉로157길 23-3 지상 1층 101호",
+  "pitch": "숯불 향이 은은한 숙성 등심카츠예요. 소스가 네 가지인데 들기름에 소금 조합이 최고래요!",
+  "photos": [
+   [
+    "/food-edit/116665_06.webp",
+    900,
+    1948
+   ],
+   [
+    "/food-edit/116665_05.webp",
+    900,
+    416
+   ],
+   [
+    "/food/116665_01.webp",
+    900,
+    1948
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "돼지고기이지만 정말 보드랍네요. 숯향을 써서 은은한 불향이나요.",
+    "date": "2026-11-05",
+    "url": "https://cafe.naver.com/amateurmagician/116665"
+   }
+  ]
+ },
+ {
+  "id": "f-321786f7",
+  "kind": "food",
+  "name": "카토",
+  "type": "브런치·양식",
+  "zone": "hannam",
+  "address": "용산구 한강대로7길 22-7 1층, 2층",
+  "pitch": "외관부터 취향저격인 용산 브런치집이에요. 1층이랑 2층 분위기가 달라서 자리 고르는 재미가 있어요!",
+  "photos": [
+   [
+    "/food-edit/116574_20.webp",
+    900,
+    1364
+   ],
+   [
+    "/food/116574_21.webp",
+    900,
+    618
+   ],
+   [
+    "/food/116574_22.webp",
+    900,
+    507
+   ],
+   [
+    "/food/116574_05.webp",
+    900,
+    1599
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "써니",
+    "avatar": "/food/p-4d568c7e.webp",
+    "text": "양은 적은편인데 깔끔하고 분위기 좋아서 기분좋게 식사했어요~ 직원분들이 모두 친절하세요~",
+    "date": "2026-11-04",
+    "url": "https://cafe.naver.com/amateurmagician/116574"
+   }
+  ]
+ },
+ {
+  "id": "f-4aa48724",
+  "kind": "food",
+  "name": "청기와타운 을지로점",
+  "type": "소갈비",
+  "zone": "insadong",
+  "address": "중구 을지로 54 1층 청기와타운 을지로점",
+  "pitch": "을지로입구역에서 나오면 바로예요! 고기도 좋은데 서비스가 거의 환상적이었대요 🥩",
+  "photos": [
+   [
+    "/food/116523_01.webp",
+    900,
+    1948
+   ],
+   [
+    "/food-edit/116523_02.webp",
+    900,
+    1948
+   ],
+   [
+    "/food-edit/116523_04.webp",
+    900,
+    1948
+   ],
+   [
+    "/food/116523_03.webp",
+    900,
+    1948
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "4인 기준으로 1.5인분 볶음밥 시켰는데 이게 또 감칠맛이 엄청났습니다!!!",
+    "date": "2026-11-04",
+    "url": "https://cafe.naver.com/amateurmagician/116523"
+   }
+  ]
+ },
+ {
+  "id": "f-8b76b669",
+  "kind": "food",
+  "name": "정선곤드레쌈밥",
+  "type": "곤드레밥",
+  "zone": "pyeongchang",
+  "address": "종로구 평창문화로 152 안성타워 1층",
+  "pitch": "평창동 어르신들도 드시러 오는 곤드레밥집이에요. 완~전 좋았다는 후기! 갤러리 투어 전에 들러보세요.",
+  "photos": [
+   [
+    "/food-edit/116474_03.webp",
+    900,
+    1948
+   ],
+   [
+    "/food-edit/116474_02.webp",
+    900,
+    416
+   ],
+   [
+    "/food-edit/116474_04.webp",
+    900,
+    1948
+   ],
+   [
+    "/food/116474_05.webp",
+    900,
+    1948
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "생각보다 푸짐해서 놀랐어요 … 국물도 엄청 진하고 맛있었습니다.",
+    "date": "2026-11-04",
+    "url": "https://cafe.naver.com/amateurmagician/116474"
+   }
+  ]
+ },
+ {
+  "id": "f-2b67646c",
+  "kind": "food",
+  "name": "샹샹 후난요리 롯데월드몰점",
+  "type": "중국 후난요리",
+  "zone": "songpa",
+  "address": "송파구 올림픽로 300 (롯데월드몰) 5층",
+  "pitch": "칼칼하고 시원한 황금쏸차이위가 인기예요. 생선살이 정말 부드럽대요. 넷이 가면 딱 좋아요!",
+  "photos": [
+   [
+    "/food/115973_02.webp",
+    900,
+    675
+   ],
+   [
+    "/food/115973_03.webp",
+    900,
+    675
+   ],
+   [
+    "/food/115973_04.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "반루비",
+    "avatar": "/food/p-d7b81946.webp",
+    "text": "칼칼하면서도 시원한 맛이에요. … 먹다 보니 감기 기운까지 달아나는 것 같은 기분이었습니다.",
+    "date": "2026-10-31",
+    "url": "https://cafe.naver.com/amateurmagician/115973"
+   }
+  ]
+ },
+ {
+  "id": "f-db9d5df5",
+  "kind": "food",
+  "name": "오드하우스",
+  "type": "양식·재즈",
+  "zone": "seochon",
+  "address": "중구 정동길 33 신아기념관 G층",
+  "pitch": "금토일 저녁엔 재즈 공연도 열려요 🎷 갈비 리조또, 고사리 파스타 먹으며 정동의 밤을 즐겨보세요.",
+  "photos": [
+   [
+    "/food-edit/115920_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/115920_02.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "반루비",
+    "avatar": "/food/p-d7b81946.webp",
+    "text": "40분 쯤 기다리고 홀에서 먹었어요. 음식만으로도 맛나게 잘 먹었습니다^^",
+    "date": "2026-10-31",
+    "url": "https://cafe.naver.com/amateurmagician/115920"
+   }
+  ]
+ },
+ {
+  "id": "f-b768ca18",
+  "kind": "food",
+  "name": "츠지한 압구정",
+  "type": "카이센동",
+  "zone": "cheongdam",
+  "address": "강남구 도산대로53길 18-2 1층",
+  "pitch": "도쿄에서 줄 서던 그 해산물덮밥이 압구정에 있어요! 자리가 많지 않으니 예약하고 가세요.",
+  "photos": [
+   [
+    "/food/115633_14.webp",
+    900,
+    1021
+   ],
+   [
+    "/food/115633_13.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/115633_10.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/115633_15.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "토이와",
+    "avatar": "/food/p-57915224.webp",
+    "text": "도쿄도 맛나지만, 가까운 압구정이 좋아요.^^",
+    "date": "2026-10-28",
+    "url": "https://cafe.naver.com/amateurmagician/115633"
+   }
+  ]
+ },
+ {
+  "id": "f-f617fa59",
+  "kind": "food",
+  "name": "광화문라면",
+  "type": "라멘",
+  "zone": "seochon",
+  "address": "종로구 경희궁1길 35 B1호",
+  "pitch": "성곡미술관 바로 옆 혼밥 성지예요 🍜 점심시간 지나 2시쯤 가면 여유롭게 먹을 수 있어요.",
+  "photos": [
+   [
+    "/food-edit/115431_04.webp",
+    900,
+    1226
+   ],
+   [
+    "/food-edit/115431_05.webp",
+    900,
+    1948
+   ],
+   [
+    "/food-edit/115431_01.webp",
+    900,
+    1948
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "불향도 살짝 입혀져 있어서 좋았습니다. … 특히 혼밥러분들께 강추합니다. ^^",
+    "date": "2026-10-27",
+    "url": "https://cafe.naver.com/amateurmagician/115431"
+   }
+  ]
+ },
+ {
+  "id": "f-00674e87",
+  "kind": "food",
+  "name": "워킹온더클라우드",
+  "type": "양식 코스",
+  "zone": "yeouido",
+  "address": "영등포구 63로 50 63빌딩 59층",
+  "pitch": "63빌딩 59층에서 보는 파노라마 한강뷰! 날씨 좋은 날 코스로 예약하면 정말 멋져요.",
+  "photos": [
+   [
+    "/food-edit/115144_09.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/115144_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/115144_07.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/115144_08.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "미슈",
+    "avatar": "/food/p-e642e6ab.webp",
+    "text": "조금 특별한날 멋진 한강뷰 보면서 맛있는 식사 하세요💕",
+    "date": "2026-10-25",
+    "url": "https://cafe.naver.com/amateurmagician/115144"
+   }
+  ]
+ },
+ {
+  "id": "f-6f353c78",
+  "kind": "food",
+  "name": "복있는집",
+  "type": "오징어볶음",
+  "zone": "gangnam",
+  "address": "서초구 남부순환로323길 15",
+  "pitch": "30년 된 노포인데 반찬마다 손맛이 엄청나요. 생오징어볶음이랑 시그니처 백김치 꼭 드셔보세요!",
+  "photos": [
+   [
+    "/food/115112_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/115112_05.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/115112_07.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/115112_08.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "파랑새홍",
+    "avatar": "/food/p-28ebb6a6.webp",
+    "text": "양념맛이 진하긴 한데 밥 도둑이었어요. … 넘 맛있게 먹으니 추가로 더 주셨습니다.",
+    "date": "2026-10-25",
+    "url": "https://cafe.naver.com/amateurmagician/115112"
+   }
+  ]
+ },
+ {
+  "id": "f-02b0a710",
+  "kind": "food",
+  "name": "이향 본점",
+  "type": "한정식",
+  "zone": "seongbuk",
+  "address": "성북구 성북로26길 13",
+  "pitch": "달달한 단호박 약선밥이 대표메뉴예요. 조용하고 자리도 넉넉해서 성북동 투어 전에 좋아요!",
+  "photos": [
+   [
+    "/food/115100_07.webp",
+    900,
+    507
+   ],
+   [
+    "/food/115100_05.webp",
+    900,
+    391
+   ],
+   [
+    "/food/115100_03.webp",
+    900,
+    507
+   ],
+   [
+    "/food/115100_04.webp",
+    900,
+    507
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "위대한 하루",
+    "avatar": "/food/p-5ff35768.webp",
+    "text": "윤기쫘르르 흐르는 밥만 먹어도 맛있습니다~ … 밑반찬들도 깔끔하고 넉넉히 리필도 해주십니다.",
+    "date": "2026-10-24",
+    "url": "https://cafe.naver.com/amateurmagician/115100"
+   }
+  ]
+ },
+ {
+  "id": "f-9b3b4d82",
+  "kind": "food",
+  "name": "프랑스와",
+  "type": "프렌치",
+  "zone": "songpa",
+  "address": "송파구 석촌호수로18길 6 2층",
+  "pitch": "스테이크가 감탄사 나올 만큼 부드럽대요. 창밖 풍경도 예뻐서 생일 모임으로 추천해요 🇫🇷",
+  "photos": [
+   [
+    "/food/114946_13.webp",
+    900,
+    1001
+   ],
+   [
+    "/food-edit/103329_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/103329_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/103329_04.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/103329_07.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/114946_11.webp",
+    900,
+    1131
+   ],
+   [
+    "/food-edit/114946_17.webp",
+    900,
+    891
+   ],
+   [
+    "/food-edit/114946_02.webp",
+    900,
+    1349
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "멋진꿈",
+    "avatar": "/food/p-27625177.webp",
+    "text": "메인인 안심 스테이크는 감탄사가 절로 나는 맛입니다.",
+    "date": "2026-10-23",
+    "url": "https://cafe.naver.com/amateurmagician/114946"
+   },
+   {
+    "by": "샬랄라",
+    "avatar": "/food/p-21f23e1a.webp",
+    "text": "분위기 깔끔하고 좋아요. … 오늘의생선 돔 요리인데 상큼한 가니쉬와 같이 먹음 맛있어요",
+    "date": "2026-08-09",
+    "url": "https://cafe.naver.com/amateurmagician/103329"
+   }
+  ]
+ },
+ {
+  "id": "f-86f55341",
+  "kind": "food",
+  "name": "담솥 압구정점",
+  "type": "솥밥",
+  "zone": "cheongdam",
+  "address": "강남구 선릉로155길 13 지상1층",
+  "pitch": "가지 싫어하는 사람도 반한다는 가지솥밥이 시그니처예요. 풍월당 가는 날 들러보세요!",
+  "photos": [
+   [
+    "/food-edit/114885_01.webp",
+    900,
+    416
+   ],
+   [
+    "/food-edit/114885_02.webp",
+    900,
+    623
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "먹다가 너무 맛있어서 다른 메뉴는 뭐가 있는지도 봤어요. … 이 식당 추천합니다~~",
+    "date": "2026-10-23",
+    "url": "https://cafe.naver.com/amateurmagician/114885"
+   }
+  ]
+ },
+ {
+  "id": "f-34f933a5",
+  "kind": "food",
+  "name": "눈나무집",
+  "type": "떡갈비·김치말이국수",
+  "zone": "samcheong",
+  "address": "종로구 삼청로 136-1",
+  "pitch": "별거 없어 보이는데 왜 이렇게 맛있죠? 떡갈비랑 김치말이국수로 편하게 한 끼 하기 좋아요.",
+  "photos": [
+   [
+    "/food-edit/114704_05.webp",
+    900,
+    507
+   ],
+   [
+    "/food-edit/114704_03.webp",
+    900,
+    524
+   ],
+   [
+    "/food/114704_04.webp",
+    900,
+    507
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "민 아트럽",
+    "avatar": "/food/p-20d41970.webp",
+    "text": "김치도 거의 안보이고 별거 없는것 같은 김치볶음밥 도대체 왜 맛있는거죠",
+    "date": "2026-10-22",
+    "url": "https://cafe.naver.com/amateurmagician/114704"
+   }
+  ]
+ },
+ {
+  "id": "f-2e692a7a",
+  "kind": "food",
+  "name": "천진포자 부암점",
+  "type": "만두",
+  "zone": "pyeongchang",
+  "address": "종로구 창의문로 133 천진포자",
+  "pitch": "주문하면 바로 빚어주는 만두집이에요 🥟 30분쯤 걸릴 수 있지만 부추만두는 기다릴 만해요!",
+  "photos": [
+   [
+    "/food/101857_03.webp",
+    900,
+    507
+   ],
+   [
+    "/food/105020_10.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/114596_05.webp",
+    900,
+    416
+   ],
+   [
+    "/food-edit/114596_04.webp",
+    900,
+    416
+   ],
+   [
+    "/food-edit/101857_04.webp",
+    900,
+    507
+   ],
+   [
+    "/food-edit/101857_05.webp",
+    900,
+    525
+   ],
+   [
+    "/food/101857_06.webp",
+    900,
+    1599
+   ],
+   [
+    "/food/114596_01.webp",
+    900,
+    1948
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "부추랑 당면도 가득하고 육즙도 많아서 꽤나 쫄깃하고 맛있었습니다.",
+    "date": "2026-10-21",
+    "url": "https://cafe.naver.com/amateurmagician/114596"
+   },
+   {
+    "by": "파랑새홍",
+    "avatar": "/food/p-28ebb6a6.webp",
+    "text": "포자 만두들이 여기 시그니처고 맛있네요.",
+    "date": "2026-08-17",
+    "url": "https://cafe.naver.com/amateurmagician/105020"
+   },
+   {
+    "by": "위대한 하루",
+    "avatar": "/food/p-5ff35768.webp",
+    "text": "오늘의 저의 원픽은 부추만두 쫄깃한 식감의 씹는맛이 있는 만두피에 부추가 가득입니다~",
+    "date": "2026-08-02",
+    "url": "https://cafe.naver.com/amateurmagician/101857"
+   }
+  ]
+ },
+ {
+  "id": "f-d225fa1b",
+  "kind": "food",
+  "name": "호관",
+  "type": "이탈리안",
+  "zone": "insadong",
+  "address": "동대문",
+  "pitch": "작은 가게인데 메뉴가 개성 있어요. 갈비찜 느낌 나는 부르기뇽에 파르마 뇨끼, 와인 한잔 추천 🍷",
+  "photos": [
+   [
+    "/food-edit/114224_01.webp",
+    900,
+    415
+   ],
+   [
+    "/food/114224_02.webp",
+    900,
+    757
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "술솨",
+    "avatar": "/food/p-a5cb5973.webp",
+    "text": "마라 크림 뇨끼나 큐민 고수 라자냐 등의 궁금증을 자극하는 메뉴들이 있습니다. … 매쉬드 포테이토에 치즈가 많이 들어가서 맛은 있었습니다.",
+    "date": "2026-10-18",
+    "url": "https://cafe.naver.com/amateurmagician/114224"
+   }
+  ]
+ },
+ {
+  "id": "f-69bd9a2a",
+  "kind": "food",
+  "name": "부암동 쭈꾸미",
+  "type": "주꾸미",
+  "zone": "pyeongchang",
+  "address": "종로구 창의문로 146",
+  "pitch": "가을 부암동 나들이에 매콤한 주꾸미 어때요? 🐙 혼자 가도 2인분부터라 남으면 포장하세요!",
+  "photos": [
+   [
+    "/food/113852_02.webp",
+    900,
+    1197
+   ],
+   [
+    "/food/113852_03.webp",
+    900,
+    661
+   ],
+   [
+    "/food/113852_04.webp",
+    900,
+    663
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "오리오리",
+    "avatar": "/food/p-8f667d44.webp",
+    "text": "가을에 부암동 많이 가실 것 같아 좋아하는 맛집 공유합니다. … 한식좋아하시는분들이 좋아할 부암동쭈꾸미!🐙🦑",
+    "date": "2026-10-16",
+    "url": "https://cafe.naver.com/amateurmagician/113852"
+   }
+  ]
+ },
+ {
+  "id": "f-af80d25e",
+  "kind": "food",
+  "name": "사당전집",
+  "type": "전·해산물",
+  "zone": "gangnam",
+  "address": "서초구 방배천로 8 지하1층",
+  "pitch": "비 오는 날엔 전에 막걸리잖아요 ☔ 반죽이 얇은 통새우미나리전이 시그니처예요!",
+  "photos": [
+   [
+    "/food-edit/113363_02.webp",
+    900,
+    900
+   ],
+   [
+    "/food/113363_04.webp",
+    900,
+    900
+   ],
+   [
+    "/food/113363_07.webp",
+    900,
+    900
+   ],
+   [
+    "/food-edit/113363_05.webp",
+    900,
+    900
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "히노키",
+    "avatar": "/food/p-7abd93c8.webp",
+    "text": "커피 먼저 마시고, 전시 관람하고, 전에 막걸리로 마무리 하면 갓벽한 사당 코스 완성 ✨",
+    "date": "2026-10-13",
+    "url": "https://cafe.naver.com/amateurmagician/113363"
+   }
+  ]
+ },
+ {
+  "id": "f-76b197ce",
+  "kind": "food",
+  "name": "시장골목",
+  "type": "요리주점",
+  "zone": "hannam",
+  "address": "용산구 서빙고로 52-6 1층",
+  "pitch": "이촌동 골목에 숨은 신상 맛집이에요. 하늘이 뚫린 중정이 있어서 들어가는 순간 기대돼요!",
+  "photos": [
+   [
+    "/food-edit/113315_15.webp",
+    900,
+    900
+   ],
+   [
+    "/food-edit/113315_14.webp",
+    900,
+    900
+   ],
+   [
+    "/food-edit/113315_17.webp",
+    900,
+    900
+   ],
+   [
+    "/food-edit/113315_19.webp",
+    900,
+    900
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "히노키",
+    "avatar": "/food/p-7abd93c8.webp",
+    "text": "사진을 깜빡했는데 와인 셀러에 와인이 가득하고, 음식 메뉴보다 와인 리스트가 더 두꺼운 곳이에요",
+    "date": "2026-10-12",
+    "url": "https://cafe.naver.com/amateurmagician/113315"
+   }
+  ]
+ },
+ {
+  "id": "f-144c14a5",
+  "kind": "food",
+  "name": "닭궁뎅이 본점",
+  "type": "치킨",
+  "zone": "samcheong",
+  "address": "종로구 북촌로 31-22 1~3층",
+  "pitch": "북촌에서 치맥 당길 때 가보세요 🍗 후라이드랑 닭강정이 있고 야외 자리도 있어요!",
+  "photos": [
+   [
+    "/food/113300_16.webp",
+    900,
+    811
+   ],
+   [
+    "/food-edit/113300_15.webp",
+    900,
+    1032
+   ],
+   [
+    "/food-edit/113300_10.webp",
+    900,
+    1055
+   ],
+   [
+    "/food/113300_01.webp",
+    900,
+    689
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "에이미",
+    "avatar": "/food/p-b38d705f.webp",
+    "text": "2층, 3층 창가자리 앉으면 북촌 거리뷰로 분위기도 좋았어요!!",
+    "date": "2026-10-12",
+    "url": "https://cafe.naver.com/amateurmagician/113300"
+   }
+  ]
+ },
+ {
+  "id": "f-b5ffa2e3",
+  "kind": "food",
+  "name": "꽃누리들밥 경복궁점",
+  "type": "한정식",
+  "zone": "samcheong",
+  "address": "종로구 율곡로1길 31 지하1층",
+  "pitch": "반찬이 하나하나 정갈해서 엄마 모시고 가기 좋아요. 돌솥밥에 청국장까지 기본이에요!",
+  "photos": [
+   [
+    "/food/112892_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/112892_04.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "신이",
+    "avatar": "/food/p-593c9a86.webp",
+    "text": "반찬이 하나하나 정갈하고 맛있었어요! … 엄마가 고등어가 크고 살이 많다며 만족해 하셨어요.",
+    "date": "2026-10-09",
+    "url": "https://cafe.naver.com/amateurmagician/112892"
+   }
+  ]
+ },
+ {
+  "id": "f-58efdb47",
+  "kind": "food",
+  "name": "이도곰탕 계동 직영점",
+  "type": "곰탕",
+  "zone": "samcheong",
+  "address": "종로구 계동길 33-8",
+  "pitch": "감나무 있는 마당이 운치 있는 곰탕집이에요. 국물은 깔끔하고 고기는 잡내 없이 부드러워요.",
+  "photos": [
+   [
+    "/food-edit/112867_09.webp",
+    900,
+    1041
+   ],
+   [
+    "/food-edit/112867_10.webp",
+    900,
+    514
+   ],
+   [
+    "/food-edit/112867_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "미리암",
+    "avatar": "/food/p-f066f08a.webp",
+    "text": "곰탕 국물이 깔끔하고 고기는 잡내없이 부드럽고 맛있어요.",
+    "date": "2026-10-09",
+    "url": "https://cafe.naver.com/amateurmagician/112867"
+   }
+  ]
+ },
+ {
+  "id": "f-e39cbb58",
+  "kind": "food",
+  "name": "사발",
+  "type": "한식",
+  "zone": "seochon",
+  "address": "종로구 사직로8길 34 경희궁의아침 3단지 사발 142호",
+  "pitch": "탕탕낙지 더덕고추장밥이 감칠맛 최고예요. 미니국수 곁들여서 부담 없이 한 끼 해보세요!",
+  "photos": [
+   [
+    "/food-edit/112475_07.webp",
+    900,
+    507
+   ],
+   [
+    "/food-edit/112475_08.webp",
+    900,
+    507
+   ],
+   [
+    "/food/112475_06.webp",
+    900,
+    507
+   ],
+   [
+    "/food-edit/112475_05.webp",
+    900,
+    507
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "위대한 하루",
+    "avatar": "/food/p-5ff35768.webp",
+    "text": "정갈하게 차려진 한 그릇이라 부담 없이 먹기 좋고, 미니국수까지 곁들이니 한 끼의 구성이 꽤 알찹니다.",
+    "date": "2026-10-07",
+    "url": "https://cafe.naver.com/amateurmagician/112475"
+   }
+  ]
+ },
+ {
+  "id": "f-5c89def7",
+  "kind": "food",
+  "name": "진진만두",
+  "type": "만두·어복쟁반",
+  "zone": "seochon",
+  "address": "시청",
+  "pitch": "뜨끈한 만두랑 어복쟁반으로 속 채우고 덕수궁 한 바퀴 돌면 완벽한 하루예요!",
+  "photos": [
+   [
+    "/food/112553_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/112553_02.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "파한",
+    "avatar": "/food/p-66275197.webp",
+    "text": "진진만두 뜨근한 만두와 어복쟁반으로 속을 체우고 … 이보다 더 행복할 수있을까 싶은 하루였습니다.",
+    "date": "2026-10-07",
+    "url": "https://cafe.naver.com/amateurmagician/112553"
+   }
+  ]
+ },
+ {
+  "id": "f-7dbb6164",
+  "kind": "food",
+  "name": "안암",
+  "type": "국밥",
+  "zone": "samcheong",
+  "address": "종로구 북촌로5길 10 안암",
+  "pitch": "초록 오일이 동동 뜬 이색 국밥으로 미쉐린에 오른 집이에요. 줄이 기니 오픈 전에 가세요!",
+  "photos": [
+   [
+    "/food-edit/112461_05.webp",
+    900,
+    507
+   ],
+   [
+    "/food-edit/112461_06.webp",
+    900,
+    507
+   ],
+   [
+    "/food-edit/111555_01.webp",
+    900,
+    675
+   ],
+   [
+    "/food/112461_04.webp",
+    900,
+    507
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "위대한 하루",
+    "avatar": "/food/p-5ff35768.webp",
+    "text": "자극적이지 않으면서도 끝맛이 선명한 국밥이 꽤 인상적입니다.",
+    "date": "2026-10-06",
+    "url": "https://cafe.naver.com/amateurmagician/112461"
+   },
+   {
+    "by": "브레빌",
+    "avatar": "/food/p-6e122ddd.webp",
+    "text": "웨이팅이 심해 먹기 어렵지만 한번은 먹어볼만합니다ㅎ 맑은 국밥이 대표적인데 특색있고 맛있어요",
+    "date": "2026-10-01",
+    "url": "https://cafe.naver.com/amateurmagician/111555"
+   }
+  ]
+ },
+ {
+  "id": "f-a6a99878",
+  "kind": "food",
+  "name": "무탄 압구정 본점",
+  "type": "중식",
+  "zone": "cheongdam",
+  "address": "강남구 논현로176길 22 1층",
+  "pitch": "중식 질린 사람도 가볼 만하대요. 고추 잔뜩 올라간 고추유린기가 최고! 주차장은 없어요.",
+  "photos": [
+   [
+    "/food/112159_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/112159_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/112159_02.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "구름이",
+    "avatar": "/food/p-82bb6623.webp",
+    "text": "커플세트 먹었는데 양 진짜 많네요 저는 여기서 고추가 잔뜩 올라간 고추유린기 짱",
+    "date": "2026-10-04",
+    "url": "https://cafe.naver.com/amateurmagician/112159"
+   }
+  ]
+ },
+ {
+  "id": "f-57b69d16",
+  "kind": "food",
+  "name": "뱃고동",
+  "type": "오징어불고기",
+  "zone": "cheongdam",
+  "address": "강남구 언주로172길 54",
+  "pitch": "바삭한 오징어튀김에 불고기, 볶음밥까지 달려요! 양이 많고 1인분은 안 파니 셋이 가면 딱이에요.",
+  "photos": [
+   [
+    "/food-edit/112097_03.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/112097_02.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/112097_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/112097_04.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "단비",
+    "avatar": "/food/p-32f3dee4.webp",
+    "text": "바삭바삭 오징어 튀김 맛있어요. … 보기에는 빨간데 많이 맵지 않아서 저 같은 맵찔이에게도 좋아요.",
+    "date": "2026-10-04",
+    "url": "https://cafe.naver.com/amateurmagician/112097"
+   }
+  ]
+ },
+ {
+  "id": "f-34416590",
+  "kind": "food",
+  "name": "도버빌리지 원그로브점",
+  "type": "양식",
+  "zone": "magok",
+  "address": "강서구 공항대로 165 원그로브 D동 216호",
+  "pitch": "정원이 내려다보이는 창가가 예뻐요. 바질페스토 치즈 미트볼이 가장 인상적이었대요!",
+  "photos": [
+   [
+    "/food/111994_07.webp",
+    900,
+    507
+   ],
+   [
+    "/food/111994_05.webp",
+    900,
+    507
+   ],
+   [
+    "/food-edit/111994_01.webp",
+    900,
+    507
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "위대한 하루",
+    "avatar": "/food/p-5ff35768.webp",
+    "text": "공간의 분위기와 여유로운 시간을 즐기기에 좋습니다. … 양도 푸짐해서 배부르게 먹었습니다.",
+    "date": "2026-10-03",
+    "url": "https://cafe.naver.com/amateurmagician/111994"
+   }
+  ]
+ },
+ {
+  "id": "f-0e08ced0",
+  "kind": "cafe",
+  "name": "테라로사 원그로브점",
+  "type": "카페",
+  "zone": "magok",
+  "address": "강서구 공항대로 165 원그로브몰 D동 1층",
+  "pitch": "원그로브에서 커피 마실 곳 찾는다면 여기가 제일 무난하대요 ☕",
+  "photos": [
+   [
+    "/food-edit/111994_14.webp",
+    900,
+    1398
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "위대한 하루",
+    "avatar": "/food/p-5ff35768.webp",
+    "text": "원그로브의 단점이 딱히 맛있는 커피집이 없다는 점... 테라로사가 제일 무난합니다.",
+    "date": "2026-10-03",
+    "url": "https://cafe.naver.com/amateurmagician/111994"
+   }
+  ]
+ },
+ {
+  "id": "f-1605afa9",
+  "kind": "food",
+  "name": "진주집",
+  "type": "콩국수",
+  "zone": "yeouido",
+  "address": "영등포구 국제금융로6길 33 지하 1층",
+  "pitch": "콩국물 진하고 보쌈김치까지 맛있는 여의도 콩국수 끝판왕이에요. 줄은 길어도 금방 빠져요!",
+  "photos": [
+   [
+    "/food-edit/104798_01.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/110167_02.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/99126_04.webp",
+    900,
+    506
+   ],
+   [
+    "/food-edit/104798_05.webp",
+    900,
+    675
+   ],
+   [
+    "/food/104798_06.webp",
+    900,
+    675
+   ],
+   [
+    "/food/111637_01.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/110167_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/102317_04.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "라이너스",
+    "avatar": "/food/p-eda026a3.webp",
+    "text": "보쌍김치가 너무 맛있습니다 문제는 엄청난 줄 입니다",
+    "date": "2026-10-01",
+    "url": "https://cafe.naver.com/amateurmagician/111637"
+   },
+   {
+    "by": "꽃마리",
+    "avatar": "/food/p-dc925e20.webp",
+    "text": "콩국수에 간이 되어 있어 맛있고, 김치는 더 맛있네요.",
+    "date": "2026-09-19",
+    "url": "https://cafe.naver.com/amateurmagician/110167"
+   },
+   {
+    "by": "길원포토 임길원",
+    "avatar": "/food/p-e3b9cd48.webp",
+    "text": "두 군데 다녀와보니 진주회관도 맛있었는데 제 취향은 진주집이었어요!",
+    "date": "2026-08-16",
+    "url": "https://cafe.naver.com/amateurmagician/104798"
+   },
+   {
+    "by": "플라타너스",
+    "avatar": "/food/p-3c4ef747.webp",
+    "text": "면발도 쫄깃하고 국물 많이 고소했어요. 지금까지 먹어본 콩국수 중에서 제일 맛있었어요.",
+    "date": "2026-08-05",
+    "url": "https://cafe.naver.com/amateurmagician/102317"
+   },
+   {
+    "by": "카로",
+    "avatar": "/food/p-7895d99c.webp",
+    "text": "콩국물이 걸쭉하고 고소합니다. … 간도 적당하니 좋습니다.",
+    "date": "2026-07-10",
+    "url": "https://cafe.naver.com/amateurmagician/99126"
+   }
+  ]
+ },
+ {
+  "id": "f-07ef9e9f",
+  "kind": "food",
+  "name": "봉혜자네주방 원그로브점",
+  "type": "낙지·주꾸미",
+  "zone": "magok",
+  "address": "강서구 공항대로 165 A동 1층 E107(일부)호",
+  "pitch": "매콤한 거 당기는 날 추천! 주꾸미보다 낙지가 더 맛있대요. 남은 양념에 면이랑 밥 비비는 거 잊지 마세요.",
+  "photos": [
+   [
+    "/food-edit/111727_01.webp",
+    900,
+    507
+   ],
+   [
+    "/food-edit/111727_02.webp",
+    900,
+    507
+   ],
+   [
+    "/food/111727_04.webp",
+    900,
+    456
+   ],
+   [
+    "/food/111727_03.webp",
+    900,
+    507
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "위대한 하루",
+    "avatar": "/food/p-5ff35768.webp",
+    "text": "탱글한 낙지에 매콤한 양념이 잘 어우러져 입맛을 돋웠습니다. … 영수증 리뷰하면 받을수있는 명란교자만두도 별미니 놓치지 마세요~^^",
+    "date": "2026-10-01",
+    "url": "https://cafe.naver.com/amateurmagician/111727"
+   }
+  ]
+ },
+ {
+  "id": "f-4073bf4d",
+  "kind": "food",
+  "name": "프라이랑 이수역점",
+  "type": "유럽 요리",
+  "zone": "etc",
+  "address": "동작구 사당로 300 1층 109호",
+  "pitch": "헝가리 랑고스에 굴라쉬, 스페인 꿀대구까지 유럽을 한 바퀴 돌아요. 만족도 100%라는 후기예요!",
+  "photos": [
+   [
+    "/food-edit/111570_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/111570_07.webp",
+    900,
+    675
+   ],
+   [
+    "/food/111570_08.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/111570_09.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "나달리",
+    "avatar": "/food/p-e7347521.webp",
+    "text": "만족도 100%. … 오래오래 맛있는 음식 만들어주세용~~",
+    "date": "2026-10-01",
+    "url": "https://cafe.naver.com/amateurmagician/111570"
+   }
+  ]
+ },
+ {
+  "id": "f-e99e181e",
+  "kind": "cafe",
+  "name": "갤러리더스퀘어",
+  "type": "티 오마카세",
+  "zone": "samcheong",
+  "address": "종로구 계동길 128 201호",
+  "pitch": "계동 골목에서 차랑 요리를 페어링해주는 티 오마카세예요 🍵 조용히 이야기 나누고 싶은 날 좋아요.",
+  "photos": [
+   [
+    "/food/111566_07.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/111566_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/111566_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/111566_08.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "해피죠죠",
+    "avatar": "/food/p-bbd25d3e.webp",
+    "text": "좋은 사람과 고즈넉한 장소에서 건강한 차와 음식에 조용한 시간 보내기 원하시면 방문해보세요",
+    "date": "2026-10-01",
+    "url": "https://cafe.naver.com/amateurmagician/111566"
+   }
+  ]
+ },
+ {
+  "id": "f-4fa54f11",
+  "kind": "food",
+  "name": "비틀비틀, 비틀스타코 서순라점",
+  "type": "타코",
+  "zone": "insadong",
+  "address": "종로구 서순라길 89-7 1층 비틀비틀, 비틀스타코",
+  "pitch": "먹어본 타코 중 1등이라는 후기! 🌮 웨이팅은 길어도 금방 빠져요. 고수는 빼달라고 하면 돼요.",
+  "photos": [
+   [
+    "/food-edit/106778_01.webp",
+    900,
+    675
+   ],
+   [
+    "/food/106778_02.webp",
+    900,
+    675
+   ],
+   [
+    "/food/111554_01.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "브레빌",
+    "avatar": "/food/p-6e122ddd.webp",
+    "text": "먹어본 타코중에 1등! 음료도 오묘하고 어디서 먹어보지 못한 맛으로 맛있어요",
+    "date": "2026-10-01",
+    "url": "https://cafe.naver.com/amateurmagician/111554"
+   },
+   {
+    "by": "봉쥬르",
+    "avatar": "/food/p-468dac31.webp",
+    "text": "웨이팅이 이해가 가는 맛이었어요~ … 타코 외에 사이드를 시키신다면 프라이 추천드려요!",
+    "date": "2026-08-28",
+    "url": "https://cafe.naver.com/amateurmagician/106778"
+   }
+  ]
+ },
+ {
+  "id": "f-d0914e76",
+  "kind": "food",
+  "name": "일미식당",
+  "type": "청국장",
+  "zone": "insadong",
+  "address": "낙원상가 지하",
+  "pitch": "인사동 근처에서 청국장 생각나면 낙원상가 지하로 가보세요. 짧고 굵게 추천받은 집이에요!",
+  "photos": [
+   [
+    "/food/111649_02.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/111649_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "신나게",
+    "avatar": "/food/p-8eb41727.webp",
+    "text": "인사동 근처 낙원상가지하 일미식당 청국장맛집",
+    "date": "2026-10-01",
+    "url": "https://cafe.naver.com/amateurmagician/111649"
+   }
+  ]
+ },
+ {
+  "id": "f-fcc919d5",
+  "kind": "food",
+  "name": "화양연화 본점",
+  "type": "태국 음식",
+  "zone": "samcheong",
+  "address": "종로구 계동길 73-1 지하 1층",
+  "pitch": "감성 미친 태국집이에요. 팟타이 양이 많아서 배가 빵빵! 국현미 보고 가기 좋아요.",
+  "photos": [
+   [
+    "/food-edit/111624_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/111624_07.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/111624_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "공백",
+    "avatar": "/food/p-03bcc2f1.webp",
+    "text": "팟타이에 새우 세마리 추가 했는데 양이 많아서 배뻥이요~ㅎㅎ",
+    "date": "2026-10-01",
+    "url": "https://cafe.naver.com/amateurmagician/111624"
+   }
+  ]
+ },
+ {
+  "id": "f-263dcc2a",
+  "kind": "food",
+  "name": "신라제면 안국점",
+  "type": "칼국수",
+  "zone": "samcheong",
+  "address": "종로구 계동길 19-6 1층",
+  "pitch": "칼칼한 칼낙지에 해물파전 조합 어때요? 대기가 있으니 테이블링으로 원격 줄서기 하세요!",
+  "photos": [
+   [
+    "/food/111096_04.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/111096_05.webp",
+    900,
+    675
+   ],
+   [
+    "/food/92272_07.webp",
+    900,
+    1048
+   ],
+   [
+    "/food/92272_06.webp",
+    900,
+    968
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "로아나",
+    "avatar": "/food/p-3523c67e.webp",
+    "text": "안국동 맛도리 신라제면에 다녀왔어요^^ … 신라제면 칼낙지도 칼낙새도 완전 추천입니다!!!!",
+    "date": "2026-09-27",
+    "url": "https://cafe.naver.com/amateurmagician/111096"
+   },
+   {
+    "by": "이플해",
+    "avatar": "/food/p-4bd5b8da.webp",
+    "text": "칼국수랑 해물파전이 아주 맛있었어요.",
+    "date": "2026-05-11",
+    "url": "https://cafe.naver.com/amateurmagician/92272"
+   }
+  ]
+ },
+ {
+  "id": "f-0cc53f88",
+  "kind": "cafe",
+  "name": "에그 블루스퀘어",
+  "type": "브런치 카페",
+  "zone": "hannam",
+  "address": "블루스퀘어 1층",
+  "pitch": "음식이 빨리 나와서 공연 보기 전에 딱이에요. 야외 테이블도 있어서 날 좋을 때 추천!",
+  "photos": [
+   [
+    "/food/111061_02.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/111061_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "레몬제이",
+    "avatar": "/food/p-a23d7517.webp",
+    "text": "테이블 수가 많지는 않지만 깔끔하고 야외테이블도 있어서 요즘 날씨에 이용하기 괜찮은것 같아요.",
+    "date": "2026-09-27",
+    "url": "https://cafe.naver.com/amateurmagician/111061"
+   }
+  ]
+ },
+ {
+  "id": "f-8ffe72c8",
+  "kind": "cafe",
+  "name": "르뱅룰즈 선릉점",
+  "type": "베이커리",
+  "zone": "gangnam",
+  "address": "강남구 삼성로95길 27 영창빌딩 1층 LEVAINRULES",
+  "pitch": "사워도우가 시그니처인 식사빵 맛집이에요. 인기 빵은 품절될 수 있으니 일찍 가보세요 🥖",
+  "photos": [
+   [
+    "/food/110850_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/110850_09.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/110850_10.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/110850_01.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "로아나",
+    "avatar": "/food/p-3523c67e.webp",
+    "text": "어쩜 겉부분도 질긴 느낌 없이 딱 좋고, 속은 촉촉해서 바게트의 기본을 가지고 있는데, 오렌지의 상콤함과 쪼꼬의 꾸덕함의 조화가 딱입니당 글구 빵식감이 정말 최고네요",
+    "date": "2026-09-25",
+    "url": "https://cafe.naver.com/amateurmagician/110850"
+   }
+  ]
+ },
+ {
+  "id": "f-3c9a5e78",
+  "kind": "food",
+  "name": "옛날 중국집",
+  "type": "중식",
+  "zone": "seongbuk",
+  "address": "성북구 성북로8길 8",
+  "pitch": "성북동 간짜장 맛집이에요. 면이 부드러워서 좋았대요. 옆자리 짬뽕도 탐난다는 후기 😂",
+  "photos": [
+   [
+    "/food/110726_06.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/110726_02.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "공백",
+    "avatar": "/food/p-03bcc2f1.webp",
+    "text": "면이부드러워서 더 좋았어요 옆자리에서 드시는 짬뽕 한입만~",
+    "date": "2026-09-24",
+    "url": "https://cafe.naver.com/amateurmagician/110726"
+   }
+  ]
+ },
+ {
+  "id": "f-66d88d31",
+  "kind": "food",
+  "name": "오스테리아 오르조",
+  "type": "이탈리안",
+  "zone": "hannam",
+  "address": "한남오거리 부근",
+  "pitch": "화이트 라구 파스타 강추! 양은 적지만 맛으로 채워줘요. 데이트 장소로도 좋아요 💕",
+  "photos": [
+   [
+    "/food/110208_02.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/110208_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/110208_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/110208_04.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "뮤제타",
+    "avatar": "/food/p-44152e75.webp",
+    "text": "화이트 라구 파스타 강추! 라비올리도 좋아요",
+    "date": "2026-09-19",
+    "url": "https://cafe.naver.com/amateurmagician/110208"
+   }
+  ]
+ },
+ {
+  "id": "f-c29905c1",
+  "kind": "cafe",
+  "name": "콘드에뻬뻬",
+  "type": "브런치 카페",
+  "zone": "etc",
+  "address": "중구 장충단로8길 21 1층",
+  "pitch": "정원 있는 주택을 개조해서 유럽 레스토랑 같아요 🌿 DDP 가는 날 브런치로 묶어보세요!",
+  "photos": [
+   [
+    "/food/103005_14.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/103005_13.webp",
+    900,
+    603
+   ],
+   [
+    "/food/103005_16.webp",
+    900,
+    749
+   ],
+   [
+    "/food-edit/103005_18.webp",
+    900,
+    564
+   ],
+   [
+    "/food-edit/109857_06.webp",
+    800,
+    984
+   ],
+   [
+    "/food/109857_05.webp",
+    842,
+    934
+   ],
+   [
+    "/food-edit/109857_04.webp",
+    900,
+    963
+   ],
+   [
+    "/food/109857_01.webp",
+    900,
+    1116
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "레몬제이",
+    "avatar": "/food/p-a23d7517.webp",
+    "text": "음식도 맛있고, 모든 재료가 신선하고 좋았어요. … 안내해주는 직원분이 아주 친절했습니다.",
+    "date": "2026-09-17",
+    "url": "https://cafe.naver.com/amateurmagician/109857"
+   },
+   {
+    "by": "계절의여왕",
+    "avatar": "/food/p-e0210a70.webp",
+    "text": "제가 간 날은 비가 와서 정원을 이용할 수 없어서 아쉬웠지만 나름 운치가 있어 분위기 좋았어요 🫶",
+    "date": "2026-08-08",
+    "url": "https://cafe.naver.com/amateurmagician/103005"
+   }
+  ]
+ },
+ {
+  "id": "f-8464d53d",
+  "kind": "food",
+  "name": "깡통만두",
+  "type": "만두",
+  "zone": "samcheong",
+  "address": "종로구 북촌로2길 5-6 1층",
+  "pitch": "만두피는 얇고 속은 꽉 찼어요. 1시간 넘게 기다릴 때도 있으니 대기 적을 때 바로 들어가세요!",
+  "photos": [
+   [
+    "/food/100156_01.webp",
+    900,
+    900
+   ],
+   [
+    "/food-edit/109684_03.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/100156_02.webp",
+    900,
+    900
+   ],
+   [
+    "/food-edit/100156_03.webp",
+    900,
+    900
+   ],
+   [
+    "/food/109684_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "Eunice77",
+    "avatar": "/food/p-4457f1ab.webp",
+    "text": "모두 맛있었습니다 대기가 없을때 이용하세요.",
+    "date": "2026-09-15",
+    "url": "https://cafe.naver.com/amateurmagician/109684"
+   },
+   {
+    "by": "하이퍼소닉",
+    "avatar": "/food/p-8c277dcb.webp",
+    "text": "만두도 피도 얇고 맛있어요 속도 알차게 꽉 찼구요",
+    "date": "2026-07-19",
+    "url": "https://cafe.naver.com/amateurmagician/100156"
+   }
+  ]
+ },
+ {
+  "id": "f-786e3953",
+  "kind": "food",
+  "name": "심포니오브차이나",
+  "type": "중식",
+  "zone": "songpa",
+  "address": "송파구 올림픽로 212 갤러리아팰리스 지하 1-15호",
+  "pitch": "야채랑 새우가 올라간 된장짜장이 별미예요. 덜 기름져서 다이어트 중에도 죄책감이 덜해요 😂",
+  "photos": [
+   [
+    "/food-edit/109510_03.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/109510_02.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "반루비",
+    "avatar": "/food/p-d7b81946.webp",
+    "text": "맛있고 기분좋게 먹었습니다! … 20년된 블루리본 잠실 맛집 심포니오브차이나 였습니다.",
+    "date": "2026-09-14",
+    "url": "https://cafe.naver.com/amateurmagician/109510"
+   }
+  ]
+ },
+ {
+  "id": "f-241fce03",
+  "kind": "food",
+  "name": "영원식당",
+  "type": "수제비",
+  "zone": "yeouido",
+  "address": "여의나루로 117 서울상가 2층",
+  "pitch": "50년 다 된 상가 2층의 수제비집이에요. 더현대 전시 보고 혼자 가도 마음 편해요!",
+  "photos": [
+   [
+    "/food/109515_04.webp",
+    900,
+    675
+   ],
+   [
+    "/food/109515_01.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "라이너스",
+    "avatar": "/food/p-eda026a3.webp",
+    "text": "수제비도 국물맛이 진하고 하얀국물이지만 얼큰하게 잘 만들었고 무엇보다 김치가 최고입니다.",
+    "date": "2026-09-14",
+    "url": "https://cafe.naver.com/amateurmagician/109515"
+   }
+  ]
+ },
+ {
+  "id": "f-f29324b4",
+  "kind": "food",
+  "name": "차고버거",
+  "type": "수제버거",
+  "zone": "songpa",
+  "address": "송파구 오금로11길 61-11 1층 차고버거",
+  "pitch": "차고를 개조한 아담한 버거집이에요 🍔 패티 두툼하고 짜지 않아요. 소마미술관 보고 혼밥하기 좋아요!",
+  "photos": [
+   [
+    "/food/109362_02.webp",
+    900,
+    507
+   ],
+   [
+    "/food/109362_01.webp",
+    900,
+    1599
+   ],
+   [
+    "/food/109362_03.webp",
+    900,
+    507
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "위대한 하루",
+    "avatar": "/food/p-5ff35768.webp",
+    "text": "부담없이 한끼 즐기기 좋을듯 해서 추천드립니다.",
+    "date": "2026-09-13",
+    "url": "https://cafe.naver.com/amateurmagician/109362"
+   }
+  ]
+ },
+ {
+  "id": "f-edb5c30d",
+  "kind": "food",
+  "name": "아인",
+  "type": "와인바",
+  "zone": "seochon",
+  "address": "종로구 효자로7길 22-17 아인",
+  "pitch": "한옥 서까래에 조용한 조명, 분위기 좋은 와인바예요. 매콤한 해산물 파스타가 맛있대요 🍷",
+  "photos": [
+   [
+    "/food-edit/109316_03.webp",
+    900,
+    675
+   ],
+   [
+    "/food/109316_02.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "반루비",
+    "avatar": "/food/p-d7b81946.webp",
+    "text": "해산물매운토마토 스파게티가 맛있었어요. … 내부 분위기도 한옥 서까래와 어두운 조명, 조용한 분위기라 좋았어요.",
+    "date": "2026-09-12",
+    "url": "https://cafe.naver.com/amateurmagician/109316"
+   }
+  ]
+ },
+ {
+  "id": "f-c126be83",
+  "kind": "food",
+  "name": "일월카츠 계동점",
+  "type": "돈카츠",
+  "zone": "samcheong",
+  "address": "종로구 계동길 17 1층 일월카츠",
+  "pitch": "안국역에서 유명한 돈카츠집이에요. 웨이팅이 기니까 캐치테이블로 먼저 줄 서두는 게 팁!",
+  "photos": [
+   [
+    "/food/109220_01.webp",
+    900,
+    675
+   ],
+   [
+    "/food/109220_02.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "버퍼링",
+    "avatar": "/food/p-6cdcf44a.webp",
+    "text": "식었음에도 부드럽고 맛있었기에 다음에 또 한번 가고 싶은 곳입니다!",
+    "date": "2026-09-11",
+    "url": "https://cafe.naver.com/amateurmagician/109220"
+   }
+  ]
+ },
+ {
+  "id": "f-efca02ce",
+  "kind": "cafe",
+  "name": "로라스 블랑",
+  "type": "브런치 카페",
+  "zone": "yeouido",
+  "address": "더현대 서울 3층",
+  "pitch": "북적이는 더현대에서 여유롭게 쉴 수 있는 카페예요. 맛은 좋은데 가격에 비해 살짝 아쉽대요.",
+  "photos": [
+   [
+    "/food/109141_08.webp",
+    900,
+    675
+   ],
+   [
+    "/food/109141_07.webp",
+    900,
+    675
+   ],
+   [
+    "/food/109141_09.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "로아나",
+    "avatar": "/food/p-3523c67e.webp",
+    "text": "하나하나 맛은 좋았어요~ … 번잡한 더현대서울에서 편안함을 느끼고 싶다면 추천입니다 ^^",
+    "date": "2026-09-11",
+    "url": "https://cafe.naver.com/amateurmagician/109141"
+   }
+  ]
+ },
+ {
+  "id": "f-b6e1e3d2",
+  "kind": "food",
+  "name": "렁팡스",
+  "type": "프렌치",
+  "zone": "seochon",
+  "address": "종로구 경희궁길 36 3층",
+  "pitch": "성곡미술관 바로 옆 프렌치예요. 엔다이브랑 올리브튀김이 인기고 축하 레터링도 미리 주문할 수 있어요.",
+  "photos": [
+   [
+    "/food-edit/108815_05.webp",
+    900,
+    1348
+   ],
+   [
+    "/food-edit/108815_07.webp",
+    900,
+    1349
+   ],
+   [
+    "/food/108815_08.webp",
+    900,
+    1346
+   ],
+   [
+    "/food/108815_01.webp",
+    900,
+    1350
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "라파엘라",
+    "avatar": "/food/p-b52a84be.webp",
+    "text": "인기 메뉴로는 엔다이브, 올리브튀김, 머쉬룸파스타 등이 있고, 모든 요리가 정갈하고 깔끔하게 제공됩니다.",
+    "date": "2026-09-09",
+    "url": "https://cafe.naver.com/amateurmagician/108815"
+   }
+  ]
+ },
+ {
+  "id": "f-e55e92d7",
+  "kind": "cafe",
+  "name": "츄로101 삼청점",
+  "type": "추러스",
+  "zone": "samcheong",
+  "address": "종로구 삼청로 99",
+  "pitch": "추러스 안 좋아하는 분도 꿀맛이라고 인정! 따뜻하고 바삭해서 국현미 가는 길에 하나 들고 가기 좋아요.",
+  "photos": [
+   [
+    "/food-edit/108482_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/108482_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "berry",
+    "avatar": "/food/p-5076e333.webp",
+    "text": "저 추러스 안 좋아하는데 따뜻, 바삭바삭 상당히 맛있어요 꿀맛♡",
+    "date": "2026-09-07",
+    "url": "https://cafe.naver.com/amateurmagician/108482"
+   }
+  ]
+ },
+ {
+  "id": "f-f1099c24",
+  "kind": "food",
+  "name": "광화문석갈비 코엑스점",
+  "type": "석갈비",
+  "zone": "gangnam",
+  "address": "강남구 테헤란로87길 22 도심공항 터미널 1층",
+  "pitch": "고기 굽지 않고 깔끔하게 먹기 좋아요. 코엑스 전시 보다가 후딱 점심 해결할 때 추천!",
+  "photos": [
+   [
+    "/food/108118_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "히노키",
+    "avatar": "/food/p-7abd93c8.webp",
+    "text": "고기고기 위주로 먹기 때문에 코엑스 주변 업장들 중 구워먹는 고깃집 아닌 깔끔하고 신속하게 한 끼 해결할만한 곳들입니다",
+    "date": "2026-09-05",
+    "url": "https://cafe.naver.com/amateurmagician/108118"
+   }
+  ]
+ },
+ {
+  "id": "f-fa80027a",
+  "kind": "food",
+  "name": "편백집 파르나스몰점",
+  "type": "편백찜",
+  "zone": "gangnam",
+  "address": "강남구 테헤란로 521 파르나스몰 지하1층",
+  "pitch": "소고기 편백찜으로 깔끔하고 빠르게 한 끼! 코엑스 전시 보는 날 기억해두세요.",
+  "photos": [
+   [
+    "/food/108118_02.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "히노키",
+    "avatar": "/food/p-7abd93c8.webp",
+    "text": "고기고기 위주로 먹기 때문에 코엑스 주변 업장들 중 구워먹는 고깃집 아닌 깔끔하고 신속하게 한 끼 해결할만한 곳들입니다",
+    "date": "2026-09-05",
+    "url": "https://cafe.naver.com/amateurmagician/108118"
+   }
+  ]
+ },
+ {
+  "id": "f-716b6ee3",
+  "kind": "food",
+  "name": "밀밭 코엑스몰점",
+  "type": "칼국수·옹심이",
+  "zone": "gangnam",
+  "address": "강남구 테헤란로87길 36 B1층 B01호",
+  "pitch": "들깨 감자옹심이가 정말 맛있어요. 먼저 나오는 비빔밥 한 입이 입맛을 확 살려줘요!",
+  "photos": [
+   [
+    "/food-edit/108106_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/108106_04.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/108106_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "티아라",
+    "avatar": "/food/p-73d5b5b5.webp",
+    "text": "들깨 감자 옹심이 정말 맛있어요! 열무냉국수도 시원해요",
+    "date": "2026-09-05",
+    "url": "https://cafe.naver.com/amateurmagician/108106"
+   }
+  ]
+ },
+ {
+  "id": "f-f6b246d9",
+  "kind": "food",
+  "name": "현대옥 코엑스점",
+  "type": "콩나물국밥",
+  "zone": "gangnam",
+  "address": "강남구 봉은사로 623 한선빌딩 1층",
+  "pitch": "코엑스 전시 오픈런 전에 아침 든든하게 먹기 좋아요. 밥이랑 김이 셀프 리필이에요!",
+  "photos": [
+   [
+    "/food/108086_01.webp",
+    640,
+    800
+   ],
+   [
+    "/food-edit/108086_02.webp",
+    640,
+    801
+   ],
+   [
+    "/food-edit/108086_05.webp",
+    640,
+    640
+   ],
+   [
+    "/food-edit/108086_10.webp",
+    640,
+    640
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "바람은",
+    "avatar": "/food/p-dd26689a.webp",
+    "text": "현대옥에서 콩나물국밥으로 든든히 속을 채워봅니다. … 밥도 김도 셀프리필 가능 👍",
+    "date": "2026-09-05",
+    "url": "https://cafe.naver.com/amateurmagician/108086"
+   }
+  ]
+ },
+ {
+  "id": "f-29c64a57",
+  "kind": "food",
+  "name": "오크우드 카페테리아",
+  "type": "구내식당",
+  "zone": "gangnam",
+  "address": "강남구 테헤란로87길 58 오크우드호텔 컨벤션별관 지하 1층",
+  "pitch": "코엑스에도 구내식당이 있어요! 8,500원에 알아서 차려주는 밥이라 메뉴 고민 끝이에요.",
+  "photos": [
+   [
+    "/food/107846_07.webp",
+    900,
+    846
+   ],
+   [
+    "/food/107846_01.webp",
+    900,
+    1287
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "푸른밤",
+    "avatar": "/food/p-956f686a.webp",
+    "text": "여기 오크우드 카페테리아가 있습니다. 일반인 식사 가능하고요. 8500원입니다. … 식판에 밥과 반찬 자율배식해서 먹는 구내식당이에요.",
+    "date": "2026-09-03",
+    "url": "https://cafe.naver.com/amateurmagician/107846"
+   }
+  ]
+ },
+ {
+  "id": "f-6ac72a48",
+  "kind": "cafe",
+  "name": "빌즈 잠실",
+  "type": "브런치 카페",
+  "zone": "songpa",
+  "address": "송파구 올림픽로 300 롯데월드몰 1층",
+  "pitch": "층고 높고 뷰가 탁 트인 브런치 카페예요. 유명한 핫케이크로 여유로운 오전 어때요? 🥞",
+  "photos": [
+   [
+    "/food-edit/107595_02.webp",
+    900,
+    675
+   ],
+   [
+    "/food/107595_04.webp",
+    900,
+    675
+   ],
+   [
+    "/food/107595_03.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "반루비",
+    "avatar": "/food/p-d7b81946.webp",
+    "text": "야외광장 뷰가 시원한 느낌을 줍니다. … 라떼 아트가 예뻤어요.",
+    "date": "2026-09-02",
+    "url": "https://cafe.naver.com/amateurmagician/107595"
+   }
+  ]
+ },
+ {
+  "id": "f-cb8f53e8",
+  "kind": "cafe",
+  "name": "JBOUT COFFEE",
+  "type": "호수뷰 카페",
+  "zone": "songpa",
+  "address": "송파구 송파나루길 206 2층 JBOUT COFFEE",
+  "pitch": "날씨 좋은 날 석촌호수 바라보며 커피 한잔! 봄가을에 제일 좋아하는 곳이래요 🌸",
+  "photos": [
+   [
+    "/food/107595_05.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "반루비",
+    "avatar": "/food/p-d7b81946.webp",
+    "text": "날씨 좋은 날 석촌호수가에 앉아 호수를 즐기기 좋은 까페에요. 봄가을 제일 좋아하는 곳입니다.",
+    "date": "2026-09-02",
+    "url": "https://cafe.naver.com/amateurmagician/107595"
+   }
+  ]
+ },
+ {
+  "id": "f-4d131124",
+  "kind": "cafe",
+  "name": "썸머레인",
+  "type": "호주식 브런치",
+  "zone": "hannam",
+  "address": "한남동",
+  "pitch": "메뉴마다 생화가 올라가서 눈부터 즐거워요 🌼 리움 가는 길에 브런치로 들러보세요!",
+  "photos": [
+   [
+    "/food/107221_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/107221_02.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "로얄밀크라떼",
+    "avatar": "/food/p-8e9f35c5.webp",
+    "text": "눈으로 먹기 좋은 비주얼에 생화가 메뉴마다 내려앉았어요 ㅎㅎ 한 번쯤 가볼만한 곳으로 추천합니다.",
+    "date": "2026-08-31",
+    "url": "https://cafe.naver.com/amateurmagician/107221"
+   }
+  ]
+ },
+ {
+  "id": "f-3918b79e",
+  "kind": "food",
+  "name": "잘루스",
+  "type": "몽골 음식",
+  "zone": "insadong",
+  "address": "중구 을지로44길 12 뉴금호타워 3층",
+  "pitch": "몽골이 그리울 때 가는 동대문 몽골집이에요. 고기야채볶음도 주문하면 금방 나와요!",
+  "photos": [
+   [
+    "/food-edit/107044_03.webp",
+    900,
+    900
+   ],
+   [
+    "/food-edit/107044_04.webp",
+    900,
+    900
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "레나아트",
+    "avatar": "/food/p-c18b55aa.webp",
+    "text": "저처럼 몽골이 그리우신 분들께 추천드려요 😊 … 고기는 매우 부드럽고 특유의 향이 아주 살짝 있어요",
+    "date": "2026-08-30",
+    "url": "https://cafe.naver.com/amateurmagician/107044"
+   }
+  ]
+ },
+ {
+  "id": "f-56b7bc31",
+  "kind": "food",
+  "name": "청담여제갈비",
+  "type": "쌈밥·찌개",
+  "zone": "cheongdam",
+  "address": "강남구 삼성로149길 6 1층",
+  "pitch": "갤러리 투어 중에 깔끔한 집밥 먹고 싶다면 여기! 혼자면 청국장이나 차돌된장찌개 추천해요.",
+  "photos": [
+   [
+    "/food/106693_09.webp",
+    900,
+    675
+   ],
+   [
+    "/food/106693_10.webp",
+    900,
+    675
+   ],
+   [
+    "/food/106693_08.webp",
+    900,
+    570
+   ],
+   [
+    "/food/106693_01.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "세계여행",
+    "avatar": "/food/p-483a6453.webp",
+    "text": "반찬 깔끔하니 맛나요.",
+    "date": "2026-08-28",
+    "url": "https://cafe.naver.com/amateurmagician/106693"
+   }
+  ]
+ },
+ {
+  "id": "f-e8f16afe",
+  "kind": "cafe",
+  "name": "한옥찻집",
+  "type": "전통찻집",
+  "zone": "insadong",
+  "address": "종로구 인사동14길 12",
+  "pitch": "비 오는 날 운치 최고인 인사동 한옥찻집이에요. 대추차가 죽처럼 진하게 나온대요 🍵",
+  "photos": [
+   [
+    "/food-edit/106157_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/106157_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "이플해",
+    "avatar": "/food/p-4bd5b8da.webp",
+    "text": "한옥이라 꽤 운치있었어요 … 맛도 진해서 아주 좋았어요",
+    "date": "2026-08-24",
+    "url": "https://cafe.naver.com/amateurmagician/106157"
+   }
+  ]
+ },
+ {
+  "id": "f-bfb6b1a8",
+  "kind": "food",
+  "name": "시미즈",
+  "type": "라멘",
+  "zone": "seochon",
+  "address": "신문로빌딩 지하 1층",
+  "pitch": "닭육수로 끓인 깔끔한 시오라멘이에요. 신문로빌딩 왼쪽 계단으로 내려가야 찾을 수 있어요!",
+  "photos": [
+   [
+    "/food/105687_03.webp",
+    900,
+    1600
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "HYEONEE",
+    "avatar": "/food/p-50008586.webp",
+    "text": "자가제면, 깔끔하고 담백한 국물이 인상적이었습니다.",
+    "date": "2026-08-21",
+    "url": "https://cafe.naver.com/amateurmagician/105687"
+   }
+  ]
+ },
+ {
+  "id": "f-98f54b5b",
+  "kind": "food",
+  "name": "팔식당",
+  "type": "삼겹살",
+  "zone": "cheongdam",
+  "address": "강남구 도산대로90길 7 1층",
+  "pitch": "직원분이 다 구워주셔서 손 하나 까딱 안 해도 돼요. 파김치가 다른 반찬을 다 이겨버린대요!",
+  "photos": [
+   [
+    "/food-edit/105294_02.webp",
+    900,
+    416
+   ],
+   [
+    "/food/105294_03.webp",
+    900,
+    1948
+   ],
+   [
+    "/food/105294_04.webp",
+    900,
+    416
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "보들보들 고소고소해요!! 반찬도 아주 정갈하게 잘 나오고 특히 여기는 파김치가 정말 맛있습니다.",
+    "date": "2026-08-19",
+    "url": "https://cafe.naver.com/amateurmagician/105294"
+   }
+  ]
+ },
+ {
+  "id": "f-6a33daa9",
+  "kind": "food",
+  "name": "원주추어탕",
+  "type": "추어탕",
+  "zone": "cheongdam",
+  "address": "강남구 압구정로 224 우미빌딩",
+  "pitch": "잡내가 없어서 추어탕 초보도 괜찮아요. 벽에 걸린 박수근 〈나무와 여인〉도 꼭 보고 오세요 🎨",
+  "photos": [
+   [
+    "/food-edit/105289_03.webp",
+    900,
+    1948
+   ],
+   [
+    "/food-edit/105289_02.webp",
+    900,
+    939
+   ],
+   [
+    "/food-edit/105289_01.webp",
+    900,
+    416
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "잡내하나 없어서 추어탕 못 드시는 분들도 맛있게 드실 수 있는 그런 맛이에요.",
+    "date": "2026-08-19",
+    "url": "https://cafe.naver.com/amateurmagician/105289"
+   }
+  ]
+ },
+ {
+  "id": "f-a865e620",
+  "kind": "food",
+  "name": "오르노 마곡점",
+  "type": "피자",
+  "zone": "magok",
+  "address": "강서구 마곡중앙로 105-7 케이스퀘어 마곡 타워 1동(디동) 1층",
+  "pitch": "달콤짭짤한 참외피자 드셔보셨어요? 🍈 여름에만 나오는 재미난 메뉴라 새로운 맛 좋아하면 추천!",
+  "photos": [
+   [
+    "/food-edit/105068_03.webp",
+    900,
+    507
+   ],
+   [
+    "/food/105068_01.webp",
+    900,
+    1201
+   ],
+   [
+    "/food-edit/105068_05.webp",
+    900,
+    507
+   ],
+   [
+    "/food/105068_04.webp",
+    900,
+    507
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "위대한 하루",
+    "avatar": "/food/p-5ff35768.webp",
+    "text": "저는 여름에만 맛볼수있는 재미난 맛이라 만족스러웠습니다",
+    "date": "2026-08-18",
+    "url": "https://cafe.naver.com/amateurmagician/105068"
+   }
+  ]
+ },
+ {
+  "id": "f-28e0323c",
+  "kind": "food",
+  "name": "전주만나식당",
+  "type": "칼국수·찰밥",
+  "zone": "insadong",
+  "address": "남대문 칼국수골목",
+  "pitch": "찰밥에 냉면, 칼국수까지 나오는데 1만 2천 원이에요! 남대문시장 인심에 반하고 와요.",
+  "photos": [
+   [
+    "/food/105088_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "꼬닥꼬닥",
+    "avatar": "/food/p-ac9b31a6.webp",
+    "text": "찰밥한그릇 싸주시는 인심까지 … 이게 모두12000원이래요",
+    "date": "2026-08-18",
+    "url": "https://cafe.naver.com/amateurmagician/105088"
+   }
+  ]
+ },
+ {
+  "id": "f-e8ec9d2b",
+  "kind": "food",
+  "name": "이문면옥",
+  "type": "냉면",
+  "zone": "seochon",
+  "address": "광화문 디팰리스 지하 1층",
+  "pitch": "고소한 기름냉면에 숯불고기가 같이 나와요. 끝에 살짝 물릴 수 있으니 매콤냉면이랑 나눠 드세요!",
+  "photos": [
+   [
+    "/food/104974_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/105073_04.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/105073_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/105073_03.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "찰라",
+    "avatar": "/food/p-532f00c4.webp",
+    "text": "그런데 양념이 (마니) 맵다 고기랑 먹으면 딱이다!! 그래서 물비빔냉면이란 하이브리드가 있어요!! ㅎ",
+    "date": "2026-08-18",
+    "url": "https://cafe.naver.com/amateurmagician/105073"
+   },
+   {
+    "by": "투썬즈맘",
+    "avatar": "/food/p-c810c65c.webp",
+    "text": "냉면을 시키면 숯불고기도 나와요. … 다음에 가면 물비빔냉면 먹고 싶어요.",
+    "date": "2026-08-17",
+    "url": "https://cafe.naver.com/amateurmagician/104974"
+   }
+  ]
+ },
+ {
+  "id": "f-205fa710",
+  "kind": "cafe",
+  "name": "부빙",
+  "type": "빙수",
+  "zone": "pyeongchang",
+  "address": "종로구 창의문로 136 부빙",
+  "pitch": "부암동 가면 1인 1빙수 하는 거 아시죠? 양이 넉넉한 인기 빙수집이라 대기가 있을 수 있어요 🍧",
+  "photos": [
+   [
+    "/food-edit/105020_15.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/105020_12.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "파랑새홍",
+    "avatar": "/food/p-28ebb6a6.webp",
+    "text": "딸기 압승. … 딸기가 더 맛있는데요 양이 현격히 적어요.",
+    "date": "2026-08-17",
+    "url": "https://cafe.naver.com/amateurmagician/105020"
+   }
+  ]
+ },
+ {
+  "id": "f-8472a4de",
+  "kind": "food",
+  "name": "부엉이산장 청류 압구정로데오점",
+  "type": "전통주점",
+  "zone": "cheongdam",
+  "address": "강남구 압구정로50길 25 지상2층",
+  "pitch": "산장 분위기에 전통주 종류가 많아요. 20명까지 단체석도 있어서 뒤풀이 장소로 딱이에요!",
+  "photos": [
+   [
+    "/food/104915_11.webp",
+    900,
+    1008
+   ],
+   [
+    "/food-edit/104915_09.webp",
+    900,
+    1016
+   ],
+   [
+    "/food/104915_08.webp",
+    900,
+    1031
+   ],
+   [
+    "/food-edit/104915_05.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "제타",
+    "avatar": "/food/p-c2025a33.webp",
+    "text": "인테리어가 진짜 산장 분위기 입니다.^^ … 여튼 압구정쪽에서 좀 많은 인원이 가기에 좋아 보였습니다.",
+    "date": "2026-08-17",
+    "url": "https://cafe.naver.com/amateurmagician/104915"
+   }
+  ]
+ },
+ {
+  "id": "f-dcc21d99",
+  "kind": "food",
+  "name": "우래옥",
+  "type": "평양냉면",
+  "zone": "insadong",
+  "address": "중구 창경궁로 62-29",
+  "pitch": "평양냉면 좋아하면 한 번은 가야죠! 웨이팅이 정말 길어서 주말엔 9시쯤부터 줄 선대요.",
+  "photos": [
+   [
+    "/food-edit/102727_01.webp",
+    736,
+    601
+   ],
+   [
+    "/food-edit/102727_02.webp",
+    735,
+    928
+   ],
+   [
+    "/food/104932_01.webp",
+    900,
+    1176
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "뮤제타",
+    "avatar": "/food/p-44152e75.webp",
+    "text": "진한 육수, 배와 배추 고명, 보드라운 고기, 끝맛에 감도는 감칠 맛과 단 맛. 덕분에 평랭 처음 먹는 제 친구도 마지막 드링킹으로 마무리합니다.",
+    "date": "2026-08-17",
+    "url": "https://cafe.naver.com/amateurmagician/104932"
+   },
+   {
+    "by": "berry",
+    "avatar": "/food/p-5076e333.webp",
+    "text": "우래옥은 웨이팅 너무 길어서 시간대를 잘 생각하고 가셔야해요",
+    "date": "2026-08-07",
+    "url": "https://cafe.naver.com/amateurmagician/102727"
+   }
+  ]
+ },
+ {
+  "id": "f-8f9d9ac7",
+  "kind": "food",
+  "name": "맘스키친",
+  "type": "일본 가정식",
+  "zone": "pyeongchang",
+  "address": "부암동",
+  "pitch": "자극적이지 않은 일본식 집밥이에요. 여름엔 히야시츄카 추천! 11시 반 오픈 맞춰 가세요.",
+  "photos": [
+   [
+    "/food-edit/104850_01.webp",
+    900,
+    1526
+   ],
+   [
+    "/food/104361_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/104361_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "반달이",
+    "avatar": "/food/p-a2c5d7fa.webp",
+    "text": "맘스키친은 자극적이지 않고 담백한 일본식 가정식 집밥이에요.",
+    "date": "2026-08-16",
+    "url": "https://cafe.naver.com/amateurmagician/104850"
+   },
+   {
+    "by": "우피치",
+    "avatar": "/food/p-549774ba.webp",
+    "text": "서울미술관 맛집으로 소문자자함 . … 이집 다른 메뉴도 다 맛보고 싶어요 .",
+    "date": "2026-08-14",
+    "url": "https://cafe.naver.com/amateurmagician/104361"
+   }
+  ]
+ },
+ {
+  "id": "f-ec35ac23",
+  "kind": "food",
+  "name": "한성칼국수 논현본점",
+  "type": "칼국수",
+  "zone": "cheongdam",
+  "address": "강남구 언주로148길 14 청호상가빌딩 가동 2층",
+  "pitch": "1983년부터 이어온 집이에요. 국물이 맑고 시원해서 비 올 것 같은 날에 정말 잘 어울려요.",
+  "photos": [
+   [
+    "/food/104609_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/104609_04.webp",
+    900,
+    719
+   ],
+   [
+    "/food/104609_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "반딧불",
+    "avatar": "/food/p-bba8856a.webp",
+    "text": "일반적인 칼국수와는 조금 다르게 국물이 맑고 깔끔해서 정말 맛있게 먹었습니다.",
+    "date": "2026-08-15",
+    "url": "https://cafe.naver.com/amateurmagician/104609"
+   }
+  ]
+ },
+ {
+  "id": "f-45c3cb7d",
+  "kind": "food",
+  "name": "진미평양냉면",
+  "type": "평양냉면",
+  "zone": "cheongdam",
+  "address": "강남구 학동로 305-3",
+  "pitch": "냉면집인데 만두도 정~말 맛있어요! 넷이 가면 냉면 두 그릇에 만두 두 접시 조합 추천해요.",
+  "photos": [
+   [
+    "/food/104341_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/104341_04.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/104341_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/104341_01.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "제씨킴",
+    "avatar": "/food/p-d248e4cb.webp",
+    "text": "냉면집인데 왜 '만두인기 맛집' 이라고 되어있지? 궁금증에 만두도 시켜 먹었더니, 웬걸 '만두맛집' 맞습니다.",
+    "date": "2026-08-14",
+    "url": "https://cafe.naver.com/amateurmagician/104341"
+   }
+  ]
+ },
+ {
+  "id": "f-50b3464f",
+  "kind": "food",
+  "name": "광평",
+  "type": "제주 흑돼지",
+  "zone": "gangnam",
+  "address": "삼성역",
+  "pitch": "다 구워주는 제주 흑돼지에 밑반찬이 한정식 수준이에요. 가격은 좀 있어요! 예약 추천.",
+  "photos": [
+   [
+    "/food-edit/104396_02.webp",
+    900,
+    852
+   ],
+   [
+    "/food-edit/104396_03.webp",
+    900,
+    619
+   ],
+   [
+    "/food-edit/104396_01.webp",
+    900,
+    950
+   ],
+   [
+    "/food-edit/104396_04.webp",
+    900,
+    870
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "재클린",
+    "avatar": "/food/p-29bcf481.webp",
+    "text": "토종 제주 흑돼지 맛이 보통 고기집과 달리 너무 맛있어요. 젤 감동은 밑반찬 수준이 한정식 퀄리티예요.",
+    "date": "2026-08-14",
+    "url": "https://cafe.naver.com/amateurmagician/104396"
+   }
+  ]
+ },
+ {
+  "id": "f-3d98fe90",
+  "kind": "food",
+  "name": "한강 손만두",
+  "type": "만두",
+  "zone": "hannam",
+  "address": "이촌역 3-1번 출구 시장 안",
+  "pitch": "새우 한 마리씩 들어간 부추고기만두가 있어요. 자리가 적으니 포장해서 한강 가는 거 추천!",
+  "photos": [
+   [
+    "/food-edit/104167_01.webp",
+    900,
+    1851
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "반달이",
+    "avatar": "/food/p-a2c5d7fa.webp",
+    "text": "한강 가실 때 포장해서 간식으로 드셔도 좋을꺼 같아요. … 간도 슴슴하고 건강한 만두맛이에요.",
+    "date": "2026-08-13",
+    "url": "https://cafe.naver.com/amateurmagician/104167"
+   }
+  ]
+ },
+ {
+  "id": "f-6db2f6c6",
+  "kind": "cafe",
+  "name": "오리지널팬케이크하우스 세종문화회관점",
+  "type": "팬케이크",
+  "zone": "seochon",
+  "address": "종로구 세종대로 175 세종문화회관 2층",
+  "pitch": "세종문화회관 미술관에서 엘리베이터로 바로! 바나나 팬케이크에 커피는 무한리필이에요 🥞",
+  "photos": [
+   [
+    "/food/103885_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/103885_04.webp",
+    900,
+    675
+   ],
+   [
+    "/food/103885_09.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "단비",
+    "avatar": "/food/p-32f3dee4.webp",
+    "text": "바나나 팬케이크 넘 맛있어요! … 콥샐러드와 해쉬브라운 추천입니다^^",
+    "date": "2026-08-12",
+    "url": "https://cafe.naver.com/amateurmagician/103885"
+   }
+  ]
+ },
+ {
+  "id": "f-d1e8d608",
+  "kind": "food",
+  "name": "청와옥 본점",
+  "type": "순대국",
+  "zone": "songpa",
+  "address": "송파구 위례성대로 48 반도빌딩 1층",
+  "pitch": "순대국집인데 오징어볶음이 어나더레벨이래요. 줄 안 서려면 11시 전에 도착하세요!",
+  "photos": [
+   [
+    "/food-edit/103696_02.webp",
+    900,
+    1948
+   ],
+   [
+    "/food/103696_03.webp",
+    900,
+    1328
+   ],
+   [
+    "/food-edit/103696_01.webp",
+    900,
+    416
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "오징어도 굉장히 야들야들하고 보들보들해서 씹는데 너무너무 좋았습니다.",
+    "date": "2026-08-11",
+    "url": "https://cafe.naver.com/amateurmagician/103696"
+   }
+  ]
+ },
+ {
+  "id": "f-88a2447e",
+  "kind": "food",
+  "name": "허머스키친",
+  "type": "중동 음식",
+  "zone": "gangnam",
+  "address": "파르나스몰",
+  "pitch": "향신료가 세지 않아서 중동 음식 처음이어도 괜찮아요. 치킨 샐러드랑 버터치킨 추천, 가격도 착해요!",
+  "photos": [
+   [
+    "/food/103575_02.webp",
+    900,
+    1599
+   ],
+   [
+    "/food/103575_01.webp",
+    900,
+    507
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "아티스트",
+    "avatar": "/food/p-136295f8.webp",
+    "text": "중동 음식이지만 향신료가 강하지 않고 헬씨 푸드를 지향한다고 해요. … 가격도 아주 착해요.",
+    "date": "2026-08-10",
+    "url": "https://cafe.naver.com/amateurmagician/103575"
+   }
+  ]
+ },
+ {
+  "id": "f-8d9f6429",
+  "kind": "food",
+  "name": "이태원우육미엔",
+  "type": "우육면·중식",
+  "zone": "hannam",
+  "address": "용산구 이태원로55가길 26-8",
+  "pitch": "리움 보고 가면 딱! 여름 한정 중화냉면에 새우어향가지 조합이 최고예요.",
+  "photos": [
+   [
+    "/food/102859_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/102859_04.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "까비",
+    "avatar": "/food/p-9bd5fa80.webp",
+    "text": "냉면 먹을때 우뭇가사리를 함께 먹으세요! … 매콤한 맛을 원한다면 고추도 함께 ~^^",
+    "date": "2026-08-08",
+    "url": "https://cafe.naver.com/amateurmagician/102859"
+   }
+  ]
+ },
+ {
+  "id": "f-620cb68c",
+  "kind": "food",
+  "name": "테이크",
+  "type": "뷔페",
+  "zone": "insadong",
+  "address": "종각역 5번 출구 지하",
+  "pitch": "평일 런치가 2만 원대라 가성비 좋은 뷔페예요. 대기가 기니 오픈런이나 1시 이후에 가세요!",
+  "photos": [
+   [
+    "/food/103010_06.webp",
+    900,
+    1599
+   ],
+   [
+    "/food/103010_11.webp",
+    900,
+    1599
+   ],
+   [
+    "/food/103010_10.webp",
+    900,
+    507
+   ],
+   [
+    "/food-edit/103010_09.webp",
+    900,
+    507
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "써니",
+    "avatar": "/food/p-4d568c7e.webp",
+    "text": "비슷한 가격대의 뷔페들 중에서는 여기가 제일 좋았어요 … 아이스크림이랑 커피까지 가성비 좋게 잘 먹었습니다~",
+    "date": "2026-08-08",
+    "url": "https://cafe.naver.com/amateurmagician/103010"
+   }
+  ]
+ },
+ {
+  "id": "f-d84247ca",
+  "kind": "food",
+  "name": "밥+",
+  "type": "집밥",
+  "zone": "seochon",
+  "address": "종로구 옥인길 9",
+  "pitch": "서촌에서 건강한 집밥 먹고 싶을 때 가보세요. 반찬을 따로 팔 만큼 반찬이 맛있는 집이에요!",
+  "photos": [
+   [
+    "/food/102805_03.webp",
+    900,
+    675
+   ],
+   [
+    "/food/102805_02.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/102805_04.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/102805_05.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "나달리",
+    "avatar": "/food/p-e7347521.webp",
+    "text": "하나하나 더 정성이 느껴지는 음식들이였습니다^^ 다음에 먹을메뉴도 찜 하고 나왔어요.",
+    "date": "2026-08-07",
+    "url": "https://cafe.naver.com/amateurmagician/102805"
+   }
+  ]
+ },
+ {
+  "id": "f-a0641e78",
+  "kind": "food",
+  "name": "을지면옥",
+  "type": "평양냉면",
+  "zone": "insadong",
+  "address": "종로구 삼일대로30길 12",
+  "pitch": "고춧가루랑 파 고명 올린 슴슴한 냉면이에요. 면 삶기가 일정해서 믿고 가는 집이래요.",
+  "photos": [
+   [
+    "/food-edit/102726_02.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "뮤제타",
+    "avatar": "/food/p-44152e75.webp",
+    "text": "저는 을지면옥이 웨이팅이나 면의 삶기의 일정한 편이라던가의 요소로 살짝 더 좋은 것 같습니다",
+    "date": "2026-08-07",
+    "url": "https://cafe.naver.com/amateurmagician/102726"
+   }
+  ]
+ },
+ {
+  "id": "f-a29c77b0",
+  "kind": "food",
+  "name": "정인면옥 본점",
+  "type": "평양냉면",
+  "zone": "yeouido",
+  "address": "영등포구 국회대로76길 10 기독교침례회총회빌딩 1층",
+  "pitch": "서걱한 오이에 툭 끊어지는 메밀면이 좋아요. 여의도 벚꽃놀이 가는 날 같이 들러보세요 🌸",
+  "photos": [
+   [
+    "/food-edit/102726_07.webp",
+    900,
+    703
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "뮤제타",
+    "avatar": "/food/p-44152e75.webp",
+    "text": "서걱서걱 씹히는 오이랑 무심히 끊어지는 메밀의 식감이 좋습니다",
+    "date": "2026-08-07",
+    "url": "https://cafe.naver.com/amateurmagician/102726"
+   }
+  ]
+ },
+ {
+  "id": "f-ef882adf",
+  "kind": "food",
+  "name": "서령 본점",
+  "type": "평양냉면",
+  "zone": "hannam",
+  "address": "중구 소월로 10 1층",
+  "pitch": "슴슴하고 담백한 메밀 냉면에 제육도 실해요. 예약 없이 가면 2시간 넘게 기다릴 수도 있어요!",
+  "photos": [
+   [
+    "/food/101730_01.webp",
+    900,
+    1044
+   ],
+   [
+    "/food/102726_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/101730_03.webp",
+    900,
+    619
+   ],
+   [
+    "/food-edit/101730_02.webp",
+    900,
+    816
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "뮤제타",
+    "avatar": "/food/p-44152e75.webp",
+    "text": "제육이 아주 실합니다.",
+    "date": "2026-08-07",
+    "url": "https://cafe.naver.com/amateurmagician/102726"
+   },
+   {
+    "by": "멋진꿈",
+    "avatar": "/food/p-27625177.webp",
+    "text": "면은 메밀면이라 툭툭 잘 끊어지고요, 국물은 슴슴하니 담백한 것이 맘에 듭니다. 함께 시킨 만두도 맛있네요.속도 실하고 크기도 제법 큽니다.",
+    "date": "2026-08-01",
+    "url": "https://cafe.naver.com/amateurmagician/101730"
+   }
+  ]
+ },
+ {
+  "id": "f-8f84914e",
+  "kind": "food",
+  "name": "능라도 삼성점",
+  "type": "평양냉면",
+  "zone": "gangnam",
+  "address": "강남구 삼성로 534 싹아트센터 1층",
+  "pitch": "냉면도 냉면인데 만두를 꼭 먹어야 하는 집이래요. 코엑스 쪽 전시 보는 날 가보세요!",
+  "photos": [
+   [
+    "/food/102726_10.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "뮤제타",
+    "avatar": "/food/p-44152e75.webp",
+    "text": "여기 만두는 꼭 드셔야 합니다 ^^",
+    "date": "2026-08-07",
+    "url": "https://cafe.naver.com/amateurmagician/102726"
+   }
+  ]
+ },
+ {
+  "id": "f-480fe100",
+  "kind": "food",
+  "name": "알라보 서울역점",
+  "type": "샐러드",
+  "zone": "hannam",
+  "address": "서울역 그랜드센트럴",
+  "pitch": "곡물이 들어가서 든든한 샐러드예요 💚 소스 세 가지를 원하는 만큼 담을 수 있어요!",
+  "photos": [
+   [
+    "/food/102739_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/102739_02.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/102739_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/102739_06.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "해이즐",
+    "avatar": "/food/p-29b3847b.webp",
+    "text": "요기 맛도리에요 💚 메인토핑은 다르고 기본 구성은 비슷해요",
+    "date": "2026-08-07",
+    "url": "https://cafe.naver.com/amateurmagician/102739"
+   }
+  ]
+ },
+ {
+  "id": "f-66c25103",
+  "kind": "food",
+  "name": "설이동",
+  "type": "냉칼국수",
+  "zone": "seochon",
+  "address": "광화문 KT 건물 뒤편",
+  "pitch": "평양냉면 육수 맛 나는 냉칼국수라니 궁금하죠? 국물부터 먼저 드시고 오징어우엉전도 꼭 시키세요!",
+  "photos": [
+   [
+    "/food-edit/102385_01.webp",
+    900,
+    647
+   ],
+   [
+    "/food-edit/102385_02.webp",
+    900,
+    1599
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "술솨",
+    "avatar": "/food/p-a5cb5973.webp",
+    "text": "혼밥갔다 맛있어서 또 친구랑 같이 갔네요",
+    "date": "2026-08-05",
+    "url": "https://cafe.naver.com/amateurmagician/102385"
+   }
+  ]
+ },
+ {
+  "id": "f-e178f2c0",
+  "kind": "food",
+  "name": "고든램지버거",
+  "type": "수제버거",
+  "zone": "songpa",
+  "address": "롯데월드몰",
+  "pitch": "포레스트버거는 맛있는데 3만 4천 원이라 큰맘 먹어야 해요 😂 부라타치즈 샐러드도 추천!",
+  "photos": [
+   [
+    "/food/102382_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/102382_02.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/102382_03.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "해이즐",
+    "avatar": "/food/p-29b3847b.webp",
+    "text": "포레스트버거와 부라타치즈샐러드 먹었는데요, 둘다 맛도리였어요 😊",
+    "date": "2026-08-05",
+    "url": "https://cafe.naver.com/amateurmagician/102382"
+   }
+  ]
+ },
+ {
+  "id": "f-9cfedc2b",
+  "kind": "food",
+  "name": "동백식당",
+  "type": "고기국수",
+  "zone": "samcheong",
+  "address": "종로구 윤보선길 10 9호 동백식당",
+  "pitch": "안국역 바로 앞 제주식 고기국수예요. 맑고 감칠맛 나는 국물이라 평양냉면 좋아하면 취향저격!",
+  "photos": [
+   [
+    "/food-edit/102159_03.webp",
+    900,
+    1948
+   ],
+   [
+    "/food-edit/102159_01.webp",
+    900,
+    1948
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "일단 깍두기 엄청 아삭아삭하고 매콤합니다. … 주문후 10분 정도 걸려서 나왔고 엄청 뜨끈뜨끈하고 좋았어요.",
+    "date": "2026-08-04",
+    "url": "https://cafe.naver.com/amateurmagician/102159"
+   }
+  ]
+ },
+ {
+  "id": "f-35e94111",
+  "kind": "food",
+  "name": "먼치",
+  "type": "파스타",
+  "zone": "hannam",
+  "address": "용산구 한강대로38가길 7-26 MUNCH",
+  "pitch": "또 먹고 싶다는 파스타 맛집이에요. 양이 많지 않으니 여럿이 가서 이것저것 시켜보세요!",
+  "photos": [
+   [
+    "/food/102126_02.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/102126_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "뮤제타",
+    "avatar": "/food/p-44152e75.webp",
+    "text": "컬리플라워 카넬로니와 스파이시 쉬림프 파스타를 먹었어요. 또 먹고 싶은 맛!!",
+    "date": "2026-08-04",
+    "url": "https://cafe.naver.com/amateurmagician/102126"
+   }
+  ]
+ },
+ {
+  "id": "f-ec5b6cd0",
+  "kind": "cafe",
+  "name": "오설록티하우스 용산파크점",
+  "type": "티하우스",
+  "zone": "hannam",
+  "address": "용산구 한강대로 100",
+  "pitch": "아모레퍼시픽미술관 건물에 있어서 전시 보고 바로 티타임! 말차 샘플러랑 청우롱 추천해요 🍵",
+  "photos": [
+   [
+    "/food/102126_04.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "뮤제타",
+    "avatar": "/food/p-44152e75.webp",
+    "text": "오설록 티하우스엔 향기로운 차들이 참으로 다양합니다 ^^",
+    "date": "2026-08-04",
+    "url": "https://cafe.naver.com/amateurmagician/102126"
+   }
+  ]
+ },
+ {
+  "id": "f-fc676eb8",
+  "kind": "cafe",
+  "name": "카페 오쁘띠베르",
+  "type": "디저트·차",
+  "zone": "seochon",
+  "address": "종로구 자하문로 47-1 1층 카페",
+  "pitch": "레몬타르트도 맛있는데 제대로 우린 냉차가 더 인상적이었대요. 서촌 디저트 코스로 추천!",
+  "photos": [
+   [
+    "/food-edit/101991_04.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "뮤제타",
+    "avatar": "/food/p-44152e75.webp",
+    "text": "전 여기 점수 더 주고 싶은 게 청차, 홍차 시켰는데 티백말고 루스티를 제대로 우려서 얼음가득 냉차로 마시게 해 줍니다.",
+    "date": "2026-08-03",
+    "url": "https://cafe.naver.com/amateurmagician/101991"
+   }
+  ]
+ },
+ {
+  "id": "f-8563b3bb",
+  "kind": "food",
+  "name": "중앙감속기",
+  "type": "퓨전 중식",
+  "zone": "seongsu",
+  "address": "성동구 성수일로6길 7-1 1층 중앙감속기",
+  "pitch": "최현석 셰프님의 성수동 퓨전 중식당이에요. 예약금이랑 식사 시간 제한이 있으니 확인하고 가세요!",
+  "photos": [
+   [
+    "/food-edit/102009_06.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/102009_04.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "단비",
+    "avatar": "/food/p-32f3dee4.webp",
+    "text": "그래도 한번 가볼만은 한것 같습니다^^ 직원들도 친절했어요^^",
+    "date": "2026-08-03",
+    "url": "https://cafe.naver.com/amateurmagician/102009"
+   }
+  ]
+ },
+ {
+  "id": "f-8d869ebb",
+  "kind": "food",
+  "name": "난포 한남",
+  "type": "퓨전 한식",
+  "zone": "hannam",
+  "address": "용산구 이태원로49길 18 B1, 1F",
+  "pitch": "묵은지육회랑 새우감자전 강추! 셋이 세 개는 살짝 모자라니 넉넉히 시키세요.",
+  "photos": [
+   [
+    "/food/101983_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/101983_02.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "뮤제타",
+    "avatar": "/food/p-44152e75.webp",
+    "text": "묵은지육회랑 수란 깨서 소스처럼 발라먹는 새우감자전 저는 강추입니다!!!",
+    "date": "2026-08-03",
+    "url": "https://cafe.naver.com/amateurmagician/101983"
+   }
+  ]
+ },
+ {
+  "id": "f-2d0ab111",
+  "kind": "food",
+  "name": "가메골손왕만두 남대문본점",
+  "type": "만두·칼국수",
+  "zone": "insadong",
+  "address": "중구 남대문시장4길 42",
+  "pitch": "왕만두에 칼국수까지 1만 3천 원이면 든든해요. 줄 보고 놀라지 마세요, 3층까지 자리 있어요!",
+  "photos": [
+   [
+    "/food-edit/101956_01.webp",
+    900,
+    1948
+   ],
+   [
+    "/food-edit/101956_02.webp",
+    900,
+    1069
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "일단 가성비가 좋아요. … 신세계본점 더 리저브에서 전시 관람 후 들르시기 좋은 위치에요.",
+    "date": "2026-08-03",
+    "url": "https://cafe.naver.com/amateurmagician/101956"
+   }
+  ]
+ },
+ {
+  "id": "f-4beda33d",
+  "kind": "food",
+  "name": "파작 여의도점",
+  "type": "피자·샌드위치",
+  "zone": "yeouido",
+  "address": "영등포구 63로 50 퐁피두센터 G층",
+  "pitch": "퐁피두 전시 전후로 간편하게 먹기 좋아요. 잠봉 트러플 허니버터 추천! 자리가 좁으니 자리부터 잡으세요.",
+  "photos": [
+   [
+    "/food/101794_04.webp",
+    900,
+    1500
+   ],
+   [
+    "/food-edit/99164_11.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/101794_05.webp",
+    900,
+    507
+   ],
+   [
+    "/food/99164_15.webp",
+    512,
+    512
+   ],
+   [
+    "/food/99164_10.webp",
+    900,
+    1067
+   ],
+   [
+    "/food-edit/101794_01.webp",
+    900,
+    507
+   ],
+   [
+    "/food-edit/96065_01.webp",
+    900,
+    1192
+   ],
+   [
+    "/food/99164_02.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "위대한 하루",
+    "avatar": "/food/p-5ff35768.webp",
+    "text": "사실 4가지 다 맛있어서 아랫줄 3가지 메뉴도 클리어하러 가야겠습니다ㅎㅎ",
+    "date": "2026-08-02",
+    "url": "https://cafe.naver.com/amateurmagician/101794"
+   },
+   {
+    "by": "에이미",
+    "avatar": "/food/p-b38d705f.webp",
+    "text": "도우가 얇고 엄청 바삭하구요!! … 이 메뉴는 꼭 드셔보세요!!",
+    "date": "2026-07-10",
+    "url": "https://cafe.naver.com/amateurmagician/99164"
+   },
+   {
+    "by": "술솨",
+    "avatar": "/food/p-a5cb5973.webp",
+    "text": "깔끔하고 맛있어요. … 전 잠봉 트러플 허니버터가 더 맛있어요.",
+    "date": "2026-06-14",
+    "url": "https://cafe.naver.com/amateurmagician/96065"
+   }
+  ]
+ },
+ {
+  "id": "f-9c7c95af",
+  "kind": "food",
+  "name": "차라리",
+  "type": "한식 요리주점",
+  "zone": "cheongdam",
+  "address": "강남구 선릉로157길 14-8 차라리 압구정로데오",
+  "pitch": "디너만 하는 한식 다이닝 주점이에요. 열무김치까지 직접 만들고 술도 테이스팅해볼 수 있대요!",
+  "photos": [
+   [
+    "/food-edit/101903_07.webp",
+    900,
+    1599
+   ],
+   [
+    "/food/101903_08.webp",
+    900,
+    1549
+   ],
+   [
+    "/food/101903_10.webp",
+    900,
+    539
+   ],
+   [
+    "/food-edit/101903_01.webp",
+    900,
+    1548
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "써니",
+    "avatar": "/food/p-4d568c7e.webp",
+    "text": "한식을 기본으로 동서양의 조화가 잘 어우러진, 요리 밸런스가 아주 좋은 음식들이었어요 직원들도 친절하고 훈남들^^",
+    "date": "2026-08-02",
+    "url": "https://cafe.naver.com/amateurmagician/101903"
+   }
+  ]
+ },
+ {
+  "id": "f-428e1315",
+  "kind": "food",
+  "name": "고려삼계탕",
+  "type": "삼계탕",
+  "zone": "seochon",
+  "address": "중구 서소문로11길 1",
+  "pitch": "1960년부터 이어온 삼계탕집이에요. 파 듬뿍 올라간 국물로 더운 날 몸보신해보세요!",
+  "photos": [
+   [
+    "/food-edit/101892_03.webp",
+    640,
+    800
+   ],
+   [
+    "/food-edit/101892_06.webp",
+    640,
+    800
+   ],
+   [
+    "/food/101892_02.webp",
+    640,
+    512
+   ],
+   [
+    "/food/101892_01.webp",
+    640,
+    800
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "바람은",
+    "avatar": "/food/p-dd26689a.webp",
+    "text": "제씨킴님의 퀴즈와 벌칙 덕분에 맛나게 보양하고 왔습니다~ 이런 벌칙 자주 받아도 좋을 것 같아요.",
+    "date": "2026-08-02",
+    "url": "https://cafe.naver.com/amateurmagician/101892"
+   }
+  ]
+ },
+ {
+  "id": "f-8d91e731",
+  "kind": "food",
+  "name": "드래프트128",
+  "type": "스포츠펍",
+  "zone": "yeouido",
+  "address": "영등포구 여의대로 128 LG트윈타워 서관 B1 DRAFT 128",
+  "pitch": "야구는 300인치 스크린으로 봐야죠 ⚾ 치킨도 좋지만 얼큰한 해장파스타를 추천한대요!",
+  "photos": [
+   [
+    "/food-edit/101663_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/101663_04.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/101663_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "연지빛",
+    "avatar": "/food/p-e849e283.webp",
+    "text": "여기 피자도 맛있고 추천은 해장파스타에요 ㅋㅋ 얼큰한 국물 파스타 좋아요 ㅋㅋ",
+    "date": "2026-07-31",
+    "url": "https://cafe.naver.com/amateurmagician/101663"
+   }
+  ]
+ },
+ {
+  "id": "f-9ff713db",
+  "kind": "food",
+  "name": "어제연 청담",
+  "type": "장어탕",
+  "zone": "cheongdam",
+  "address": "강남구 압구정로79길 19 2층 201호",
+  "pitch": "청담에서 장어탕이 1만 5천 원! 잡내 없이 녹진해서 갤러리 투어 중에 기력 충전하기 좋아요.",
+  "photos": [
+   [
+    "/food-edit/101623_01.webp",
+    900,
+    416
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "반찬도 하나같이 맛있어요. … 열무김치가 특히 시원하고 개운했습니다.",
+    "date": "2026-07-31",
+    "url": "https://cafe.naver.com/amateurmagician/101623"
+   }
+  ]
+ },
+ {
+  "id": "f-50f5dd9c",
+  "kind": "food",
+  "name": "들밥차반 신사점",
+  "type": "한정식",
+  "zone": "cheongdam",
+  "address": "도산공원 부근",
+  "pitch": "한상 가득 나오고 반찬 리필도 돼요. 한식 좋아하면 실패 없는 선택이에요!",
+  "photos": [
+   [
+    "/food/101664_02.webp",
+    900,
+    667
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "메이킨",
+    "avatar": "/food/p-bfea6440.webp",
+    "text": "푸짐한 한상 차림이 차려지고 반찬도 리필되는 곳.",
+    "date": "2026-07-31",
+    "url": "https://cafe.naver.com/amateurmagician/101664"
+   }
+  ]
+ },
+ {
+  "id": "f-7177bafd",
+  "kind": "cafe",
+  "name": "코제트 도산",
+  "type": "카페",
+  "zone": "cheongdam",
+  "address": "도산공원 부근",
+  "pitch": "강남 갤러리 투어하다 커피 수혈이 필요할 때 들러보세요 ☕",
+  "photos": [
+   [
+    "/food-edit/101664_05.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "메이킨",
+    "avatar": "/food/p-bfea6440.webp",
+    "text": "무더운 날씨에 밥도 먹었으니 커피수혈하러~ [코제트 도산 카페]로 가봅니다.",
+    "date": "2026-07-31",
+    "url": "https://cafe.naver.com/amateurmagician/101664"
+   }
+  ]
+ },
+ {
+  "id": "f-4f488df0",
+  "kind": "food",
+  "name": "진주회관",
+  "type": "콩국수",
+  "zone": "seochon",
+  "address": "중구 세종대로11길 26",
+  "pitch": "소금, 설탕 없이도 진한 콩국수예요. 시립미술관에서 걸어갈 수 있고 줄이 길어도 빨리 빠져요!",
+  "photos": [
+   [
+    "/food-edit/98995_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/98995_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/98995_04.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/101506_03.webp",
+    900,
+    675
+   ],
+   [
+    "/food/98995_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/101506_01.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "호기심",
+    "avatar": "/food/p-ae0ef505.webp",
+    "text": "콩물이 진하고 면발이 쫄깃하고 살아 있어요 … 같이 간 지인도 가격은 좀 있지만 만족 했어요",
+    "date": "2026-07-30",
+    "url": "https://cafe.naver.com/amateurmagician/101506"
+   },
+   {
+    "by": "까비",
+    "avatar": "/food/p-9bd5fa80.webp",
+    "text": "영양만점 콩국수라니 ! … 콩국수 배가 쉽게 꺼지지 않아 ..",
+    "date": "2026-07-08",
+    "url": "https://cafe.naver.com/amateurmagician/98995"
+   }
+  ]
+ },
+ {
+  "id": "f-e1cff1d8",
+  "kind": "food",
+  "name": "레스토랑 주은",
+  "type": "한식 파인다이닝",
+  "zone": "seochon",
+  "address": "종로구 경희궁길 36 8층",
+  "pitch": "기쁜 날 꼭 한번 추천하고 싶은 미쉐린 한식이에요. 셰프님이 직접 축하 인사도 해주셨대요 🎉",
+  "photos": [
+   [
+    "/food-edit/101226_09.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/101226_10.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/101226_11.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/101226_04.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "라파엘라",
+    "avatar": "/food/p-b52a84be.webp",
+    "text": "직원들이 친절하고 음식도 정갈하고 맛있었습니다",
+    "date": "2026-07-28",
+    "url": "https://cafe.naver.com/amateurmagician/101226"
+   }
+  ]
+ },
+ {
+  "id": "f-d48d2282",
+  "kind": "food",
+  "name": "웨스턴차이나",
+  "type": "딤섬",
+  "zone": "hannam",
+  "address": "용산구 독서당로 73",
+  "pitch": "딤섬 때문에 갤러리 투어를 기획했을 정도래요 🥟 여럿이 가서 종류별로 시켜보세요!",
+  "photos": [
+   [
+    "/food/100182_12.webp",
+    466,
+    621
+   ],
+   [
+    "/food/100182_09.webp",
+    900,
+    675
+   ],
+   [
+    "/food/100182_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/100182_01.webp",
+    466,
+    621
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "파랑새홍",
+    "avatar": "/food/p-28ebb6a6.webp",
+    "text": "한국에서 먹는 딤섬은 사이즈가 좀 더 작고 덜 기름져서 따뜻한 차랑 채소랑 먹기 딱 좋았어요.",
+    "date": "2026-07-19",
+    "url": "https://cafe.naver.com/amateurmagician/100182"
+   }
+  ]
+ },
+ {
+  "id": "f-48314cd0",
+  "kind": "food",
+  "name": "긴자료코 강남본점",
+  "type": "돈가스",
+  "zone": "cheongdam",
+  "address": "강남구 압구정로 224 우미빌딩 1층 101호",
+  "pitch": "데미그라스 돈가스 양이 정말 푸짐해요. 바 자리라 혼밥하기도 좋고 서울옥션 가는 날 딱이에요!",
+  "photos": [
+   [
+    "/food/100068_08.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/100068_10.webp",
+    466,
+    621
+   ],
+   [
+    "/food-edit/100068_11.webp",
+    466,
+    621
+   ],
+   [
+    "/food/100068_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "파랑새홍",
+    "avatar": "/food/p-28ebb6a6.webp",
+    "text": "여긴 양이 정말 푸짐한 곳이었어요. … 압구정에서 이 가격으로 식사하다뇨!",
+    "date": "2026-07-18",
+    "url": "https://cafe.naver.com/amateurmagician/100068"
+   }
+  ]
+ },
+ {
+  "id": "f-4e1f7ded",
+  "kind": "food",
+  "name": "하우스오브디라이프스타일키친 원그로브점",
+  "type": "양식",
+  "zone": "magok",
+  "address": "강서구 공항대로 165 원그로브 B동 B1층",
+  "pitch": "사진 잘 나오는 남프랑스 감성 레스토랑이에요 📸 매콤한 붉은대게장 파스타가 진짜 맛있대요!",
+  "photos": [
+   [
+    "/food-edit/93763_11.webp",
+    900,
+    507
+   ],
+   [
+    "/food/99752_14.webp",
+    900,
+    1023
+   ],
+   [
+    "/food-edit/99752_17.webp",
+    900,
+    1599
+   ],
+   [
+    "/food/99752_11.webp",
+    900,
+    1599
+   ],
+   [
+    "/food/99752_13.webp",
+    900,
+    1599
+   ],
+   [
+    "/food/93763_12.webp",
+    900,
+    507
+   ],
+   [
+    "/food/93763_08.webp",
+    900,
+    507
+   ],
+   [
+    "/food/93763_13.webp",
+    900,
+    1599
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "미슈",
+    "avatar": "/food/p-e642e6ab.webp",
+    "text": "예쁘기만하고 맛없을까봐 걱정했는데 맛이 기대 이상으로 괜찮았어요.",
+    "date": "2026-07-15",
+    "url": "https://cafe.naver.com/amateurmagician/99752"
+   },
+   {
+    "by": "위대한 하루",
+    "avatar": "/food/p-5ff35768.webp",
+    "text": "비쥬얼도 좋아요~ … 깔끔하게 클리어하고 왔습니다~",
+    "date": "2026-05-25",
+    "url": "https://cafe.naver.com/amateurmagician/93763"
+   }
+  ]
+ },
+ {
+  "id": "f-b1383bb4",
+  "kind": "food",
+  "name": "종로백부장집 닭한마리",
+  "type": "닭한마리",
+  "zone": "insadong",
+  "address": "종로구 종로5길 42-5 1~2층",
+  "pitch": "국물이 깔끔하고 담백해서 배불리 먹어도 속이 편하대요. 마지막 칼국수 사리는 꼭 추가하세요!",
+  "photos": [
+   [
+    "/food-edit/99719_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/99719_07.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/99719_08.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/99719_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "제씨킴",
+    "avatar": "/food/p-d248e4cb.webp",
+    "text": "국물맛이 깔끔하고 담백해요. 배부르게 먹고 나왔는데도 속이 편안하더라구요.",
+    "date": "2026-07-15",
+    "url": "https://cafe.naver.com/amateurmagician/99719"
+   }
+  ]
+ },
+ {
+  "id": "f-f995bf04",
+  "kind": "food",
+  "name": "유림면",
+  "type": "메밀국수",
+  "zone": "seochon",
+  "address": "중구 서소문로 139-1",
+  "pitch": "1960년부터 이어온 메밀국수 노포예요. 덕수궁이나 시립미술관 전시 보고 들르기 딱 좋아요!",
+  "photos": [
+   [
+    "/food-edit/99482_04.webp",
+    640,
+    800
+   ],
+   [
+    "/food-edit/99482_01.webp",
+    640,
+    800
+   ],
+   [
+    "/food-edit/99482_03.webp",
+    640,
+    800
+   ],
+   [
+    "/food/99482_06.webp",
+    640,
+    800
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "바람은",
+    "avatar": "/food/p-dd26689a.webp",
+    "text": "장국이 조금 짭짤하지만 국물까지 싹 비우게 되네요. … 앞으로도 오래오래 자리를 지켰으면 좋겠어요~",
+    "date": "2026-07-13",
+    "url": "https://cafe.naver.com/amateurmagician/99482"
+   }
+  ]
+ },
+ {
+  "id": "f-6eb7aac5",
+  "kind": "food",
+  "name": "리스토란테 에오",
+  "type": "이탈리안",
+  "zone": "yeouido",
+  "address": "영등포구 여의대로 108 더현대 서울 6층 리스토란테 에오",
+  "pitch": "더현대 6층이라 전시 보고 바로 가기 좋아요. 룸에서 코스로 즐길 수 있어서 생일 같은 날 추천해요 🎂",
+  "photos": [
+   [
+    "/food/99472_12.webp",
+    900,
+    1176
+   ],
+   [
+    "/food-edit/99472_08.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/99472_07.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/99472_09.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "제타",
+    "avatar": "/food/p-c2025a33.webp",
+    "text": "두 분의 직원이 번갈아 서빙해 주셨는데 한 분은 외국분이셔서 영어로 설명을 해주셨어요..ㅎㅎ",
+    "date": "2026-07-13",
+    "url": "https://cafe.naver.com/amateurmagician/99472"
+   }
+  ]
+ },
+ {
+  "id": "f-b2e18619",
+  "kind": "food",
+  "name": "난포 63빌딩",
+  "type": "퓨전 한식",
+  "zone": "yeouido",
+  "address": "영등포구 63로 50 G층",
+  "pitch": "강된장쌈밥은 무조건 시키세요! 슴슴한데 맛깔나고, 돌문어국수도 문어가 넉넉하대요. 점심 피크는 웨이팅 있어요.",
+  "photos": [
+   [
+    "/food-edit/99451_01.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/99451_02.webp",
+    900,
+    675
+   ],
+   [
+    "/food/98250_13.webp",
+    900,
+    840
+   ],
+   [
+    "/food/98250_11.webp",
+    900,
+    757
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "리트리버랜선집사",
+    "avatar": "/food/p-cc0e2046.webp",
+    "text": "두 메뉴 모두 생각보다(?) 너무 맛있어서 다시 가서 다른 메뉴도 먹어보고 싶어졌습니다",
+    "date": "2026-07-12",
+    "url": "https://cafe.naver.com/amateurmagician/99451"
+   },
+   {
+    "by": "에이미",
+    "avatar": "/food/p-b38d705f.webp",
+    "text": "전 정말 맛있었어요!! … 매콤새콤 간이 딱!! 맞는 회국수!!",
+    "date": "2026-07-03",
+    "url": "https://cafe.naver.com/amateurmagician/98250"
+   }
+  ]
+ },
+ {
+  "id": "f-3964c3b7",
+  "kind": "food",
+  "name": "백리향",
+  "type": "중식 코스",
+  "zone": "yeouido",
+  "address": "영등포구 63로 50 한화금융센터_63 57층",
+  "pitch": "창가 자리면 한강 전망이 쫙~ 간이 세지 않고 재료 맛을 살린 중식 코스라 가족 모임에도 좋아요.",
+  "photos": [
+   [
+    "/food-edit/99175_07.webp",
+    900,
+    675
+   ],
+   [
+    "/food/99175_06.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/99175_10.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/99175_13.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "미니",
+    "avatar": "/food/p-c75ace8a.webp",
+    "text": "정말 맛있게 먹었습니다 … 전복은 부들부들하고, 해삼 요리는 안쪽에 새우살이 들어서 더 고소해요",
+    "date": "2026-07-10",
+    "url": "https://cafe.naver.com/amateurmagician/99175"
+   }
+  ]
+ },
+ {
+  "id": "f-c6e8682a",
+  "kind": "food",
+  "name": "갯마을 한강로점",
+  "type": "만둣국·콩국수",
+  "zone": "hannam",
+  "address": "용산구 서빙고로 56",
+  "pitch": "만둣국으로 유명한데 콩국수도 꾸덕하고 진해요. 국중박 전시 본 날 코스로 넣어보세요!",
+  "photos": [
+   [
+    "/food-edit/99012_02.webp",
+    900,
+    1445
+   ],
+   [
+    "/food-edit/99012_01.webp",
+    900,
+    477
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "소심2",
+    "avatar": "/food/p-f1c42ab8.webp",
+    "text": "콩국수 안에 얼음도 들어 있었는데 콩국수 국물이 아주아주 진하면서 꾸덕해서 콩국수를 절반 이상은 먹고 얼음이 녹아야 흐르는 국물처럼 되더라구요.",
+    "date": "2026-07-09",
+    "url": "https://cafe.naver.com/amateurmagician/99012"
+   }
+  ]
+ },
+ {
+  "id": "f-5d34ce3e",
+  "kind": "food",
+  "name": "개미식당",
+  "type": "백반",
+  "zone": "hannam",
+  "address": "서울역 15번 출구 건너",
+  "pitch": "9천 원에 고등어조림이랑 부추전까지 나오는 서울역 백반집이에요. 오징어볶음 추천합니다!",
+  "photos": [
+   [
+    "/food-edit/98844_05.webp",
+    900,
+    900
+   ],
+   [
+    "/food/98844_06.webp",
+    900,
+    900
+   ],
+   [
+    "/food/98844_01.webp",
+    900,
+    900
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "하이퍼소닉",
+    "avatar": "/food/p-8c277dcb.webp",
+    "text": "이게 9천원이라니 요즘 물가에 엄지척 가성비 맞습니다 오징어도 맛있게 간이 쏙 되어 있어요",
+    "date": "2026-07-07",
+    "url": "https://cafe.naver.com/amateurmagician/98844"
+   }
+  ]
+ },
+ {
+  "id": "f-fce547ff",
+  "kind": "food",
+  "name": "모담다이닝 마곡엘지아트센터점",
+  "type": "한식",
+  "zone": "magok",
+  "address": "LG아트센터 서울 3층",
+  "pitch": "창가 뷰가 정말 좋은 한식집이에요. 창가는 금방 차니까 꼭 예약하고 가세요!",
+  "photos": [
+   [
+    "/food-edit/98837_11.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/98837_06.webp",
+    900,
+    675
+   ],
+   [
+    "/food/98837_07.webp",
+    900,
+    675
+   ],
+   [
+    "/food/98837_08.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "제타",
+    "avatar": "/food/p-c2025a33.webp",
+    "text": "창가 자리는 뷰가 너무 좋습니다. … 맛난 밥 먹고 힘냈던 시간이었어요~^^",
+    "date": "2026-07-07",
+    "url": "https://cafe.naver.com/amateurmagician/98837"
+   }
+  ]
+ },
+ {
+  "id": "f-566c526d",
+  "kind": "cafe",
+  "name": "스노우볼",
+  "type": "빙수",
+  "zone": "hannam",
+  "address": "용산구 이촌로65가길 72 동인상가 107호",
+  "pitch": "국중박 보고 건너와서 빙수 한 그릇 어때요? 🍧 직원분 픽은 팥빙수, 우유얼음이 사르르 녹아요.",
+  "photos": [
+   [
+    "/food-edit/98612_05.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/98612_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "까비",
+    "avatar": "/food/p-9bd5fa80.webp",
+    "text": "더울땐 빙수가 최고죠!! … 국중박에서 전시보고 건너오면 좋아요~^^",
+    "date": "2026-07-05",
+    "url": "https://cafe.naver.com/amateurmagician/98612"
+   }
+  ]
+ },
+ {
+  "id": "f-4e46a1b6",
+  "kind": "cafe",
+  "name": "더 커피 (퐁피두센터 한화)",
+  "type": "미술관 카페",
+  "zone": "yeouido",
+  "address": "영등포구 63로 50 63빌딩 별관",
+  "pitch": "미술관 안에서 통유리 정원 뷰 보며 커피 한잔! 전시 여운 즐기기 좋아요 ☕",
+  "photos": [
+   [
+    "/food/98250_21.webp",
+    900,
+    792
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "에이미",
+    "avatar": "/food/p-b38d705f.webp",
+    "text": "더 커피 <The Coffee>도 맛있어요!! 무엇보다 통 유리 정원 뷰 바라보며 커피 한잔 하면 참 기분이 좋더라구요!!",
+    "date": "2026-07-03",
+    "url": "https://cafe.naver.com/amateurmagician/98250"
+   }
+  ]
+ },
+ {
+  "id": "f-0b5c377d",
+  "kind": "food",
+  "name": "중국",
+  "type": "중식",
+  "zone": "seochon",
+  "address": "서촌",
+  "pitch": "서촌에서 줄 없으면 무조건 들어가야 하는 중국집이에요. 짜장면 6천 원! 12시에도 마감될 수 있어요.",
+  "photos": [
+   [
+    "/food/98203_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/98203_07.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/98203_08.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/98203_01.webp",
+    900,
+    854
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "공백",
+    "avatar": "/food/p-03bcc2f1.webp",
+    "text": "중국에 오는 이유는 먹고 나서도 속이 편해요 호옥시 서촌 투어 예정이시면 중국에서 식사부터 하세욘~",
+    "date": "2026-07-03",
+    "url": "https://cafe.naver.com/amateurmagician/98203"
+   }
+  ]
+ },
+ {
+  "id": "f-59d5738c",
+  "kind": "food",
+  "name": "도우룸 광화문",
+  "type": "생면 파스타",
+  "zone": "seochon",
+  "address": "광화문 KT 건물 2층",
+  "pitch": "광화문 광장이 시원하게 내려다보여요. 식전빵이 역대급이라니 런치 코스로 여유 부려보세요!",
+  "photos": [
+   [
+    "/food-edit/98201_11.webp",
+    900,
+    416
+   ],
+   [
+    "/food-edit/98201_07.webp",
+    900,
+    756
+   ],
+   [
+    "/food/96703_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/96703_02.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/96703_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/96703_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/98201_14.webp",
+    900,
+    1311
+   ],
+   [
+    "/food/98201_05.webp",
+    900,
+    1696
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "행복9988",
+    "avatar": "/food/p-8ee09857.webp",
+    "text": "같이 갔던 애들이랑 지금도 얘기하는 게 이 빵이에요. 역대급으로 맛있었던 식전 빵이네요!",
+    "date": "2026-07-03",
+    "url": "https://cafe.naver.com/amateurmagician/98201"
+   },
+   {
+    "by": "레드 몬스테라",
+    "avatar": "/food/p-6246c2ce.webp",
+    "text": "광화문 광장이 시원하게 내려다보이고 음식이 상당히 맛있어요.",
+    "date": "2026-06-20",
+    "url": "https://cafe.naver.com/amateurmagician/96703"
+   }
+  ]
+ },
+ {
+  "id": "f-47316ccc",
+  "kind": "food",
+  "name": "방콕상회",
+  "type": "태국 음식",
+  "zone": "hannam",
+  "address": "용산구 백범로99길 40 102동 114호",
+  "pitch": "태국인 셰프님이 직접 요리하는 삼각지 태국집이에요. 방콕까지 안 가도 현지 맛 느낄 수 있어요 🍜",
+  "photos": [
+   [
+    "/food/98140_23.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/98140_21.webp",
+    900,
+    441
+   ],
+   [
+    "/food-edit/98140_25.webp",
+    900,
+    526
+   ],
+   [
+    "/food-edit/98140_26.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "계절의여왕",
+    "avatar": "/food/p-e0210a70.webp",
+    "text": "맥주나 와인, 칵테일 마시기에 좋은 분위기예요 🍷🥂 … 태국 분위기 느끼시려면 <방콕상회> 방문해 보는 건 어떠세요?",
+    "date": "2026-07-02",
+    "url": "https://cafe.naver.com/amateurmagician/98140"
+   }
+  ]
+ },
+ {
+  "id": "f-3f3c028e",
+  "kind": "cafe",
+  "name": "라 부아뜨 블루",
+  "type": "베이커리",
+  "zone": "seochon",
+  "address": "서촌 박노수미술관 부근",
+  "pitch": "바삭한 크루아상이 맛있는 파란 빵집이에요 🥐 박노수미술관 가는 길에 있어서 쉬어가기 좋아요.",
+  "photos": [
+   [
+    "/food/97932_05.webp",
+    800,
+    1713
+   ],
+   [
+    "/food-edit/97932_03.webp",
+    504,
+    374
+   ],
+   [
+    "/food/97932_11.webp",
+    376,
+    367
+   ],
+   [
+    "/food/97932_01.webp",
+    900,
+    420
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "행복9988",
+    "avatar": "/food/p-8ee09857.webp",
+    "text": "바삭거리는 크로아상이 맛있는 집이에요. … 그 날은 시간이 별로 없어서 사 가지고 나와서 회사로 걸어가며 먹었는데 맛있더라구요!",
+    "date": "2026-07-01",
+    "url": "https://cafe.naver.com/amateurmagician/97932"
+   }
+  ]
+ },
+ {
+  "id": "f-fc5e9488",
+  "kind": "food",
+  "name": "띠넬로 인서울",
+  "type": "이탈리안·와인",
+  "zone": "cheongdam",
+  "address": "강남구 도산대로25길 11 1층",
+  "pitch": "테이블 네 개 정도의 아늑한 이탈리아 와인 아지트예요. 갤러리 투어 끝나고 와인 한잔하기 좋아요 🍷",
+  "photos": [
+   [
+    "/food-edit/97854_27.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/97854_20.webp",
+    900,
+    1188
+   ],
+   [
+    "/food-edit/97854_24.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/97854_25.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "해피죠죠",
+    "avatar": "/food/p-bbd25d3e.webp",
+    "text": "#오늘의주인공은우리동네아지트같은작은이태리띠넬로 … #좋은분들과또방문할께요",
+    "date": "2026-06-30",
+    "url": "https://cafe.naver.com/amateurmagician/97854"
+   }
+  ]
+ },
+ {
+  "id": "f-a963ff41",
+  "kind": "food",
+  "name": "파르노 63빌딩점",
+  "type": "양식",
+  "zone": "yeouido",
+  "address": "영등포구 63로 50 G층",
+  "pitch": "퀴노아 머쉬룸 샐러드가 완전 맛있대요! 평일 점심에도 대기가 있으니 예약하고 가세요.",
+  "photos": [
+   [
+    "/food-edit/97834_19.webp",
+    900,
+    828
+   ],
+   [
+    "/food/97834_12.webp",
+    900,
+    948
+   ],
+   [
+    "/food-edit/97834_15.webp",
+    900,
+    948
+   ],
+   [
+    "/food/97834_11.webp",
+    900,
+    840
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "에이미",
+    "avatar": "/food/p-b38d705f.webp",
+    "text": "전체적으로 다 만족스러웠던 파르노 레스토랑!! … <파르노> 추천드려요!!",
+    "date": "2026-06-30",
+    "url": "https://cafe.naver.com/amateurmagician/97834"
+   }
+  ]
+ },
+ {
+  "id": "f-530339a9",
+  "kind": "cafe",
+  "name": "로프로프",
+  "type": "브런치·베이커리",
+  "zone": "hannam",
+  "address": "용산구 이촌로58길 3 1층 로프로프",
+  "pitch": "입구부터 빵이 쫙~ 🥐 브런치 플레이트랑 아보카도 토스트가 인기예요. 국중박 가는 날 들러보세요.",
+  "photos": [
+   [
+    "/food/97727_14.webp",
+    900,
+    675
+   ],
+   [
+    "/food/97727_12.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/97727_13.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/97727_15.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "핑크뮬리",
+    "avatar": "/food/p-09595807.webp",
+    "text": "참고하시고 국중박 전시 보시고 가볍게 빵과커피한잔? 아님 브런치드실분 가보시면 좋을것 같아요.",
+    "date": "2026-06-29",
+    "url": "https://cafe.naver.com/amateurmagician/97727"
+   }
+  ]
+ },
+ {
+  "id": "f-a0ce106f",
+  "kind": "food",
+  "name": "덴푸라감춘 잠실점",
+  "type": "튀김 오마카세",
+  "zone": "songpa",
+  "address": "송파구 잠실로 209 지하1층 B103호",
+  "pitch": "눈앞에서 바로 튀겨주는 튀김 오마카세예요 🍤 느끼할까 걱정했는데 맛있었다는 후기! 예약하고 가세요.",
+  "photos": [
+   [
+    "/food-edit/97711_08.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/91887_09.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/91499_33.webp",
+    900,
+    675
+   ],
+   [
+    "/food/97711_05.webp",
+    900,
+    664
+   ],
+   [
+    "/food-edit/91887_05.webp",
+    900,
+    675
+   ],
+   [
+    "/food/91887_08.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/97711_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "이플해",
+    "avatar": "/food/p-4bd5b8da.webp",
+    "text": "느끼할까 걱정했는데 맛있었어요 … 아이스크림까지 먹고 왔지요.",
+    "date": "2026-06-29",
+    "url": "https://cafe.naver.com/amateurmagician/97711"
+   },
+   {
+    "by": "로즈골드",
+    "avatar": "/food/p-aac2e9c6.webp",
+    "text": "다시마 소금이 짜지 않고 은은한 다시마향이 나서 맛있어요. … 구좌 당근이 단맛이 아주 강하고 맛있어요.",
+    "date": "2026-05-08",
+    "url": "https://cafe.naver.com/amateurmagician/91887"
+   },
+   {
+    "by": "아테나",
+    "avatar": "/food/p-5afd9946.webp",
+    "text": "튀김🍤이어도 깔끔하더라구요 😊 … 점심 코스는 가성비 넘친답니다 👍",
+    "date": "2026-05-04",
+    "url": "https://cafe.naver.com/amateurmagician/91499"
+   }
+  ]
+ },
+ {
+  "id": "f-a110a1c4",
+  "kind": "food",
+  "name": "신라스테이 서대문 뷔페",
+  "type": "뷔페",
+  "zone": "seochon",
+  "address": "서대문",
+  "pitch": "종류는 많지 않아도 각각 먹을 만해요. 맥주 무제한에 예약하면 10% 할인도 있었대요!",
+  "photos": [
+   [
+    "/food-edit/97118_04.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/97118_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/97118_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/97118_05.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "통통이가",
+    "avatar": "/food/p-57ed1f3f.webp",
+    "text": "종류는 많지 않지만 각각 먹을만 해서 소식추구인(?)들한테 좋았어요",
+    "date": "2026-06-24",
+    "url": "https://cafe.naver.com/amateurmagician/97118"
+   }
+  ]
+ },
+ {
+  "id": "f-10d66d68",
+  "kind": "food",
+  "name": "프랑스백반",
+  "type": "프렌치",
+  "zone": "seochon",
+  "address": "중구 새문안로 32",
+  "pitch": "정동길 산책하다 들르기 좋은 지하의 숨은 프렌치집이에요. 벽에 그림이 가득해서 구경하는 재미도 있어요.",
+  "photos": [
+   [
+    "/food/96788_08.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/96788_07.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "핑크뮬리",
+    "avatar": "/food/p-09595807.webp",
+    "text": "런치스페셜 17000원 가성비 좋았던 프랑스백반 유영국전시 보시고 들러보셔도 좋을것 같아요.",
+    "date": "2026-06-21",
+    "url": "https://cafe.naver.com/amateurmagician/96788"
+   }
+  ]
+ },
+ {
+  "id": "f-318d1417",
+  "kind": "cafe",
+  "name": "라그린",
+  "type": "카페",
+  "zone": "seochon",
+  "address": "중구 정동길 26 이화여고100주년기념관",
+  "pitch": "이화여고 백주년기념관에 있는 카페예요. 커피도 분위기도 좋아서 정동길 수다 타임에 딱이에요 ☕",
+  "photos": [
+   [
+    "/food/96788_11.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/96788_12.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "핑크뮬리",
+    "avatar": "/food/p-09595807.webp",
+    "text": "커피도 괜찮고 분위기도 좋고 무엇보다 좋은사람과 함께한 하루여서 즐거웠던 알찬하루였네요^^",
+    "date": "2026-06-21",
+    "url": "https://cafe.naver.com/amateurmagician/96788"
+   }
+  ]
+ },
+ {
+  "id": "f-c97ca199",
+  "kind": "food",
+  "name": "대원식당",
+  "type": "생선구이",
+  "zone": "hannam",
+  "address": "용산구 한강대로62나길 16-1",
+  "pitch": "연탄에 구운 고등어 한 가지로 승부하는 삼각지 노포예요. 혼밥도 편하게 할 수 있어요!",
+  "photos": [
+   [
+    "/food/96243_01.webp",
+    900,
+    416
+   ],
+   [
+    "/food/96243_02.webp",
+    900,
+    416
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "고등어 특유의 담백하고 고소한 기름이 자글자글 끓어서 나오는데 정말 반주 참느라 너무너무 힘들었습니다.",
+    "date": "2026-06-16",
+    "url": "https://cafe.naver.com/amateurmagician/96243"
+   }
+  ]
+ },
+ {
+  "id": "f-169173db",
+  "kind": "food",
+  "name": "슈치쿠",
+  "type": "일식",
+  "zone": "yeouido",
+  "address": "63빌딩",
+  "pitch": "맛은 무난한데 뷰랑 서비스가 다 했어요. 저녁에 가서 노을이랑 야경 보는 걸 추천해요 🌃",
+  "photos": [
+   [
+    "/food/96043_08.webp",
+    900,
+    874
+   ],
+   [
+    "/food/96043_07.webp",
+    900,
+    416
+   ],
+   [
+    "/food-edit/96043_05.webp",
+    900,
+    550
+   ],
+   [
+    "/food/96043_11.webp",
+    900,
+    561
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "술솨",
+    "avatar": "/food/p-a5cb5973.webp",
+    "text": "야경 즐기시라고 조명도 꺼주셔서 좋았습니다. … 그래도 기념일에 기분내서 좋았습니다",
+    "date": "2026-06-14",
+    "url": "https://cafe.naver.com/amateurmagician/96043"
+   }
+  ]
+ },
+ {
+  "id": "f-2bfd0b38",
+  "kind": "food",
+  "name": "어반가든",
+  "type": "양식",
+  "zone": "seochon",
+  "address": "정동",
+  "pitch": "정동 도심 속 정원 레스토랑이에요. 꽃게 로제 파스타가 진짜 맛있대요!",
+  "photos": [
+   [
+    "/food/96035_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/96035_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/96035_01.webp",
+    900,
+    674
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "지오",
+    "avatar": "/food/p-db6f1576.webp",
+    "text": "꽃게 로제 파스타 진짜 맛있었어요~",
+    "date": "2026-06-14",
+    "url": "https://cafe.naver.com/amateurmagician/96035"
+   }
+  ]
+ },
+ {
+  "id": "f-2555ff6c",
+  "kind": "food",
+  "name": "페메종",
+  "type": "프렌치",
+  "zone": "songpa",
+  "address": "소피텔 앰배서더 서울",
+  "pitch": "석촌호수 뷰 보면서 즐기는 프렌치 코스예요. 부드러운 안심이랑 양고기 만족도가 높아요!",
+  "photos": [
+   [
+    "/food-edit/96024_05.webp",
+    900,
+    507
+   ],
+   [
+    "/food-edit/96024_03.webp",
+    900,
+    507
+   ],
+   [
+    "/food-edit/96024_06.webp",
+    900,
+    507
+   ],
+   [
+    "/food-edit/96024_07.webp",
+    900,
+    507
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "아티스트",
+    "avatar": "/food/p-136295f8.webp",
+    "text": "서비스도 좋고 맛도 깔끔하고 좋았어요. 석촌호수 뷰가 좋고 기분 좋게 즐길만한 식사였어요.",
+    "date": "2026-06-14",
+    "url": "https://cafe.naver.com/amateurmagician/96024"
+   }
+  ]
+ },
+ {
+  "id": "f-d6eb3309",
+  "kind": "food",
+  "name": "두오모",
+  "type": "이탈리안",
+  "zone": "seochon",
+  "address": "종로구 자하문로16길 5 1층",
+  "pitch": "서촌 산책하다 만나는 예쁜 이탈리아 가정식집이에요. 가지 파르미자나랑 시칠리안 파스타 추천해요!",
+  "photos": [
+   [
+    "/food/95967_07.webp",
+    900,
+    1056
+   ],
+   [
+    "/food-edit/95967_08.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/94246_02.webp",
+    900,
+    1948
+   ],
+   [
+    "/food-edit/94246_03.webp",
+    900,
+    1948
+   ],
+   [
+    "/food/94246_04.webp",
+    900,
+    1948
+   ],
+   [
+    "/food/94246_05.webp",
+    900,
+    1948
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "제타",
+    "avatar": "/food/p-c2025a33.webp",
+    "text": "파스타와 파르미쟈나 다 넘 맛있었어요~^^",
+    "date": "2026-06-13",
+    "url": "https://cafe.naver.com/amateurmagician/95967"
+   },
+   {
+    "by": "Winner",
+    "avatar": "/food/p-85144ab5.webp",
+    "text": "맛도 분위기도 놓치고 싶지 않다면 서촌에서는 꼭 한 번 들러볼 만한 곳입니다",
+    "date": "2026-05-29",
+    "url": "https://cafe.naver.com/amateurmagician/94246"
+   }
+  ]
+ },
+ {
+  "id": "f-d8ef7338",
+  "kind": "cafe",
+  "name": "테일러커피 서촌 경복궁점",
+  "type": "카페·디저트",
+  "zone": "seochon",
+  "address": "종로구 효자로 15 1층",
+  "pitch": "두 번 갔는데 케이크도 음료도 다 맛있었대요. 은행잎 물드는 가을에 특히 가고 싶은 자리예요 🍂",
+  "photos": [
+   [
+    "/food-edit/95967_20.webp",
+    900,
+    720
+   ],
+   [
+    "/food/95967_24.webp",
+    900,
+    907
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "제타",
+    "avatar": "/food/p-c2025a33.webp",
+    "text": "테일러 커피는 두번째 방문인데 케익도 음료도 다 맛있었습니다.^^",
+    "date": "2026-06-13",
+    "url": "https://cafe.naver.com/amateurmagician/95967"
+   }
+  ]
+ },
+ {
+  "id": "f-174e8b38",
+  "kind": "food",
+  "name": "조선김밥",
+  "type": "김밥·떡국",
+  "zone": "samcheong",
+  "address": "종로구 율곡로3길 68 1층",
+  "pitch": "국현미 바로 옆 인기 맛집! 사골떡국은 엄마가 해준 것처럼 정겨운 맛이에요. 11시 반이면 자리가 꽉 차요.",
+  "photos": [
+   [
+    "/food/95772_04.webp",
+    900,
+    1948
+   ],
+   [
+    "/food/95772_02.webp",
+    900,
+    1948
+   ],
+   [
+    "/food/95772_01.webp",
+    900,
+    1948
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "하나하나 꼭꼭 씹어 먹었는데 고소함이 남달랐어요. … 대체 뭐 땜에 이렇게 맛있나 안을 다시 살펴봤어요.",
+    "date": "2026-06-12",
+    "url": "https://cafe.naver.com/amateurmagician/95772"
+   }
+  ]
+ },
+ {
+  "id": "f-5c699586",
+  "kind": "food",
+  "name": "목멱산방 남산타워점",
+  "type": "비빔밥·한식",
+  "zone": "etc",
+  "address": "중구 남산공원길 627",
+  "pitch": "남산 숲속 한옥에서 초록 뷰 보며 먹는 한 끼예요 🌿 올라가는 길이 좀 가파르지만 그만한 보람 있어요!",
+  "photos": [
+   [
+    "/food/95627_14.webp",
+    900,
+    1455
+   ],
+   [
+    "/food/95627_12.webp",
+    900,
+    507
+   ],
+   [
+    "/food/95627_13.webp",
+    900,
+    1296
+   ],
+   [
+    "/food/95627_16.webp",
+    900,
+    1375
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "미슈",
+    "avatar": "/food/p-e642e6ab.webp",
+    "text": "남산 둘레길 숲속에 있어서 창문으로 보이는 초록초록뷰가 너무 예뻐요.",
+    "date": "2026-06-11",
+    "url": "https://cafe.naver.com/amateurmagician/95627"
+   }
+  ]
+ },
+ {
+  "id": "f-72c084c0",
+  "kind": "food",
+  "name": "우돈청",
+  "type": "제주 오겹살",
+  "zone": "cheongdam",
+  "address": "강남구 언주로170길 37",
+  "pitch": "갤러리 투어 끝나고 고기 당기면 여기요! 테라스에서 바람 맞으며 굽는 오겹살, 혼밥도 돼요.",
+  "photos": [
+   [
+    "/food-edit/95572_01.webp",
+    900,
+    1948
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "그리고 밑반찬으로 나오는 잘게 자른 마늘쫑도 너무너무 맛있어서 한 접시 싹 비웠습니다.",
+    "date": "2026-06-10",
+    "url": "https://cafe.naver.com/amateurmagician/95572"
+   }
+  ]
+ },
+ {
+  "id": "f-31043250",
+  "kind": "food",
+  "name": "호앙비엣 신당점",
+  "type": "베트남 쌀국수",
+  "zone": "insadong",
+  "address": "중구 퇴계로 419-2 1층",
+  "pitch": "현지 음악에 현지분들이 요리해서 여행 온 기분 나요. 작은 테이블이 많아서 혼밥하기도 편해요!",
+  "photos": [
+   [
+    "/food/95391_02.webp",
+    900,
+    1143
+   ],
+   [
+    "/food-edit/95391_01.webp",
+    900,
+    1948
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "그리고 면은 무료로 리필도 되요. … 이전에 여러명이서 갔을 때 돼지고기 볶음밥이랑 분짜 먹었는데 그때도 맛있었어요.",
+    "date": "2026-06-09",
+    "url": "https://cafe.naver.com/amateurmagician/95391"
+   }
+  ]
+ },
+ {
+  "id": "f-a853a953",
+  "kind": "food",
+  "name": "서울로인 여의도점",
+  "type": "한우 코스",
+  "zone": "yeouido",
+  "address": "영등포구 여의나루로 50 한국교직원공제회관 지하1층 9호",
+  "pitch": "열다섯 명 가족 모임도 무사히 치른 한우 코스집이에요. 보기만 예쁜 게 아니라 하나하나 다 맛있대요.",
+  "photos": [
+   [
+    "/food/95202_05.webp",
+    900,
+    442
+   ],
+   [
+    "/food/95202_02.webp",
+    787,
+    598
+   ],
+   [
+    "/food/95202_04.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/95202_09.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "긴팔원숭이",
+    "avatar": "/food/p-1e08ee87.webp",
+    "text": "플레이팅이 좀 유치하지만 하나하나 다 맛있습니다 … 특별한 가족모임에 추천합니다",
+    "date": "2026-06-07",
+    "url": "https://cafe.naver.com/amateurmagician/95202"
+   }
+  ]
+ },
+ {
+  "id": "f-47b8a9d0",
+  "kind": "food",
+  "name": "허니떡볶이",
+  "type": "즉석떡볶이",
+  "zone": "seochon",
+  "address": "종로구 새문안로 103-1 일우빌딩 B1",
+  "pitch": "아이랑 전시 보러 갔다면 여기! 깻잎 향 나는 즉떡에 치즈볶음밥까지, 떡볶이 좋아하면 단골각이에요 🔥",
+  "photos": [
+   [
+    "/food/95195_02.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/95195_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/95195_07.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/95195_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "미나리",
+    "avatar": "/food/p-96541458.webp",
+    "text": "깻잎의 풍미까지 이 집 진짜 맛나요~~ 떡볶이 매니아라면 무조건 단골집 된답니다~!!",
+    "date": "2026-06-07",
+    "url": "https://cafe.naver.com/amateurmagician/95195"
+   }
+  ]
+ },
+ {
+  "id": "f-78e4772b",
+  "kind": "food",
+  "name": "그랜드 인터컨티넨탈 서울 파르나스 메르카토521",
+  "type": "이탈리안",
+  "zone": "gangnam",
+  "address": "강남구 테헤란로 521 그랜드 인터컨티넨탈 서울 파르나스 1층",
+  "pitch": "유럽 테라스 느낌에 직원분들이 정말 친절해요. 가격은 좀 있어도 부모님 생신 모임에 추천!",
+  "photos": [
+   [
+    "/food/94964_16.webp",
+    900,
+    1247
+   ],
+   [
+    "/food-edit/95096_07.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/94964_20.webp",
+    900,
+    1599
+   ],
+   [
+    "/food/95096_04.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/95096_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/94964_15.webp",
+    900,
+    1599
+   ],
+   [
+    "/food/94964_21.webp",
+    900,
+    1599
+   ],
+   [
+    "/food-edit/95096_05.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "단비",
+    "avatar": "/food/p-32f3dee4.webp",
+    "text": "직원분들이 너무너무 친절해서 정말 대접받는 느낌을 받을수 있어서 좋았습니다.",
+    "date": "2026-06-06",
+    "url": "https://cafe.naver.com/amateurmagician/95096"
+   },
+   {
+    "by": "미슈",
+    "avatar": "/food/p-e642e6ab.webp",
+    "text": "분위기도 좋구 직원분들도 친절해서 편안하게 맛있게 먹고 왔어여😁😋",
+    "date": "2026-06-05",
+    "url": "https://cafe.naver.com/amateurmagician/94964"
+   }
+  ]
+ },
+ {
+  "id": "f-d734c10b",
+  "kind": "food",
+  "name": "봉산옥 서초동본점",
+  "type": "만둣국",
+  "zone": "gangnam",
+  "address": "서초구 반포대로8길 5-6 1층 봉산옥",
+  "pitch": "평양냉면을 따뜻하게 만든 것 같은 국물이에요. 11시 15분이면 만석이라 오픈런 추천합니다!",
+  "photos": [
+   [
+    "/food-edit/94958_02.webp",
+    900,
+    1259
+   ],
+   [
+    "/food-edit/94958_01.webp",
+    900,
+    416
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "양 자체가 그렇게 많지는 않은데 여기는 양보다 질인가 보다라는 생각으로 한 입 한 입 정말 맛있게 먹었습니다.",
+    "date": "2026-06-05",
+    "url": "https://cafe.naver.com/amateurmagician/94958"
+   }
+  ]
+ },
+ {
+  "id": "f-def71fcb",
+  "kind": "food",
+  "name": "강촌쌈밥",
+  "type": "쌈밥정식",
+  "zone": "pyeongchang",
+  "address": "종로구 평창30길 9 강촌쌈밥",
+  "pitch": "쌈이 진짜 산더미로 나와요 🥬 평창동 갤러리 투어 전에 든든하게 채우기 좋아요.",
+  "photos": [
+   [
+    "/food-edit/94759_01.webp",
+    900,
+    416
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "평창동 풍광 좋아요. 요런 뷰를 보면서 먹었습니다. ^^",
+    "date": "2026-06-04",
+    "url": "https://cafe.naver.com/amateurmagician/94759"
+   }
+  ]
+ },
+ {
+  "id": "f-f4c2fbe8",
+  "kind": "food",
+  "name": "퍼프룸",
+  "type": "퓨전 양식",
+  "zone": "cheongdam",
+  "address": "강남구 도산대로 454 1층 101호",
+  "pitch": "독특한 퓨전 양식집인데 늘 꽉 차서 예약 필수예요. 맛있는데 양이 적으니 인원수보다 넉넉히 시키세요!",
+  "photos": [
+   [
+    "/food-edit/94642_05.webp",
+    900,
+    619
+   ],
+   [
+    "/food-edit/94642_07.webp",
+    900,
+    822
+   ],
+   [
+    "/food-edit/94642_06.webp",
+    900,
+    1530
+   ],
+   [
+    "/food-edit/94642_04.webp",
+    900,
+    924
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "이플해",
+    "avatar": "/food/p-4bd5b8da.webp",
+    "text": "직원분들은 아주 친절하셨어요. 좋은분들과 좋은시간이였어요.",
+    "date": "2026-06-02",
+    "url": "https://cafe.naver.com/amateurmagician/94642"
+   }
+  ]
+ },
+ {
+  "id": "f-3f7e12e5",
+  "kind": "food",
+  "name": "라칼라스",
+  "type": "이탈리안",
+  "zone": "gangnam",
+  "address": "서초구 반포대로 8 삼흥빌딩 1층",
+  "pitch": "예당 공연 보는 날 저녁으로 좋아요. 먹물 리조또에 하몽 루꼴라 피자, 디저트 크림브륄레까지 코스 완성!",
+  "photos": [
+   [
+    "/food/94631_09.webp",
+    900,
+    675
+   ],
+   [
+    "/food/94631_08.webp",
+    900,
+    647
+   ],
+   [
+    "/food-edit/94631_10.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/94631_13.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "단비",
+    "avatar": "/food/p-32f3dee4.webp",
+    "text": "아참 당일 예술의전당 티켓 있으면 식사메뉴에 한해 10프로 할인도 됩니다. 써있지는 않으니 요청해야합니다^^",
+    "date": "2026-06-02",
+    "url": "https://cafe.naver.com/amateurmagician/94631"
+   }
+  ]
+ },
+ {
+  "id": "f-c0e4a692",
+  "kind": "food",
+  "name": "고씨네동해막국수 종로직영점",
+  "type": "막국수",
+  "zone": "insadong",
+  "address": "종로구 인사동12길 3 1층",
+  "pitch": "국현미 야간개장 보고 늦은 저녁 먹기 좋은 곳이에요. 막국수보다 키토 메밀김밥이 더 맛있었대요!",
+  "photos": [
+   [
+    "/food-edit/94541_01.webp",
+    900,
+    1012
+   ],
+   [
+    "/food/94541_02.webp",
+    900,
+    313
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "나달리",
+    "avatar": "/food/p-e7347521.webp",
+    "text": "전 막국수보다 김밥이 더 맛났어요. … 간만의 인사동..추억돋고 좋았어요.",
+    "date": "2026-06-02",
+    "url": "https://cafe.naver.com/amateurmagician/94541"
+   }
+  ]
+ },
+ {
+  "id": "f-250a75b0",
+  "kind": "food",
+  "name": "힛더밥 라이스볼&카레",
+  "type": "라이스볼·카레",
+  "zone": "insadong",
+  "address": "종로구 삼봉로 95 1층 109호",
+  "pitch": "구운 채소가 듬뿍 올라간 가성비 카레 한 그릇! 자리마다 휴대폰 거치대도 있어서 혼밥하기 편해요.",
+  "photos": [
+   [
+    "/food-edit/94490_03.webp",
+    640,
+    480
+   ],
+   [
+    "/food/94490_08.webp",
+    640,
+    853
+   ],
+   [
+    "/food-edit/94490_07.webp",
+    640,
+    853
+   ],
+   [
+    "/food/94490_01.webp",
+    640,
+    853
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "여행자제니",
+    "avatar": "/food/p-50965231.webp",
+    "text": "가격대비 풍미가 좋았습니다 … 불교중앙박물관 조계사 지나실땐 추천합니다!",
+    "date": "2026-06-01",
+    "url": "https://cafe.naver.com/amateurmagician/94490"
+   }
+  ]
+ },
+ {
+  "id": "f-eaccc3fa",
+  "kind": "food",
+  "name": "조조칼국수 시청점",
+  "type": "칼국수",
+  "zone": "seochon",
+  "address": "중구 세종대로11길 27 조조칼국수",
+  "pitch": "동죽이 듬뿍 들어간 가성비 칼국수예요. 시립미술관 가는 날 점심으로 딱이에요!",
+  "photos": [
+   [
+    "/food/94482_02.webp",
+    900,
+    1669
+   ],
+   [
+    "/food/94482_01.webp",
+    900,
+    416
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "가성비 정말 극강이었던 … 동죽 15개 정도 들어가 있었구 1만원입니다 ㅎ",
+    "date": "2026-06-01",
+    "url": "https://cafe.naver.com/amateurmagician/94482"
+   }
+  ]
+ },
+ {
+  "id": "f-df8ac58f",
+  "kind": "cafe",
+  "name": "라이크디즈1601",
+  "type": "갤러리 카페",
+  "zone": "seochon",
+  "address": "중구 서소문로 116 유원빌딩 1601호",
+  "pitch": "7천 원에 커피, 마스킹테이프, 엽서까지 받는 갤러리 카페예요. 맑은 날엔 뷰가 대박일 듯! 😺",
+  "photos": [
+   [
+    "/food/94482_09.webp",
+    900,
+    523
+   ],
+   [
+    "/food-edit/94482_10.webp",
+    900,
+    416
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "맑은날오면 뷰 대박이겠더라구요",
+    "date": "2026-06-01",
+    "url": "https://cafe.naver.com/amateurmagician/94482"
+   }
+  ]
+ },
+ {
+  "id": "f-a22f5cdc",
+  "kind": "food",
+  "name": "해남천일관 잠실점",
+  "type": "한정식",
+  "zone": "songpa",
+  "address": "에비뉴엘 잠실점",
+  "pitch": "무조건 추천하고 싶어졌다는 한정식집이에요. 롯데뮤지엄 전시 보는 날 예약해보세요!",
+  "photos": [
+   [
+    "/food-edit/94231_15.webp",
+    900,
+    699
+   ],
+   [
+    "/food-edit/94231_11.webp",
+    900,
+    598
+   ],
+   [
+    "/food/94231_12.webp",
+    900,
+    578
+   ],
+   [
+    "/food-edit/94231_16.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "쩡민이",
+    "avatar": "/food/p-509d8764.webp",
+    "text": "모든 음식이 간이 아주 제 입맛에 최고였어요. 어찌나 정갈하던지 친구랑 어쩜 왜 이리 맛있냐요 ㅋ",
+    "date": "2026-05-29",
+    "url": "https://cafe.naver.com/amateurmagician/94231"
+   }
+  ]
+ },
+ {
+  "id": "f-bc99fd85",
+  "kind": "food",
+  "name": "명동교자",
+  "type": "칼국수",
+  "zone": "insadong",
+  "address": "명동",
+  "pitch": "칼국수에 밥까지 말아서 뚝딱! 명동 나가면 결국 여기로 가게 되죠.",
+  "photos": [
+   [
+    "/food-edit/94221_02.webp",
+    900,
+    900
+   ],
+   [
+    "/food/94221_01.webp",
+    900,
+    900
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "테레시아",
+    "avatar": "/food/p-ecd15ecb.webp",
+    "text": "명동 가톨릭회관에서 11시 미사하고서 점심먹으러 명동교자! 밥까지 말아서 한그릇 맛있게 뚝딱.",
+    "date": "2026-05-29",
+    "url": "https://cafe.naver.com/amateurmagician/94221"
+   }
+  ]
+ },
+ {
+  "id": "f-acbeb96d",
+  "kind": "cafe",
+  "name": "플라워 플로우",
+  "type": "식물원 카페",
+  "zone": "magok",
+  "address": "마곡나루역 부근",
+  "pitch": "식물원인지 도서관인지 헷갈리는 초록초록한 카페예요 🌿 300석 규모라 자리도 넉넉해요.",
+  "photos": [
+   [
+    "/food-edit/93790_07.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/93790_02.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/93790_06.webp",
+    900,
+    675
+   ],
+   [
+    "/food/93790_13.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "맑은햇살",
+    "avatar": "/food/p-a42e94b0.webp",
+    "text": "입구부터 초록초록한 식물원 카페입니다 … 커피는 다크하고 고소한 맛이예요",
+    "date": "2026-05-26",
+    "url": "https://cafe.naver.com/amateurmagician/93790"
+   }
+  ]
+ },
+ {
+  "id": "f-7cb8f693",
+  "kind": "food",
+  "name": "금금 송리단길점",
+  "type": "퓨전 한식",
+  "zone": "songpa",
+  "address": "송파구 백제고분로41길 38 1층",
+  "pitch": "보리된장국수, 국밥, 감자전 다 맛있어서 다른 메뉴 먹으러 또 가고 싶대요. 직원분들도 친절해요!",
+  "photos": [
+   [
+    "/food/93644_03.webp",
+    900,
+    1203
+   ],
+   [
+    "/food/93644_04.webp",
+    900,
+    1190
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "구름이",
+    "avatar": "/food/p-82bb6623.webp",
+    "text": "보리된장국수랑 국밥, 감자전 다 맛있어서 다음에 가면 다른 메뉴로 시키고 싶더라구요.",
+    "date": "2026-05-24",
+    "url": "https://cafe.naver.com/amateurmagician/93644"
+   }
+  ]
+ },
+ {
+  "id": "f-722512fc",
+  "kind": "food",
+  "name": "메밀집",
+  "type": "메밀국수",
+  "zone": "songpa",
+  "address": "송파구 백제고분로45길 36 1층",
+  "pitch": "메밀국수도 좋은데 가리비옹제비가 특히 맛있대요. 대기가 기니까 캐치테이블 예약하고 가세요!",
+  "photos": [
+   [
+    "/food/93644_09.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "구름이",
+    "avatar": "/food/p-82bb6623.webp",
+    "text": "메밀로 만든 국수 다 맛나고, 가리비옹제비 특히 맛나서 여기도 재방문 의사 있어요",
+    "date": "2026-05-24",
+    "url": "https://cafe.naver.com/amateurmagician/93644"
+   }
+  ]
+ },
+ {
+  "id": "f-b5a13a35",
+  "kind": "food",
+  "name": "스타사마르칸트",
+  "type": "우즈베키스탄 음식",
+  "zone": "insadong",
+  "address": "중구 을지로42길 14",
+  "pitch": "DDP 전시 보고 길만 건너면 실크로드 여행 시작이에요. 색다른 게 먹고 싶은 날 가보세요!",
+  "photos": [
+   [
+    "/food/93554_04.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/93554_02.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/93554_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/93554_06.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "나비야",
+    "avatar": "/food/p-b86a1425.webp",
+    "text": "친구랑 우즈벡 음료도 하나 주문해서 마셔 봤는데 사과 주스예요. 맛있고 1리터라 양도 많습니다.",
+    "date": "2026-05-23",
+    "url": "https://cafe.naver.com/amateurmagician/93554"
+   }
+  ]
+ },
+ {
+  "id": "f-19fe7ee4",
+  "kind": "food",
+  "name": "쌤쌤쌤 용산점",
+  "type": "미국식 이탈리안",
+  "zone": "hannam",
+  "address": "용산구 한강대로50길 25 1층",
+  "pitch": "아모레퍼시픽미술관 보고 가기 좋은 용리단길 스타예요. 펌킨 뇨끼랑 라자냐는 꼭! 주말엔 웨이팅 있어요.",
+  "photos": [
+   [
+    "/food-edit/93428_07.webp",
+    900,
+    1128
+   ],
+   [
+    "/food-edit/93428_10.webp",
+    512,
+    512
+   ],
+   [
+    "/food-edit/93428_12.webp",
+    512,
+    512
+   ],
+   [
+    "/food/93428_01.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "에이미",
+    "avatar": "/food/p-b38d705f.webp",
+    "text": "너무 맛있었던 기억이 있어서 또 시켜봤는데!! 역시나 짱짱 맛도리~~!!",
+    "date": "2026-05-22",
+    "url": "https://cafe.naver.com/amateurmagician/93428"
+   }
+  ]
+ },
+ {
+  "id": "f-e0a7fbe4",
+  "kind": "food",
+  "name": "돌판장",
+  "type": "장어구이",
+  "zone": "hannam",
+  "address": "용산구 한강대로53길 24",
+  "pitch": "주택을 개조한 힙한 장어집이에요. 소금구이도 좋지만 장어초밥도 시켜보세요. 여럿이 가야 다양하게 먹어요!",
+  "photos": [
+   [
+    "/food-edit/93416_10.webp",
+    900,
+    945
+   ],
+   [
+    "/food/93416_11.webp",
+    900,
+    679
+   ],
+   [
+    "/food-edit/93416_12.webp",
+    900,
+    435
+   ],
+   [
+    "/food/93416_03.webp",
+    900,
+    1711
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "행복9988",
+    "avatar": "/food/p-8ee09857.webp",
+    "text": "음식은 더할나위 없이 맛있고 좋았습니다. … 담백하고 기존과 다른 장어구이 경험이었네요!",
+    "date": "2026-05-22",
+    "url": "https://cafe.naver.com/amateurmagician/93416"
+   }
+  ]
+ },
+ {
+  "id": "f-9e7ad976",
+  "kind": "food",
+  "name": "꾸아 성수본점",
+  "type": "베트남 쌀국수",
+  "zone": "seongsu",
+  "address": "성동구 왕십리로 94-2 2층",
+  "pitch": "살짝 매콤한 대파직화쌀국수가 원픽이에요 🍜 반쎄오, 분짜까지 나오는 세트 추천!",
+  "photos": [
+   [
+    "/food-edit/93265_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/93265_05.webp",
+    900,
+    1094
+   ],
+   [
+    "/food/93265_02.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/93265_04.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "다정주",
+    "avatar": "/food/p-c63b98bd.webp",
+    "text": "반쎄오랑 분짜랑 세트에 같이 나오는데 다 맛있었어요.~ … 오늘같이 비오는날은 쌀국수 괜찮겠네요.~",
+    "date": "2026-05-21",
+    "url": "https://cafe.naver.com/amateurmagician/93265"
+   }
+  ]
+ },
+ {
+  "id": "f-bd4eed3a",
+  "kind": "food",
+  "name": "할매집",
+  "type": "감자탕·족발",
+  "zone": "seochon",
+  "address": "종로구 사직로12길 1-5",
+  "pitch": "콩나물이랑 부추가 들어가서 걸쭉하지 않고 시원한 감자탕이에요. 비 오는 날 생각나는 맛!",
+  "photos": [
+   [
+    "/food/93248_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/93248_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/93248_04.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/93248_06.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "제타",
+    "avatar": "/food/p-c2025a33.webp",
+    "text": "감자탕을 찍어먹는 겨자소스도 잘 어울려서 맛있었어요. 메뉴가 두 개 밖에 없지만 인기 맛집이라 웨이팅이 있습니다.",
+    "date": "2026-05-21",
+    "url": "https://cafe.naver.com/amateurmagician/93248"
+   }
+  ]
+ },
+ {
+  "id": "f-8ae6c79d",
+  "kind": "food",
+  "name": "진작 카키",
+  "type": "퓨전 양식",
+  "zone": "samcheong",
+  "address": "종로구 창덕궁1길 38 진작카키 안국점",
+  "pitch": "깔끔하고 담백한 안국역 인기집이에요. 단호박 뇨끼가 제일 인상적이었대요. 예약하면 안 기다려요!",
+  "photos": [
+   [
+    "/food-edit/93106_12.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/93106_10.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "단비",
+    "avatar": "/food/p-32f3dee4.webp",
+    "text": "깔끔하고 담백한 음식이 좋았어요. 단호박뇨끼가 제일 인상적이었구요.",
+    "date": "2026-05-19",
+    "url": "https://cafe.naver.com/amateurmagician/93106"
+   }
+  ]
+ },
+ {
+  "id": "f-9afc67dd",
+  "kind": "cafe",
+  "name": "러프러프 아뜰리에 안국",
+  "type": "카페·디저트",
+  "zone": "samcheong",
+  "address": "종로구 북촌로4길 19 1층 101호",
+  "pitch": "점심 먹고 커피 마시러 가기 좋은 안국 카페예요. 디저트가 맛있었대요 🍰",
+  "photos": [
+   [
+    "/food-edit/93106_16.webp",
+    900,
+    674
+   ],
+   [
+    "/food/93106_18.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "단비",
+    "avatar": "/food/p-32f3dee4.webp",
+    "text": "커피는 근처 러프러프 아틀리에로 갔는데 검색해보니 성수와 망원에도 지점이 있네요. 디저트가 맛있었습니다.",
+    "date": "2026-05-19",
+    "url": "https://cafe.naver.com/amateurmagician/93106"
+   }
+  ]
+ },
+ {
+  "id": "f-4bfb959d",
+  "kind": "food",
+  "name": "그랑디르",
+  "type": "프렌치 재패니즈",
+  "zone": "cheongdam",
+  "address": "강남구 압구정로54길 4 3층 301호 그랑디르",
+  "pitch": "파인다이닝 처음이라면 여기로 시작해보세요. 느끼하지 않고 런치는 9만 원이라 부담도 덜해요.",
+  "photos": [
+   [
+    "/food-edit/92945_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/92945_04.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/92945_05.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "몰링잉",
+    "avatar": "/food/p-6ce44b02.webp",
+    "text": "결론적으로는 너무 만족했어요 … 가격대도 런치 인당 9만원으로 합리적이라 부담스럽지 않았어요.",
+    "date": "2026-05-18",
+    "url": "https://cafe.naver.com/amateurmagician/92945"
+   }
+  ]
+ },
+ {
+  "id": "f-8bdaf68f",
+  "kind": "food",
+  "name": "르글라스 잠실",
+  "type": "브런치·양식",
+  "zone": "songpa",
+  "address": "송파구 올림픽로32길 19-19 1,2층",
+  "pitch": "테라스 있는 송리단길 브런치집이에요. 뽈뽀랑 트러플 포테이토로 가볍게 시작해보세요!",
+  "photos": [
+   [
+    "/food/92827_04.webp",
+    900,
+    507
+   ],
+   [
+    "/food/92827_01.webp",
+    900,
+    507
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "아티스트",
+    "avatar": "/food/p-136295f8.webp",
+    "text": "브런치 먹으러 오기 좋은 곳입니다. 테라스도 있어서 더 좋아요.",
+    "date": "2026-05-17",
+    "url": "https://cafe.naver.com/amateurmagician/92827"
+   }
+  ]
+ },
+ {
+  "id": "f-6dc85667",
+  "kind": "food",
+  "name": "삼봉도담",
+  "type": "칼국수",
+  "zone": "insadong",
+  "address": "종로구 우정국로 45-5 1층",
+  "pitch": "닭칼국수 만 원에 점심 막걸리랑 밥까지 무한리필이래요. 사장님도 정말 친절하세요!",
+  "photos": [
+   [
+    "/food/92481_01.webp",
+    900,
+    1350
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "율서",
+    "avatar": "/food/p-e4335392.webp",
+    "text": "만원으로 배불리 먹을 수 있는 너무 좋은 곳이었어요. OCI 미술관 가시는 분들께 강추합니다.",
+    "date": "2026-05-13",
+    "url": "https://cafe.naver.com/amateurmagician/92481"
+   }
+  ]
+ },
+ {
+  "id": "f-0a05a68d",
+  "kind": "cafe",
+  "name": "카페 수달",
+  "type": "한옥카페",
+  "zone": "samcheong",
+  "address": "종로구 율곡로 49-14",
+  "pitch": "공예박물관 바로 근처 한옥카페예요. 안국동 전시 도는 날 잠깐 쉬어가기 좋아요 ☕",
+  "photos": [
+   [
+    "/food-edit/92272_12.webp",
+    900,
+    1350
+   ],
+   [
+    "/food-edit/92272_08.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "이플해",
+    "avatar": "/food/p-4bd5b8da.webp",
+    "text": "이 날 아침부터 밤까지 안국동에서 전시보고 도슨트 듣고 즐거웠던 하루",
+    "date": "2026-05-11",
+    "url": "https://cafe.naver.com/amateurmagician/92272"
+   }
+  ]
+ },
+ {
+  "id": "f-9c45920b",
+  "kind": "food",
+  "name": "마음을담아내면 점심",
+  "type": "면·덮밥",
+  "zone": "samcheong",
+  "address": "종로구 율곡로3길 79 마음을담아내면",
+  "pitch": "2인석이 많아서 혼밥하기 편한 곳이에요. 연어덮밥 간이 딱 적당하고 맛있대요!",
+  "photos": [
+   [
+    "/food/92113_05.webp",
+    900,
+    889
+   ],
+   [
+    "/food-edit/92113_03.webp",
+    900,
+    589
+   ],
+   [
+    "/food-edit/92113_01.webp",
+    900,
+    1139
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "미리암",
+    "avatar": "/food/p-f066f08a.webp",
+    "text": "<마음을 담아내면>이란 이름이 곱네요. … 연어 덮밥 간이 적당하고 맛있어요.",
+    "date": "2026-05-10",
+    "url": "https://cafe.naver.com/amateurmagician/92113"
+   }
+  ]
+ },
+ {
+  "id": "f-378957ee",
+  "kind": "food",
+  "name": "진미냉면",
+  "type": "냉면",
+  "zone": "etc",
+  "address": "관악구 남부순환로272길 12 1층 진미냉면",
+  "pitch": "1인석이 많은 사당역 냉면집이에요. 찹찹 비벼 먹는 비빔냉면 추천! 양도 생각보다 많아요.",
+  "photos": [
+   [
+    "/food-edit/92105_03.webp",
+    900,
+    507
+   ],
+   [
+    "/food/92105_06.webp",
+    900,
+    1599
+   ],
+   [
+    "/food-edit/92105_05.webp",
+    900,
+    1103
+   ],
+   [
+    "/food/92105_01.webp",
+    900,
+    1202
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "미슈",
+    "avatar": "/food/p-e642e6ab.webp",
+    "text": "찹찹 비벼서 한입!~우왕 맛있어여~ … 생각보다 양이 많아여~",
+    "date": "2026-05-10",
+    "url": "https://cafe.naver.com/amateurmagician/92105"
+   }
+  ]
+ },
+ {
+  "id": "f-7de350b5",
+  "kind": "food",
+  "name": "삼지",
+  "type": "백반",
+  "zone": "samcheong",
+  "address": "안국역, 깡통만두 옆",
+  "pitch": "찐 직장인들이 밥 먹으러 오는 안국역 백반집이에요. 세련되진 않아도 맛이랑 가성비는 훌륭해요!",
+  "photos": [
+   [
+    "/food-edit/92018_08.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/92018_07.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/92018_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/92018_01.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "둔탱이",
+    "avatar": "/food/p-fd0d0daa.webp",
+    "text": "반찬도 투박한 옛날스타일 반찬이고 추억의 계란 도시락밥이 넘 맛있답니다. … 안국역 가셨을때 백반이 드시고 싶다면 추천드립니다.",
+    "date": "2026-05-09",
+    "url": "https://cafe.naver.com/amateurmagician/92018"
+   }
+  ]
+ },
+ {
+  "id": "f-8d16c8c7",
+  "kind": "food",
+  "name": "살롱순라 서순라길점",
+  "type": "이탈리안",
+  "zone": "insadong",
+  "address": "종로구 율곡로10길 75 살롱순라",
+  "pitch": "서순라길 핫플인데 음식이 빨리 나와서 좋아요. 스테이크 버섯 리조또가 제일 맛있었대요!",
+  "photos": [
+   [
+    "/food/91804_02.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/91804_01.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/91804_03.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/91804_04.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "아리아",
+    "avatar": "/food/p-ec15e764.webp",
+    "text": "음식도 금방 나오고 퀄리티가 우수하네요~ 또 가고 싶어요~",
+    "date": "2026-05-07",
+    "url": "https://cafe.naver.com/amateurmagician/91804"
+   }
+  ]
+ },
+ {
+  "id": "f-0b4d426b",
+  "kind": "food",
+  "name": "해적창고 Aging&Grill",
+  "type": "이자카야",
+  "zone": "gangnam",
+  "address": "서초구 반포대로 58 B101~102",
+  "pitch": "저녁 먹으면서 가볍게 한잔하기 좋은 이자카야예요 🍶 양은 적은 편이고 입구 찾기가 살짝 어려워요.",
+  "photos": [
+   [
+    "/food/91721_01.webp",
+    900,
+    900
+   ],
+   [
+    "/food/91721_02.webp",
+    900,
+    691
+   ],
+   [
+    "/food/91721_04.webp",
+    900,
+    980
+   ],
+   [
+    "/food/91721_03.webp",
+    900,
+    1038
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "이플해",
+    "avatar": "/food/p-4bd5b8da.webp",
+    "text": "양이 적고 가격이 싸진 않아요 … 그래도 주차 편해서 가끔 갑니다.",
+    "date": "2026-05-06",
+    "url": "https://cafe.naver.com/amateurmagician/91721"
+   }
+  ]
+ },
+ {
+  "id": "f-3fdedec3",
+  "kind": "food",
+  "name": "정성돈가스 본점",
+  "type": "돈가스",
+  "zone": "hannam",
+  "address": "용산구 한강대로40길 9-7 정성돈가스 건물",
+  "pitch": "돈가스 별로 안 좋아하는 분도 아주 맛있게 먹었대요. 모둠가스로 골고루 드셔보세요!",
+  "photos": [
+   [
+    "/food/91717_02.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/91717_03.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "이플해",
+    "avatar": "/food/p-4bd5b8da.webp",
+    "text": "돈가스 맛집이랍니다. … 행복하게 잘 먹고 잘 걸어다닌 하루였어요.",
+    "date": "2026-05-06",
+    "url": "https://cafe.naver.com/amateurmagician/91717"
+   }
+  ]
+ },
+ {
+  "id": "f-145e20fd",
+  "kind": "cafe",
+  "name": "알키미아",
+  "type": "젤라또",
+  "zone": "seochon",
+  "address": "서촌 수성동계곡 아래",
+  "pitch": "달지 않고 쫄깃한 젤라또집이에요 🍨 유자랑 사프란 맛 추천! 먹고 수성동계곡 산책까지 가보세요.",
+  "photos": [
+   [
+    "/food-edit/91525_11.webp",
+    900,
+    781
+   ],
+   [
+    "/food-edit/91525_13.webp",
+    900,
+    907
+   ],
+   [
+    "/food-edit/91525_14.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/91525_01.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "폴리아나",
+    "avatar": "/food/p-8b24e517.webp",
+    "text": "각자 취향이 달라 좋아하는 맛이 제각각이었지만 전반적으로 많이 달지 않았고 쫄깃한 젤라또의 느낌도 살아 있었죠~",
+    "date": "2026-05-05",
+    "url": "https://cafe.naver.com/amateurmagician/91525"
+   }
+  ]
+ },
+ {
+  "id": "f-6a5c0aac",
+  "kind": "food",
+  "name": "고트델리 서촌",
+  "type": "샌드위치·피자",
+  "zone": "seochon",
+  "address": "서촌",
+  "pitch": "샌드위치도 화덕피자도 다 맛있고 2층 뷰도 좋대요. 예약이 안 되니 11시 반 오픈런 추천!",
+  "photos": [
+   [
+    "/food/91523_04.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/91523_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/91523_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/91523_01.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "폴리아나",
+    "avatar": "/food/p-8b24e517.webp",
+    "text": "2층에서 보이는 뷰도 환상이었죠. … 혹시 서촌 가실 일이 있으면 꼭 한번 들러보시길~",
+    "date": "2026-05-05",
+    "url": "https://cafe.naver.com/amateurmagician/91523"
+   }
+  ]
+ },
+ {
+  "id": "f-f662e267",
+  "kind": "food",
+  "name": "덴푸라감춘 광화문",
+  "type": "튀김 오마카세",
+  "zone": "seochon",
+  "address": "종로구 세종대로 178 비108호",
+  "pitch": "맛, 가격, 분위기 다 좋대요. 중간중간 상큼한 게 나와서 튀김이 계속 들어가요!",
+  "photos": [
+   [
+    "/food/91507_06.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/91507_09.webp",
+    900,
+    986
+   ],
+   [
+    "/food-edit/91507_04.webp",
+    900,
+    675
+   ],
+   [
+    "/food-edit/91507_07.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "나달리",
+    "avatar": "/food/p-e7347521.webp",
+    "text": "맛.가격.분위기 다 쪼아요.. … 후기 쓰면서 사진보니 또 먹으러가고싶어요.",
+    "date": "2026-05-04",
+    "url": "https://cafe.naver.com/amateurmagician/91507"
+   }
+  ]
+ },
+ {
+  "id": "f-fe83a24f",
+  "kind": "food",
+  "name": "도취 하녹식당",
+  "type": "한식 퓨전 코스",
+  "zone": "seochon",
+  "address": "종로구 사직로9가길 12 1층 도취 하녹식당",
+  "pitch": "한옥을 개조한 예약제 식당이에요. 음식에 자부심이 느껴질 만큼 맛있어서 조용한 저녁 약속에 추천!",
+  "photos": [
+   [
+    "/food-edit/91499_06.webp",
+    900,
+    1200
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "아테나",
+    "avatar": "/food/p-5afd9946.webp",
+    "text": "음식에 대한 자부심이 느껴질 정도로 맛은 괜찮은 곳이었답니다.",
+    "date": "2026-05-04",
+    "url": "https://cafe.naver.com/amateurmagician/91499"
+   }
+  ]
+ },
+ {
+  "id": "f-00215c2d",
+  "kind": "food",
+  "name": "도원스타일 서울역점",
+  "type": "퓨전 중식",
+  "zone": "hannam",
+  "address": "용산구 청파로 378 서울역사 4층 도원스타일 서울역점",
+  "pitch": "서울역사 4층이라 기차 타기 전에 만나기 딱이에요. 전망도 좋고 음식도 다 맛있었대요!",
+  "photos": [
+   [
+    "/food/91499_20.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/91499_18.webp",
+    900,
+    1174
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "아테나",
+    "avatar": "/food/p-5afd9946.webp",
+    "text": "여기도 전망이 꽤 좋았어요. … 음식들이 다 맛있었답니다.",
+    "date": "2026-05-04",
+    "url": "https://cafe.naver.com/amateurmagician/91499"
+   }
+  ]
+ },
+ {
+  "id": "f-9c4c907c",
+  "kind": "cafe",
+  "name": "카페 타임 더한섬하우스 서울점",
+  "type": "브런치 카페",
+  "zone": "gangnam",
+  "address": "강남구 도곡로 529 4층",
+  "pitch": "패션 브랜드 타임이 만든 카페라 분위기가 깔끔하고 세련됐어요. 브런치도 예쁘고 맛있어요!",
+  "photos": [
+   [
+    "/food-edit/91347_05.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/91347_06.webp",
+    900,
+    1200
+   ],
+   [
+    "/food-edit/91347_07.webp",
+    900,
+    1200
+   ],
+   [
+    "/food/91347_04.webp",
+    900,
+    675
+   ]
+  ],
+  "reviews": [
+   {
+    "by": "반딧불",
+    "avatar": "/food/p-bba8856a.webp",
+    "text": "새 건물에 새롭게 만들어져 분위기있고 깔끔한 곳이었어요. 친절하게 응대해 주시고, 음식도 예쁘고 맛있어요",
+    "date": "2026-05-03",
+    "url": "https://cafe.naver.com/amateurmagician/91347"
+   }
+  ]
+ }
+]

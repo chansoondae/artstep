@@ -29,8 +29,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
 function Frame({ children }: { children: React.ReactNode }) {
   const path = useAppPath();
-  // 관리 화면과 문서는 넓게, 내비 없이
-  if (path.startsWith("/admin") || path.startsWith("/docs")) return <div className="min-h-dvh bg-paper">{children}</div>;
+  // 관리 화면과 문서, 사진 보정 비교는 넓게, 내비 없이
+  if (path.startsWith("/admin") || path.startsWith("/docs") || path === "/food/compare") return <div className="min-h-dvh bg-paper">{children}</div>;
   return (
     <>
       <div
