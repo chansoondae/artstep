@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { FeedView } from "@/components/feed/FeedView";
+import { SeenTicker } from "@/components/ticker/SeenTicker";
+import { demoTicker } from "@/lib/ticker";
 import { GALLERIES, galleriesIn } from "@/lib/galleries";
 import { DEMO_COUNT, demoVisits } from "@/lib/feed/demo";
 import { buildModel, hash, km } from "@/lib/feed/model";
@@ -19,5 +21,5 @@ export default function FeedPage() {
   const three = galleriesIn("samcheong").sort((a, b) => km(mmca, a) - km(mmca, b)).slice(0, 3).map((g) => g.id);
   const many = all.slice(DEMO_COUNT).sort((a, b) => Math.abs(a.length - 15) - Math.abs(b.length - 15))[0];
 
-  return <FeedView model={model} personas={{ three, many }} />;
+  return <FeedView model={model} personas={{ three, many }} counts={people.map((v) => v.length)} ticker={<SeenTicker items={demoTicker()} />} />;
 }

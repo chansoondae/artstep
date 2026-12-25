@@ -2,12 +2,14 @@
 
 import Link from "next/link";
 import { Footprints } from "lucide-react";
+import { useAppPath } from "@/lib/useAppPath";
 import { useStepToast } from "@/lib/step";
 
 export function StepToast() {
   const t = useStepToast();
+  const feed = useAppPath().startsWith("/feed"); // 피드는 맨 위 요약을 가리지 않게 그 아래에
   return (
-    <div role="status" className="pointer-events-none fixed inset-x-0 top-[max(env(safe-area-inset-top),16px)] z-[60] flex justify-center px-4">
+    <div role="status" className={`pointer-events-none fixed inset-x-0 z-[60] flex justify-center px-4 ${feed ? "top-[calc(env(safe-area-inset-top)+64px)]" : "top-[max(env(safe-area-inset-top),16px)]"}`}>
       {t && (
         <div className="toast pointer-events-auto flex max-w-[448px] items-center gap-1 rounded-2xl bg-ink pl-4 text-sm font-semibold text-paper shadow-card">
           <Link href="/steps" className="flex min-w-0 items-center gap-2 py-3">

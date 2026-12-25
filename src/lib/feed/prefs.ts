@@ -15,6 +15,7 @@ export const myPasses: Passes = {
   get: () => Object.fromEntries(Object.entries(passStore.get()).flatMap(([k, [n, at]]) => (Date.now() - at < FORGET ? [[k, n]] : []))),
   add: (uid) => passStore.set({ ...passStore.get(), [uid]: [(myPasses.get()[uid] ?? 0) + 1, Date.now()] }),
 };
+export const clearMyPasses = () => passStore.set({});
 /** 체험용 프로필은 메모리에만 */
 export function memoryPasses(): Passes {
   const m: Record<string, number> = {};
